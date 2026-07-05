@@ -1,9 +1,10 @@
+import { Ionicons } from '@expo/vector-icons';
 import { useQuery } from '@tanstack/react-query';
 import React, { useMemo } from 'react';
 import { ActivityIndicator, Text, View } from 'react-native';
 import { BarChart } from 'react-native-gifted-charts';
 
-import { Card, ErrorState, ScreenContainer } from '@/components/ui';
+import { ErrorState, ScreenContainer } from '@/components/ui';
 import { getRepos } from '@/data/repositories';
 import { useAuthStore } from '@/stores/authStore';
 import { useTheme } from '@/theme';
@@ -61,24 +62,22 @@ export default function ProgressScreen() {
 
   return (
     <ScreenContainer>
-      <Text style={[typography.h1, { color: palette.textPrimary, marginTop: spacing.xl }]}>Progreso</Text>
+      <Text style={[typography.h1, { color: palette.textPrimary }]}>Progreso</Text>
 
-      <View style={{ flexDirection: 'row', gap: spacing.md, marginTop: spacing.lg }}>
-        <Card style={{ flex: 1 }}>
-          <Text style={[typography.label, { color: palette.textSecondary }]}>ENTRENAMIENTOS</Text>
-          <Text style={[typography.h2, { color: palette.textPrimary, marginTop: spacing.xs }]}>{completed.length}</Text>
-        </Card>
-        <Card style={{ flex: 1 }}>
-          <Text style={[typography.label, { color: palette.textSecondary }]}>MINUTOS TOTALES</Text>
-          <Text style={[typography.h2, { color: palette.textPrimary, marginTop: spacing.xs }]}>{totalMinutes}</Text>
-        </Card>
+      <View style={{ flexDirection: 'row', gap: spacing.sm, marginTop: spacing.lg }}>
+        <View style={{ flex: 1, backgroundColor: palette.surfaceCard, borderRadius: radii.lg, padding: spacing.lg, gap: 4 }}>
+          <Text style={{ fontSize: 30, fontWeight: '800', color: palette.textPrimary }}>{completed.length}</Text>
+          <Text style={[typography.caption, { color: palette.textSecondary }]}>entrenamientos totales</Text>
+        </View>
+        <View style={{ flex: 1, backgroundColor: palette.surfaceCard, borderRadius: radii.lg, padding: spacing.lg, gap: 4 }}>
+          <Text style={{ fontSize: 30, fontWeight: '800', color: palette.textPrimary }}>{totalMinutes}</Text>
+          <Text style={[typography.caption, { color: palette.textSecondary }]}>minutos entrenados</Text>
+        </View>
       </View>
 
       {weeklyData.length > 0 ? (
-        <Card style={{ marginTop: spacing.lg }}>
-          <Text style={[typography.label, { color: palette.textSecondary, marginBottom: spacing.md }]}>
-            SESIONES POR SEMANA
-          </Text>
+        <View style={{ backgroundColor: palette.surfaceCard, borderRadius: radii.xl, padding: spacing.lg, marginTop: spacing.lg, gap: spacing.md }}>
+          <Text style={[typography.bodyStrong, { color: palette.textPrimary }]}>Sesiones por semana</Text>
           <BarChart
             data={weeklyData}
             barWidth={20}
@@ -89,26 +88,47 @@ export default function ProgressScreen() {
             xAxisLabelTextStyle={{ color: palette.textSecondary }}
             noOfSections={4}
           />
-        </Card>
+        </View>
       ) : null}
 
-      <Text style={[typography.label, { color: palette.textSecondary, marginTop: spacing.xl, marginBottom: spacing.sm }]}>
-        HISTORIAL
+      <Text style={[typography.h3, { color: palette.textPrimary, marginTop: spacing.xl, marginBottom: spacing.sm }]}>
+        Historial
       </Text>
       <View style={{ gap: spacing.sm }}>
         {(history ?? []).map((session) => (
-          <Card key={session.id} style={{ borderRadius: radii.md }}>
-            <View style={{ flexDirection: 'row', justifyContent: 'space-between' }}>
+          <View
+            key={session.id}
+            style={{
+              backgroundColor: palette.surfaceCard,
+              borderRadius: radii.lg,
+              padding: spacing.md,
+              flexDirection: 'row',
+              alignItems: 'center',
+              gap: spacing.md,
+            }}
+          >
+            <View
+              style={{
+                width: 40,
+                height: 40,
+                borderRadius: 12,
+                backgroundColor: palette.primaryDark,
+                alignItems: 'center',
+                justifyContent: 'center',
+              }}
+            >
+              <Ionicons name="barbell-outline" size={20} color={palette.highlight} />
+            </View>
+            <View style={{ flex: 1 }}>
               <Text style={[typography.bodyStrong, { color: palette.textPrimary }]}>
                 Día {session.dayNumber} · {session.focus}
               </Text>
-              <Text style={[typography.caption, { color: palette.textSecondary }]}>{session.status}</Text>
+              <Text style={[typography.caption, { color: palette.textSecondary, marginTop: 2 }]}>
+                {new Date(session.startedAt).toLocaleDateString()}
+                {session.durationSeconds ? ` · ${Math.round(session.durationSeconds / 60)} min` : ''}
+              </Text>
             </View>
-            <Text style={[typography.caption, { color: palette.textSecondary, marginTop: 4 }]}>
-              {new Date(session.startedAt).toLocaleDateString()}
-              {session.durationSeconds ? ` · ${Math.round(session.durationSeconds / 60)} min` : ''}
-            </Text>
-          </Card>
+          </View>
         ))}
         {(history ?? []).length === 0 ? (
           <Text style={[typography.body, { color: palette.textSecondary }]}>Todavía no entrenó ninguna sesión.</Text>
