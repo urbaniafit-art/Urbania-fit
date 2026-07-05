@@ -37,7 +37,7 @@ Contexto general del proyecto: leer `CLAUDE.md` (raíz). Reglas duras que NUNCA 
   - No activarlo globalmente si rompe los tests existentes: alcanza con que un test nuevo (`client.test.ts`) pueda abrir DB in-memory, correr las migraciones v1→v3 y verificar las tablas.
   - Verificar: `npm test` — los 45+ tests existentes siguen verdes y el test nuevo pasa.
 
-- [ ] **5. Tests de repos SQLite usando el mock de la tarea 4**
+- [x] **5. Tests de repos SQLite usando el mock de la tarea 4** — `sqliteRepos.test.ts`: sessionRepo (createSession/plan_snapshot round-trip/recordSet), notificationsRepo (defaults + round-trip de prefs), cycleRepo (dedupe de sugerencia de nivel de la tarea 1). Via jest.mock de '@/data/db/client' + '@/data/db/id' (expo-crypto no resuelve bajo Jest, ver nota Fase 7).
   - Solo si la tarea 4 quedó `[x]`. Tests nuevos en `urbania-fit/src/data/repositories/__tests__/`:
     - migraciones corren en orden y son idempotentes al reabrir;
     - `sessionRepo`: crear sesión, `recordSet(sessionId, itemOrder, setNumber)`, `plan_snapshot` round-trip (`updateSessionPlanSnapshot` + `getInProgressSession`);
