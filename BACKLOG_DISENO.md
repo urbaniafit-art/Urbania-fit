@@ -1,0 +1,44 @@
+# BACKLOG DISEÑO — implementar mockups (Fase 10)
+
+Fuente: `Urbania Fit - Mockups (standalone).html` (raíz) — 44 pantallas iOS premium modo oscuro 393x852 + variantes AM/FEM + estados + hoja de tokens.
+El HTML interno decodificado (los mockups reales) se extrae con el script de abajo si hace falta re-consultarlo:
+
+```python
+import re, io, json
+content = io.open("Urbania Fit - Mockups (standalone).html", encoding="utf-8").read()
+inner = json.loads(re.findall(r'<script[^>]*>(.*?)</script>', content, re.S)[3])
+# inner = HTML con las 57 pantallas; cada una: <!-- NN · NOMBRE --> + data-screen-label="NN Nombre"
+```
+
+Mismo protocolo que BACKLOG.md: una tarea por iteración → verificar (`npx tsc --noEmit` + `npm test` desde `urbania-fit/`) → commit → marcar `[x]`. `expo export --platform android` solo en la tarea de cierre. Reglas duras de CLAUDE.md siguen vigentes.
+
+## Hoja de tokens del diseño (referencia rápida)
+
+- NEUTRAL (onboarding/auth): bg `#0D0D0D` · surface `#1A1A1A` · card `#232323` · primary `#E8E8E8` · highlight `#C9A227` (dorado) · border `#2E2E2E` · text2 `#A0A0A0` · text3 `#6B6B6B`
+- MASCULINA: bg `#021024` · surface `#071A33` · card `#0A2340` · primary `#5483B3` · primaryDark `#052659` · highlight `#C1E8FF` · accent `#7DA0CA` · text2 `#9FB8CE` · text3 `#5A7590` · border `#052659`
+- FEMENINA: bg `#1A0F16` · surface `#241019` · card `#2E1721` · primary `#DC586D` · primaryDark `#A33757` · highlight `#FFBB94` · accent `#FB9590` · text2 `#D9B8C2` · text3 `#8C6B75` · border `#4C1D3D`
+- Comunes: success `#3DD68C` · danger `#E5484D`
+- Tipos (SF Pro/system, tamaño/peso): largeTitle 34/700 · title1 30/700 · title2 24/700 · headline 17/600 · body 17/400 · subhead 14-15/400 · footnote 13/400 · numXL 120/800 (reps player) · numTimer 72/800 (countdown)
+- Espaciado escala 4pt: 4·8·12·16·20·24·32 · margen horizontal pantalla 20
+- Radios: pill 999 · control 14-16 · card 18-20 · héroe 24 · sheet 28
+- Alturas: botón primario 56-60 · secundario 48 · chip 40-44 · campo 52-56 · tab bar ~84 · target mínimo 44x44
+- Gradiente CTA: primary → primaryDark a 135°
+- Adulto mayor: tipografía +2-4pt por rol, botón primario 72-84, margen 22-24 (variante futura, no bloquea)
+
+## Tareas
+
+- [ ] **1. Theme base: paletas + tokens** — actualizar `src/theme/palettes.ts` (neutral/masculina/femenina con los valores de arriba, agregando claves nuevas que falten: `primaryDark`, `accent`, `text3`) y `src/theme/tokens.ts` (escala tipográfica, spacing 4pt, radios, alturas). Mantener los nombres de claves existentes que ya usan las pantallas (no romper `palette.textPrimary` etc. — mapear: text2→textSecondary, agregar alias si hace falta). Verificar: tsc + jest.
+- [ ] **2. Componentes UI base** — `Button` (h56 primario con gradiente primary→primaryDark 135° vía expo-linear-gradient si ya está en deps, sino color sólido primaryDark; secundario h48; pill radius), `Card` (radius 18-20, bg card), `TextField` (h52-56), `Pill`/`ToggleChip` (h40-44, radius 999), `ProgressBar`, `ScreenContainer` (padding horizontal 20, bg del theme). Comparar contra mockups 01-05 y 19. Verificar: tsc + jest.
+- [ ] **3. Grupo A/B: onboarding + auth (mockups 01-06)** — bienvenida, login, crear cuenta, recuperar, nueva contraseña, huella. Paleta neutral con highlight dorado. Verificar: tsc + jest.
+- [ ] **4. Grupo C: setup wizard (mockups 07-18)** — 12 pasos; layout de pregunta title1 30/700, cards seleccionables, barra de progreso. Verificar: tsc + jest.
+- [ ] **5. Grupo D: núcleo (mockups 19-27)** — Home (19), Rutina del día (20), Player calentamiento/serie/descanso (21a-c, numXL 120 para reps y numTimer 72 para countdown), modal sustitución (22), resumen (23), ficha ejercicio (24), progreso (25), favoritos (26), soporte (27). El más grande — se puede partir en 5a (19-20), 5b (21a-c + 22), 5c (23-27) si una iteración no alcanza. Verificar: tsc + jest.
+- [ ] **6. Grupo E: contenido (mockups 28-40)** — nutrición, videos, comunidad, retos, artículos, búsqueda, rutinas explorar, crear rutina. Verificar: tsc + jest.
+- [ ] **7. Grupo F: perfil (mockups 41-44)** — perfil, editar, configuración, notificaciones. Verificar: tsc + jest.
+- [ ] **8. Estados (EST-A/B/C)** — skeleton de carga, vacío, error: alinear `ErrorState` y los empty states existentes al diseño; skeleton solo si el mockup lo pide en pantallas core. Verificar: tsc + jest.
+- [ ] **9. Cierre** — `expo-doctor` + `expo export --platform android` + probar en web (`npx expo start --web`) + actualizar CLAUDE.md (sección Fase 10 + fila registro). Variantes AM/FEM de mockups son referencia de theming (ya cubierto por ThemeProvider por género); la variante tipográfica AM queda anotada como pendiente futuro, no bloquea.
+
+## Notas
+
+- Los mockups usan paleta masculina como principal en grupos C-F; la femenina es la misma estructura con su paleta — el ThemeProvider ya resuelve esto, NO duplicar pantallas.
+- Pantalla por pantalla: consultar el mockup correspondiente en el HTML decodificado (buscar `data-screen-label="NN ..."`) antes de tocar la pantalla real.
+- No tocar lógica (hooks/stores/engine/repos): esta fase es solo presentación.
