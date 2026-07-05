@@ -19,7 +19,7 @@ export function ScreenContainer({ children, scroll = true, style, edges = ['top'
   const paddingStyle = {
     paddingTop: edges.includes('top') ? insets.top + spacing.md : spacing.md,
     paddingBottom: edges.includes('bottom') ? insets.bottom + spacing.md : spacing.md,
-    paddingHorizontal: spacing.lg,
+    paddingHorizontal: spacing.page,
   };
 
   if (scroll) {

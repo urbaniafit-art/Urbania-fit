@@ -20,7 +20,7 @@ export function TextField({ label, error, style, ...inputProps }: TextFieldProps
           {
             backgroundColor: palette.surface,
             borderRadius: radii.md,
-            paddingVertical: spacing.md,
+            minHeight: 52,
             paddingHorizontal: spacing.lg,
             color: palette.textPrimary,
             fontSize: typography.body.fontSize,

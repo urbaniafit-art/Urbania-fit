@@ -16,7 +16,8 @@ export function ToggleChip({ label, selected, onPress }: ToggleChipProps) {
     <Pressable
       onPress={onPress}
       style={{
-        paddingVertical: spacing.sm,
+        minHeight: 40,
+        justifyContent: 'center',
         paddingHorizontal: spacing.md,
         borderRadius: radii.pill,
         backgroundColor: selected ? palette.primary : palette.surface,
