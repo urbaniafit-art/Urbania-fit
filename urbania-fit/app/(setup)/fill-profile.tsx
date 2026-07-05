@@ -26,6 +26,7 @@ export default function FillProfileStepScreen() {
 
   return (
     <SetupStepLayout
+      step={12}
       title={strings.setup.fillProfileTitle}
       onContinue={onFinish}
       continueLabel={strings.setup.finishSetup}

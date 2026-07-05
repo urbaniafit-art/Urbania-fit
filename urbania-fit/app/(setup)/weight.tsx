@@ -31,6 +31,7 @@ export default function WeightStepScreen() {
 
   return (
     <SetupStepLayout
+      step={3}
       title={`${strings.setup.weightTitle} (${strings.setup.weightUnit})`}
       onContinue={onContinue}
       continueDisabled={!isValid}

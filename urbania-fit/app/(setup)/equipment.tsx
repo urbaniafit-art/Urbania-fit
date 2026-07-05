@@ -52,6 +52,7 @@ export default function EquipmentStepScreen() {
 
   return (
     <SetupStepLayout
+      step={10}
       title={strings.setup.equipmentTitle}
       body={strings.setup.equipmentBody}
       onContinue={onContinue}

@@ -37,6 +37,7 @@ export default function LevelStepScreen() {
 
   return (
     <SetupStepLayout
+      step={9}
       title={strings.setup.levelTitle}
       onContinue={onContinue}
       continueDisabled={level == null}

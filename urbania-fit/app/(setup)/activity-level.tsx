@@ -38,6 +38,7 @@ export default function ActivityLevelStepScreen() {
 
   return (
     <SetupStepLayout
+      step={6}
       title={strings.setup.activityTitle}
       onContinue={onContinue}
       continueDisabled={!level}

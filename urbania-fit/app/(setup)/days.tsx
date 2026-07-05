@@ -40,6 +40,7 @@ export default function DaysStepScreen() {
 
   return (
     <SetupStepLayout
+      step={8}
       title={strings.setup.daysTitle}
       onContinue={onContinue}
       continueDisabled={days == null}

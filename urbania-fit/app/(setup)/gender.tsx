@@ -32,6 +32,7 @@ export default function GenderStepScreen() {
 
   return (
     <SetupStepLayout
+      step={1}
       title={strings.setup.genderTitle}
       body={strings.setup.genderBody}
       onContinue={onContinue}
@@ -40,8 +41,18 @@ export default function GenderStepScreen() {
       showBack={false}
     >
       <View style={{ gap: spacing.md }}>
-        <SelectableCard label={strings.setup.female} selected={gender === 'femenino'} onPress={() => setGender('femenino')} />
-        <SelectableCard label={strings.setup.male} selected={gender === 'masculino'} onPress={() => setGender('masculino')} />
+        <SelectableCard
+          label={strings.setup.male}
+          icon="male"
+          selected={gender === 'masculino'}
+          onPress={() => setGender('masculino')}
+        />
+        <SelectableCard
+          label={strings.setup.female}
+          icon="female"
+          selected={gender === 'femenino'}
+          onPress={() => setGender('femenino')}
+        />
       </View>
     </SetupStepLayout>
   );

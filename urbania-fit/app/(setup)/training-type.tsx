@@ -52,6 +52,7 @@ export default function TrainingTypeStepScreen() {
 
   return (
     <SetupStepLayout
+      step={7}
       title={strings.setup.trainingTypeTitle}
       onContinue={onContinue}
       continueDisabled={!leafChoice}

@@ -30,6 +30,7 @@ export default function InjuriesStepScreen() {
 
   return (
     <SetupStepLayout
+      step={11}
       title={strings.setup.injuriesTitle}
       onContinue={onAccept}
       continueLabel={strings.setup.disclaimerAccept}

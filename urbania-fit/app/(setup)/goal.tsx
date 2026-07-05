@@ -38,6 +38,7 @@ export default function GoalStepScreen() {
 
   return (
     <SetupStepLayout
+      step={5}
       title={strings.setup.goalTitle}
       onContinue={onContinue}
       continueDisabled={!goal}

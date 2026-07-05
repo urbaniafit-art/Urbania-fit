@@ -31,6 +31,7 @@ export default function AgeStepScreen() {
 
   return (
     <SetupStepLayout
+      step={2}
       title={strings.setup.ageTitle}
       onContinue={onContinue}
       continueDisabled={!isValid}

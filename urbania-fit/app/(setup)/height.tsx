@@ -31,6 +31,7 @@ export default function HeightStepScreen() {
 
   return (
     <SetupStepLayout
+      step={4}
       title={`${strings.setup.heightTitle} (${strings.setup.heightUnit})`}
       onContinue={onContinue}
       continueDisabled={!isValid}
