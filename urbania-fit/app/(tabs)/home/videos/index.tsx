@@ -2,9 +2,10 @@ import { Ionicons } from '@expo/vector-icons';
 import { useQuery } from '@tanstack/react-query';
 import { useRouter } from 'expo-router';
 import React from 'react';
-import { ActivityIndicator, Pressable, Text, View } from 'react-native';
+import { ActivityIndicator, Image, Pressable, Text, View } from 'react-native';
 
 import { Card, ErrorState, ScreenContainer } from '@/components/ui';
+import { getImageSource } from '@/assets/imageMap';
 import { getRepos } from '@/data/repositories';
 import { strings } from '@/i18n/es';
 import { useTheme } from '@/theme';
@@ -36,35 +37,43 @@ export default function VideosScreen() {
         ) : error ? (
           <ErrorState onRetry={refetch} />
         ) : videos && videos.length > 0 ? (
-          videos.map((video) => (
-            <Pressable
-              key={video.id}
-              onPress={() => router.push({ pathname: '/(tabs)/home/videos/[videoId]', params: { videoId: video.id } })}
-            >
-              <Card>
-                <View style={{ flexDirection: 'row', alignItems: 'center', gap: spacing.md }}>
-                  <View
-                    style={{
-                      width: 56,
-                      height: 56,
-                      borderRadius: radii.md,
-                      backgroundColor: palette.surface,
-                      alignItems: 'center',
-                      justifyContent: 'center',
-                    }}
-                  >
-                    <Ionicons name="play" color={palette.highlight} size={24} />
+          videos.map((video) => {
+            const imageSource = getImageSource('video', video.id);
+            return (
+              <Pressable
+                key={video.id}
+                onPress={() => router.push({ pathname: '/(tabs)/home/videos/[videoId]', params: { videoId: video.id } })}
+              >
+                <Card>
+                  <View style={{ flexDirection: 'row', alignItems: 'center', gap: spacing.md }}>
+                    <View
+                      style={{
+                        width: 56,
+                        height: 56,
+                        borderRadius: radii.md,
+                        backgroundColor: palette.surface,
+                        alignItems: 'center',
+                        justifyContent: 'center',
+                        overflow: 'hidden',
+                      }}
+                    >
+                      {imageSource ? (
+                        <Image source={imageSource} style={{ width: 56, height: 56 }} resizeMode="cover" />
+                      ) : (
+                        <Ionicons name="play" color={palette.highlight} size={24} />
+                      )}
+                    </View>
+                    <View style={{ flex: 1 }}>
+                      <Text style={[typography.bodyStrong, { color: palette.textPrimary }]}>{video.title}</Text>
+                      <Text style={[typography.caption, { color: palette.textSecondary, marginTop: spacing.xs }]}>
+                        {video.category} · {formatDuration(video.durationSeconds)}
+                      </Text>
+                    </View>
                   </View>
-                  <View style={{ flex: 1 }}>
-                    <Text style={[typography.bodyStrong, { color: palette.textPrimary }]}>{video.title}</Text>
-                    <Text style={[typography.caption, { color: palette.textSecondary, marginTop: spacing.xs }]}>
-                      {video.category} · {formatDuration(video.durationSeconds)}
-                    </Text>
-                  </View>
-                </View>
-              </Card>
-            </Pressable>
-          ))
+                </Card>
+              </Pressable>
+            );
+          })
         ) : (
           <Text style={[typography.body, { color: palette.textSecondary }]}>{strings.videos.empty}</Text>
         )}

@@ -2,16 +2,17 @@ import { Ionicons } from '@expo/vector-icons';
 import { useQuery, useQueryClient } from '@tanstack/react-query';
 import { useLocalSearchParams } from 'expo-router';
 import React from 'react';
-import { ActivityIndicator, Pressable, Text, View } from 'react-native';
+import { ActivityIndicator, Image, Pressable, Text, View } from 'react-native';
 
 import { Pill, ScreenContainer } from '@/components/ui';
+import { getImageSource } from '@/assets/imageMap';
 import { getRepos } from '@/data/repositories';
 import { strings } from '@/i18n/es';
 import { useAuthStore } from '@/stores/authStore';
 import { useTheme } from '@/theme';
 
 export default function ArticleDetailScreen() {
-  const { palette, spacing, typography } = useTheme();
+  const { palette, spacing, typography, radii } = useTheme();
   const { articleId } = useLocalSearchParams<{ articleId: string }>();
   const userId = useAuthStore((s) => s.userId)!;
   const queryClient = useQueryClient();
@@ -45,8 +46,18 @@ export default function ArticleDetailScreen() {
     );
   }
 
+  const imageSource = getImageSource('article', article.id);
+
   return (
     <ScreenContainer>
+      {imageSource ? (
+        <Image
+          source={imageSource}
+          style={{ width: '100%', height: 220, borderRadius: radii.lg, marginTop: spacing.lg }}
+          resizeMode="cover"
+        />
+      ) : null}
+
       <View style={{ flexDirection: 'row', justifyContent: 'space-between', alignItems: 'flex-start', marginTop: spacing.xl }}>
         <Text style={[typography.h1, { color: palette.textPrimary, flex: 1 }]}>{article.title}</Text>
         <Pressable onPress={toggleFavorite}>

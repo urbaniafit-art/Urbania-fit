@@ -1,10 +1,11 @@
 import { useQuery } from '@tanstack/react-query';
 import { useRouter } from 'expo-router';
 import React, { useState } from 'react';
-import { ActivityIndicator, Pressable, Text, View } from 'react-native';
+import { ActivityIndicator, Image, Pressable, Text, View } from 'react-native';
 
 import { Card, ErrorState, ScreenContainer } from '@/components/ui';
 import { ToggleChip } from '@/components/setup/ToggleChip';
+import { getImageSource } from '@/assets/imageMap';
 import { getRepos } from '@/data/repositories';
 import type { Meal } from '@/data/repositories/interfaces';
 import { strings } from '@/i18n/es';
@@ -17,7 +18,7 @@ const MEAL_TYPES: Array<{ id: Meal['mealType']; label: string }> = [
 ];
 
 export default function NutritionScreen() {
-  const { palette, spacing, typography } = useTheme();
+  const { palette, spacing, typography, radii } = useTheme();
   const router = useRouter();
   const [mealType, setMealType] = useState<Meal['mealType']>('breakfast');
 
@@ -44,21 +45,35 @@ export default function NutritionScreen() {
         ) : error ? (
           <ErrorState onRetry={refetch} />
         ) : meals && meals.length > 0 ? (
-          meals.map((meal) => (
-            <Pressable
-              key={meal.id}
-              onPress={() =>
-                router.push({ pathname: '/(tabs)/home/nutrition/[mealId]', params: { mealId: meal.id } })
-              }
-            >
-              <Card>
-                <Text style={[typography.bodyStrong, { color: palette.textPrimary }]}>{meal.title}</Text>
-                <Text style={[typography.caption, { color: palette.textSecondary, marginTop: spacing.xs }]}>
-                  {meal.kcal} {strings.nutrition.kcal}
-                </Text>
-              </Card>
-            </Pressable>
-          ))
+          meals.map((meal) => {
+            const imageSource = getImageSource('meal', meal.id);
+            return (
+              <Pressable
+                key={meal.id}
+                onPress={() =>
+                  router.push({ pathname: '/(tabs)/home/nutrition/[mealId]', params: { mealId: meal.id } })
+                }
+              >
+                <Card>
+                  <View style={{ flexDirection: 'row', alignItems: 'center', gap: spacing.md }}>
+                    {imageSource ? (
+                      <Image
+                        source={imageSource}
+                        style={{ width: 56, height: 56, borderRadius: radii.md }}
+                        resizeMode="cover"
+                      />
+                    ) : null}
+                    <View style={{ flex: 1 }}>
+                      <Text style={[typography.bodyStrong, { color: palette.textPrimary }]}>{meal.title}</Text>
+                      <Text style={[typography.caption, { color: palette.textSecondary, marginTop: spacing.xs }]}>
+                        {meal.kcal} {strings.nutrition.kcal}
+                      </Text>
+                    </View>
+                  </View>
+                </Card>
+              </Pressable>
+            );
+          })
         ) : (
           <Text style={[typography.body, { color: palette.textSecondary }]}>{strings.nutrition.empty}</Text>
         )}

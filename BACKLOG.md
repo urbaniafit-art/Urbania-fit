@@ -26,7 +26,7 @@ Contexto general del proyecto: leer `CLAUDE.md` (raíz). Reglas duras que NUNCA 
   - Por sección: formato sugerido (jpg/png/mp4), tamaño/aspect ratio sugerido, y en qué pantalla se muestra.
   - Verificar: solo lectura del documento (sin comandos); confirmar que el conteo de ejercicios listados = 215.
 
-- [ ] **3. `imageMap.ts` + carpeta de placeholders**
+- [x] **3. `imageMap.ts` + carpeta de placeholders** — mapa vacio (`getImageSource`) cableado en exercise/[exerciseId], nutrition (index+[mealId]), videos (index+[videoId], fallback Ionicons intacto), articles (index+[articleId]); con el mapa vacio la app se ve igual que antes.
   - Crear `urbania-fit/src/assets/images/placeholders/` (con `.gitkeep`) y `urbania-fit/src/assets/imageMap.ts`: función `getImageSource(kind: 'exercise'|'meal'|'video'|'article', id: string): ImageSourcePropType | null` sobre un mapa `Record<string, ...>` que hoy arranca vacío (las imágenes reales llegan después).
   - Cablear en: `app/(tabs)/home/workout/exercise/[exerciseId].tsx`, `nutrition/index.tsx` + `[mealId].tsx`, `videos/index.tsx` + `[videoId].tsx`, `articles/index.tsx` + `[articleId].tsx`. Regla: si `getImageSource` devuelve null, se mantiene EXACTAMENTE el fallback actual de Ionicons — con el mapa vacío la app se ve idéntica a hoy.
   - Verificar: `npx tsc --noEmit` + `npm test` + `npx expo export --platform android` (desde `urbania-fit/`).
