@@ -66,6 +66,11 @@ export interface ICycleRepo {
   setSlotFavorite(userId: string, slotId: string, exerciseId: string): Promise<void>;
   getVariantSelection(userId: string, progressionGroupId: string): Promise<string | null>;
   setVariantSelection(userId: string, progressionGroupId: string, exerciseId: string): Promise<void>;
+  /** true si ya se le mostró esta sugerencia de nivel (dedupe, no repetir hasta que cambie de nivel). */
+  hasLevelSuggestionBeenShown(userId: string, triggerKind: 'felt_easy' | 'three_months'): Promise<boolean>;
+  recordLevelSuggestion(userId: string, triggerKind: 'felt_easy' | 'three_months', suggestedAt: string): Promise<void>;
+  /** Limpia las sugerencias registradas (llamar al subir de nivel o reiniciar ciclo) para que puedan volver a ofrecerse en el nuevo nivel. */
+  clearLevelSuggestions(userId: string): Promise<void>;
 }
 
 export interface ISessionRepo {

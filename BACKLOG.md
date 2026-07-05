@@ -11,7 +11,7 @@ Contexto general del proyecto: leer `CLAUDE.md` (raíz). Reglas duras que NUNCA 
 
 ## Tareas
 
-- [ ] **1. Dedupe de sugerencia de nivel (`level_suggestion_events`)**
+- [x] **1. Dedupe de sugerencia de nivel (`level_suggestion_events`)** — tabla ya existía desde v1 (no hizo falta migración v3); implementado en `ICycleRepo`/`sqliteCycleRepo` + cableado en `summary.tsx` (incluye `clearLevelSuggestions` al aceptar subir de nivel).
   - Problema: hoy cada sesión que cumple un trigger (`felt_easy` / `three_months`) vuelve a ofrecer subir de nivel (ver `app/(tabs)/home/workout/summary.tsx`). Hay que registrar que ya se ofreció y no repetir por el mismo trigger mientras el usuario siga en el mismo nivel.
   - Migración `v3` nueva en `urbania-fit/src/data/db/schema.sql.ts`: tabla `level_suggestion_events (id TEXT PRIMARY KEY, user_id TEXT NOT NULL, trigger_type TEXT NOT NULL, level INTEGER NOT NULL, created_at TEXT NOT NULL)`.
   - Extender la interfaz que mejor encaje en `urbania-fit/src/data/repositories/interfaces.ts` (leerla primero; probablemente `ICycleRepo` porque el nivel vive ahí) con `hasLevelSuggestionBeenShown(userId, triggerType, level): Promise<boolean>` y `recordLevelSuggestion(userId, triggerType, level): Promise<void>`, e implementar en el repo sqlite correspondiente.

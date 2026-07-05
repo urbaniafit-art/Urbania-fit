@@ -96,4 +96,30 @@ export const sqliteCycleRepo: ICycleRepo = {
       [userId, progressionGroupId, exerciseId]
     );
   },
+
+  async hasLevelSuggestionBeenShown(userId: string, triggerKind: 'felt_easy' | 'three_months'): Promise<boolean> {
+    const db = await getDb();
+    const row = await db.getFirstAsync<{ id: number }>(
+      'SELECT id FROM level_suggestion_events WHERE user_id = ? AND trigger_kind = ?',
+      [userId, triggerKind]
+    );
+    return row != null;
+  },
+
+  async recordLevelSuggestion(
+    userId: string,
+    triggerKind: 'felt_easy' | 'three_months',
+    suggestedAt: string
+  ): Promise<void> {
+    const db = await getDb();
+    await db.runAsync(
+      'INSERT INTO level_suggestion_events (user_id, trigger_kind, suggested_at) VALUES (?, ?, ?)',
+      [userId, triggerKind, suggestedAt]
+    );
+  },
+
+  async clearLevelSuggestions(userId: string): Promise<void> {
+    const db = await getDb();
+    await db.runAsync('DELETE FROM level_suggestion_events WHERE user_id = ?', [userId]);
+  },
 };

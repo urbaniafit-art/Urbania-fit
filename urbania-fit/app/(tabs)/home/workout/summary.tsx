@@ -3,6 +3,7 @@ import React, { useState } from 'react';
 import { Text, View } from 'react-native';
 
 import { Button, Card, ScreenContainer } from '@/components/ui';
+import { getRepos } from '@/data/repositories';
 import { evaluateTriggers, toISODate } from '@/engine';
 import { useCatalog } from '@/hooks/useCatalog';
 import { useCycleState } from '@/hooks/useCycleState';
@@ -41,9 +42,14 @@ export default function SessionSummaryScreen() {
           levelStartedAt: cycleState.levelStartedAt,
           today: toISODate(new Date()),
         });
-        if (suggestions.length > 0) {
-          setSuggestion(suggestions[0].trigger);
-          return;
+        const cycleRepo = getRepos().cycle;
+        for (const s of suggestions) {
+          const alreadyShown = await cycleRepo.hasLevelSuggestionBeenShown(userId, s.trigger);
+          if (!alreadyShown) {
+            await cycleRepo.recordLevelSuggestion(userId, s.trigger, s.suggestedAt);
+            setSuggestion(s.trigger);
+            return;
+          }
         }
       }
       clearSession();
@@ -57,6 +63,7 @@ export default function SessionSummaryScreen() {
     if (!profile) return;
     const newLevel = Math.min(3, (profile.level ?? 1) + 1);
     await update(userId, { level: newLevel });
+    await getRepos().cycle.clearLevelSuggestions(userId);
     clearSession();
     router.replace('/(tabs)/home');
   }
