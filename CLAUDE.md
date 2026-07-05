@@ -189,6 +189,44 @@ Auth migrada del mock local a Supabase Auth (solo auth — **todos los datos sig
 | 6 — Perfil/settings/sistema | ✅ completa (sin probar en emulador) | `tsc --noEmit` limpio · `jest` 45/45 verde · `expo-doctor` 20/20 · `expo export --platform android` bundlea sin error · **falta**: probar interactivamente (recordatorio, cambio de contraseña, logout) | 2026-07-04 |
 | 7 — Endurecimiento | ✅ completa (sin probar en emulador) | `tsc --noEmit` limpio · `jest` 45/45 verde · `expo-doctor` 20/20 · `expo export --platform android` bundlea 2427 módulos sin error · `SUPABASE_MIGRATION.md` y `docs/qa-checklist.md` escritos | 2026-07-04 |
 | 8 — Supabase Auth + Google | ✅ código completo (falta config del usuario) | `tsc --noEmit` limpio · `jest` 45/45 verde · `expo export` android y web bundlean sin error · **falta**: completar `docs/SUPABASE_SETUP_GUIA.md` (proyecto Supabase + Google Cloud) y probar login/Google/recovery en web y Expo Go | 2026-07-05 |
+| 9 — Pendientes de código vía loop | ✅ completa | `tsc --noEmit` limpio · `jest` 54/54 verde · `expo-doctor` 20/20 · `expo export --platform android` bundlea sin error · dedupe de sugerencia de nivel, `docs/IMAGENES_REQUERIDAS.md`, `imageMap.ts` + placeholders cableados, mock in-memory de expo-sqlite + tests de repos | 2026-07-05 |
+
+## Pendientes de codigo via loop (Fase 9 -- completo)
+
+Backlog chico ejecutado siguiendo `BACKLOG.md` (raiz del proyecto), un commit
+por tarea sobre el repo git inicializado en esta fase (`git init` +
+`.gitignore` raiz; `.env` con las claves de Supabase queda fuera del repo,
+verificado antes del primer commit).
+
+- **Dedupe de sugerencia de nivel**: la tabla `level_suggestion_events` ya
+  existia desde el schema v1 sin usarse -- se ceblo en
+  `ICycleRepo.hasLevelSuggestionBeenShown`/`recordLevelSuggestion`/
+  `clearLevelSuggestions` y en `summary.tsx`. Cierra el pendiente abierto
+  desde la Fase 4.
+- **`docs/IMAGENES_REQUERIDAS.md`**: checklist para el entrenador con los 215
+  ejercicios + 8 articulos + 6 videos + 9 comidas + assets de marca/avatares,
+  formato sugerido y pantalla donde se usa cada uno.
+- **`imageMap.ts` + placeholders**: `src/assets/imageMap.ts` (mapa id->require,
+  hoy vacio) + `src/assets/images/placeholders/{exercise,meal,video,article}/`.
+  Cableado en ficha de ejercicio, nutricion, videos y articulos (lista +
+  detalle); con el mapa vacio la app se ve igual que antes -- las imagenes
+  reales se agregan de a poco sin tocar pantallas.
+- **Mock in-memory de expo-sqlite para tests**: `better-sqlite3` como
+  devDependency + `src/data/db/__tests__/testDb.ts` (wrapper con el subset
+  async getFirstAsync/getAllAsync/runAsync/execAsync/withTransactionAsync que
+  usan los repos). `client.test.ts` corre las migraciones v1->v2 contra una DB
+  en memoria y verifica tablas + idempotencia, sin tocar `client.ts` ni
+  `jest.config.js`.
+- **Tests de repos SQLite**: `sqliteRepos.test.ts` prueba `sqliteSessionRepo`
+  (createSession, `plan_snapshot` round-trip, `recordSet`),
+  `sqliteNotificationsRepo` (defaults + round-trip de reminder prefs) y el
+  dedupe de nivel de `sqliteCycleRepo`, via `jest.mock('@/data/db/client')` +
+  `jest.mock('@/data/db/id')` (expo-crypto no resuelve bajo Jest, mismo motivo
+  que el smoke test de navegacion descartado en la Fase 7).
+
+**Verificacion real**: `tsc --noEmit` limpio · `jest` 54/54 verde (45 previos +
+2 de `client.test.ts` + 7 de `sqliteRepos.test.ts`) · `expo-doctor` 20/20 ·
+`expo export --platform android` bundlea sin error.
 
 ## Comandos
 

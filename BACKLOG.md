@@ -45,7 +45,7 @@ Contexto general del proyecto: leer `CLAUDE.md` (raíz). Reglas duras que NUNCA 
     - repo de la tarea 1: `hasLevelSuggestionBeenShown`/`recordLevelSuggestion`.
   - Verificar: `npm test` completo verde.
 
-- [ ] **6. Cierre**
+- [x] **6. Cierre** — tsc/jest/expo-doctor/expo export verdes, CLAUDE.md actualizado con Fase 9 y fila en el registro de avance.
   - Correr desde `urbania-fit/`: `npx tsc --noEmit`, `npm test`, `npx expo-doctor`, `npx expo export --platform android`.
   - Actualizar `CLAUDE.md` raíz: sección nueva "## Pendientes de código vía loop (Fase 9)" con lo hecho/bloqueado + fila en el Registro de avance.
   - Commit final.
