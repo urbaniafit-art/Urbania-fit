@@ -1,8 +1,9 @@
+import { Ionicons } from '@expo/vector-icons';
 import { useLocalSearchParams, useRouter } from 'expo-router';
 import React, { useEffect, useState } from 'react';
-import { ActivityIndicator, Text, View } from 'react-native';
+import { ActivityIndicator, Pressable, Text, View } from 'react-native';
 
-import { Card, ScreenContainer } from '@/components/ui';
+import { ScreenContainer } from '@/components/ui';
 import { getRepos } from '@/data/repositories';
 import { getVariantOptions, VariantOption } from '@/engine';
 import { useCatalog } from '@/hooks/useCatalog';
@@ -61,35 +62,78 @@ export default function VariantsScreen() {
 
   return (
     <ScreenContainer>
-      <Text style={[typography.h1, { color: palette.textPrimary, marginTop: spacing.xl }]}>Variantes</Text>
-      <Text style={[typography.body, { color: palette.textSecondary, marginTop: spacing.xs }]}>
-        Reemplazo válido solo para esta sesión.
+      <View
+        style={{
+          width: 40,
+          height: 5,
+          borderRadius: 3,
+          backgroundColor: palette.textMuted,
+          alignSelf: 'center',
+          marginBottom: spacing.md,
+        }}
+      />
+      <Text style={[typography.h2, { color: palette.textPrimary }]}>Sustituir ejercicio</Text>
+      <Text style={[typography.caption, { color: palette.textSecondary, marginTop: 4 }]}>
+        El cambio aplica solo a esta sesión.
       </Text>
 
-      <View style={{ marginTop: spacing.xl, gap: spacing.sm }}>
+      <View style={{ marginTop: spacing.lg, gap: spacing.md }}>
         {options.length === 0 ? (
           <Text style={[typography.body, { color: palette.textSecondary }]}>No hay variantes disponibles.</Text>
         ) : null}
-        {options.map((option) => (
-          <Card
-            key={option.exercise.id}
-            style={{
-              opacity: option.available ? 1 : 0.5,
-              borderRadius: radii.lg,
-            }}
-          >
-            <Text
+        {options.map((option) => {
+          const isCurrent = option.exercise.id === item.exercise.id;
+          const equipment = index?.equipmentById.get(option.exercise.equipmentTypeId);
+
+          return (
+            <Pressable
+              key={option.exercise.id}
               onPress={() => choose(option)}
-              style={[typography.bodyStrong, { color: palette.textPrimary }]}
+              disabled={!option.available}
+              style={{
+                backgroundColor: palette.surfaceCard,
+                borderRadius: radii.lg,
+                padding: spacing.md,
+                flexDirection: 'row',
+                alignItems: 'center',
+                gap: spacing.md,
+                opacity: option.available ? 1 : 0.5,
+                borderWidth: isCurrent ? 1.5 : 0,
+                borderColor: palette.primary,
+              }}
             >
-              {option.exercise.name}
-            </Text>
-            <Text style={[typography.caption, { color: palette.textSecondary, marginTop: 4 }]}>
-              {option.kind === 'progression' ? 'Variante de progresión' : 'Sustitución'}
-              {!option.available ? ' · sin el equipamiento necesario' : ''}
-            </Text>
-          </Card>
-        ))}
+              <View style={{ flex: 1 }}>
+                <Text style={[typography.bodyStrong, { color: palette.textPrimary }]}>{option.exercise.name}</Text>
+                {!option.available ? (
+                  <View style={{ flexDirection: 'row', alignItems: 'center', gap: 4, marginTop: 2 }}>
+                    <Ionicons name="alert-circle" size={14} color={palette.danger} />
+                    <Text style={{ fontSize: 13, color: palette.danger }}>Falta: {equipment?.name ?? 'equipamiento'}</Text>
+                  </View>
+                ) : (
+                  <Text style={[typography.caption, { color: palette.textSecondary, marginTop: 2 }]}>
+                    {equipment?.name ?? (option.kind === 'progression' ? 'Variante de progresión' : 'Sustitución')}
+                  </Text>
+                )}
+              </View>
+              {option.available ? (
+                <View
+                  style={{
+                    width: 26,
+                    height: 26,
+                    borderRadius: 13,
+                    backgroundColor: isCurrent ? palette.primary : 'transparent',
+                    borderWidth: isCurrent ? 0 : 1.5,
+                    borderColor: palette.textMuted,
+                    alignItems: 'center',
+                    justifyContent: 'center',
+                  }}
+                >
+                  {isCurrent ? <Ionicons name="checkmark" size={16} color="#FFFFFF" /> : null}
+                </View>
+              ) : null}
+            </Pressable>
+          );
+        })}
       </View>
     </ScreenContainer>
   );
