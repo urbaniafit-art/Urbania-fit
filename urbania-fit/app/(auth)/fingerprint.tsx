@@ -1,3 +1,4 @@
+import { Ionicons } from '@expo/vector-icons';
 import * as LocalAuthentication from 'expo-local-authentication';
 import * as SecureStore from 'expo-secure-store';
 import React, { useEffect, useState } from 'react';
@@ -46,20 +47,39 @@ export default function FingerprintScreen() {
 
   return (
     <ScreenContainer scroll={false}>
-      <View style={{ flex: 1, justifyContent: 'center', gap: spacing.lg }}>
-        <Text style={[typography.h1, { color: palette.textPrimary, textAlign: 'center' }]}>
+      <View style={{ flex: 1, alignItems: 'center', justifyContent: 'center', gap: spacing.lg }}>
+        <View
+          style={{
+            width: 120,
+            height: 120,
+            borderRadius: 60,
+            backgroundColor: palette.surface,
+            borderWidth: 1,
+            borderColor: palette.border,
+            alignItems: 'center',
+            justifyContent: 'center',
+          }}
+        >
+          <Ionicons name="finger-print" size={60} color={palette.highlight} />
+        </View>
+        <Text style={[typography.h2, { color: palette.textPrimary, fontSize: 28, textAlign: 'center' }]}>
           {strings.auth.fingerprintTitle}
         </Text>
-        <Text style={[typography.body, { color: palette.textSecondary, textAlign: 'center' }]}>
+        <Text
+          style={[
+            typography.body,
+            { color: palette.textSecondary, textAlign: 'center', maxWidth: 300 },
+          ]}
+        >
           {strings.auth.fingerprintBody}
         </Text>
+      </View>
 
-        <View style={{ marginTop: spacing.xl, gap: spacing.md }}>
-          {supported ? (
-            <Button label={strings.auth.enableFingerprint} onPress={enableFingerprint} loading={loading} />
-          ) : null}
-          <Button label={strings.auth.fingerprintSkip} variant="ghost" onPress={proceed} />
-        </View>
+      <View style={{ gap: spacing.md }}>
+        {supported ? (
+          <Button label={strings.auth.enableFingerprint} onPress={enableFingerprint} loading={loading} />
+        ) : null}
+        <Button label={strings.auth.fingerprintSkip} variant="ghost" onPress={proceed} />
       </View>
     </ScreenContainer>
   );

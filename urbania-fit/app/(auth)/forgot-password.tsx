@@ -2,7 +2,7 @@ import React, { useState } from 'react';
 import { Text, View } from 'react-native';
 
 import { authService } from '@/auth';
-import { Button, ScreenContainer, TextField } from '@/components/ui';
+import { BackButton, Button, ScreenContainer, TextField } from '@/components/ui';
 import { strings } from '@/i18n/es';
 import { useTheme } from '@/theme';
 
@@ -28,14 +28,20 @@ export default function ForgotPasswordScreen() {
 
   return (
     <ScreenContainer>
-      <Text style={[typography.h1, { color: palette.textPrimary, marginTop: spacing.xl }]}>
-        {strings.auth.forgotPasswordTitle}
-      </Text>
-      <Text style={[typography.body, { color: palette.textSecondary, marginTop: spacing.sm }]}>
+      <View style={{ flexDirection: 'row', alignItems: 'center' }}>
+        <BackButton />
+        <Text
+          style={[typography.h3, { color: palette.textPrimary, flex: 1, textAlign: 'center', marginRight: 44 }]}
+        >
+          {strings.auth.forgotPasswordTitle}
+        </Text>
+      </View>
+
+      <Text style={[typography.body, { color: palette.textSecondary, marginTop: spacing.xl }]}>
         {strings.auth.forgotPasswordBody}
       </Text>
 
-      <View style={{ marginTop: spacing.xxl, gap: spacing.lg }}>
+      <View style={{ marginTop: spacing.xl, gap: spacing.lg }}>
         <TextField
           label={strings.auth.email}
           value={email}

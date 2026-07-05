@@ -2,7 +2,7 @@ import { Link } from 'expo-router';
 import React, { useState } from 'react';
 import { Text, View } from 'react-native';
 
-import { Button, ScreenContainer, TextField } from '@/components/ui';
+import { BackButton, Button, ScreenContainer, TextField } from '@/components/ui';
 import { navigateAfterAuth } from '@/features/setup/usePostAuthNavigation';
 import { strings } from '@/i18n/es';
 import { useAuthStore } from '@/stores/authStore';
@@ -48,11 +48,16 @@ export default function LoginScreen() {
 
   return (
     <ScreenContainer>
-      <Text style={[typography.h1, { color: palette.textPrimary, marginTop: spacing.xl }]}>
-        {strings.auth.loginTitle}
-      </Text>
+      <BackButton />
 
-      <View style={{ marginTop: spacing.xxl, gap: spacing.lg }}>
+      <View style={{ marginTop: spacing.xl, gap: spacing.xs }}>
+        <Text style={[typography.h2, { color: palette.textPrimary, fontSize: 32 }]}>
+          {strings.auth.loginTitle}
+        </Text>
+        <Text style={[typography.body, { color: palette.textSecondary }]}>{strings.auth.loginSubtitle}</Text>
+      </View>
+
+      <View style={{ marginTop: spacing.xl, gap: spacing.lg }}>
         <TextField
           label={strings.auth.email}
           value={email}
@@ -72,7 +77,7 @@ export default function LoginScreen() {
         {error ? <Text style={{ color: palette.danger }}>{error}</Text> : null}
 
         <Link href="/(auth)/forgot-password" style={{ alignSelf: 'flex-end' }}>
-          <Text style={[typography.caption, { color: palette.highlight }]}>{strings.auth.forgotPassword}</Text>
+          <Text style={[typography.bodyStrong, { color: palette.highlight }]}>{strings.auth.forgotPassword}</Text>
         </Link>
 
         <Button label={strings.auth.logIn} onPress={onSubmit} loading={loading} />

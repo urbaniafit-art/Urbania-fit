@@ -1,6 +1,6 @@
 import { useRouter } from 'expo-router';
 import React, { useRef, useState } from 'react';
-import { Dimensions, FlatList, NativeScrollEvent, NativeSyntheticEvent, Text, View } from 'react-native';
+import { Dimensions, FlatList, NativeScrollEvent, NativeSyntheticEvent, Pressable, Text, View } from 'react-native';
 
 import { Button } from '@/components/ui';
 import { strings } from '@/i18n/es';
@@ -45,6 +45,24 @@ export default function OnboardingCarouselScreen() {
 
   return (
     <View style={{ flex: 1, backgroundColor: palette.background }}>
+      <View style={{ position: 'absolute', top: 64, right: 20, zIndex: 1 }}>
+        <Pressable
+          onPress={finish}
+          style={{
+            backgroundColor: palette.overlay,
+            borderWidth: 1,
+            borderColor: palette.border,
+            borderRadius: 999,
+            paddingVertical: 9,
+            paddingHorizontal: 18,
+          }}
+        >
+          <Text style={[typography.bodyStrong, { color: palette.textPrimary, fontSize: 15 }]}>
+            {strings.common.skip}
+          </Text>
+        </Pressable>
+      </View>
+
       <FlatList
         ref={listRef}
         data={SLIDES}
@@ -55,7 +73,17 @@ export default function OnboardingCarouselScreen() {
         onMomentumScrollEnd={onScrollEnd}
         renderItem={({ item }) => (
           <View style={{ width, flex: 1, justifyContent: 'center', paddingHorizontal: spacing.xl }}>
-            <Text style={[typography.h1, { color: palette.textPrimary, textAlign: 'center' }]}>{item.title}</Text>
+            <Text
+              style={[
+                typography.label,
+                { color: palette.highlight, letterSpacing: 2, textAlign: 'center', marginBottom: spacing.md },
+              ]}
+            >
+              URBANIA FIT
+            </Text>
+            <Text style={[typography.h2, { color: palette.textPrimary, fontSize: 32, textAlign: 'center' }]}>
+              {item.title}
+            </Text>
             <Text
               style={[
                 typography.body,
@@ -74,7 +102,7 @@ export default function OnboardingCarouselScreen() {
             <View
               key={i}
               style={{
-                width: i === index ? 20 : 8,
+                width: i === index ? 28 : 8,
                 height: 8,
                 borderRadius: 4,
                 backgroundColor: i === index ? palette.highlight : palette.border,
@@ -84,9 +112,6 @@ export default function OnboardingCarouselScreen() {
         </View>
 
         <Button label={isLast ? strings.onboarding.getStarted : strings.common.continue} onPress={goNext} />
-        {!isLast ? (
-          <Button label={strings.common.skip} variant="ghost" onPress={finish} />
-        ) : null}
       </View>
     </View>
   );

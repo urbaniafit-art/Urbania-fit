@@ -4,7 +4,7 @@ import React, { useEffect, useState } from 'react';
 import { Platform, Text, View } from 'react-native';
 
 import { authService, createSessionFromUrl } from '@/auth';
-import { Button, ScreenContainer, TextField } from '@/components/ui';
+import { BackButton, Button, ScreenContainer, TextField } from '@/components/ui';
 import { navigateAfterAuth } from '@/features/setup/usePostAuthNavigation';
 import { strings } from '@/i18n/es';
 import { useTheme } from '@/theme';
@@ -74,25 +74,33 @@ export default function SetPasswordScreen() {
 
   return (
     <ScreenContainer>
-      <Text style={[typography.h1, { color: palette.textPrimary, marginTop: spacing.xl }]}>
-        {strings.auth.setPasswordTitle}
-      </Text>
+      <View style={{ flexDirection: 'row', alignItems: 'center' }}>
+        <BackButton onPress={() => router.replace('/(auth)/login')} />
+        <Text
+          style={[typography.h3, { color: palette.textPrimary, flex: 1, textAlign: 'center', marginRight: 44 }]}
+        >
+          {strings.auth.setPasswordTitle}
+        </Text>
+      </View>
 
       {sessionReady === false ? (
         <View style={{ marginTop: spacing.xxl, gap: spacing.lg }}>
           <Text style={[typography.body, { color: palette.danger }]}>{strings.auth.recoveryLinkInvalid}</Text>
-          <Button label={strings.auth.loginTitle} onPress={() => router.replace('/(auth)/login')} />
+          <Button label={strings.auth.logIn} onPress={() => router.replace('/(auth)/login')} />
         </View>
       ) : (
-        <View style={{ marginTop: spacing.xxl, gap: spacing.lg }}>
+        <View style={{ marginTop: spacing.xl, gap: spacing.lg }}>
           <TextField label={strings.auth.newPassword} value={password} onChangeText={setPassword} secureTextEntry />
           <TextField
             label={strings.auth.confirmPassword}
             value={confirmPassword}
             onChangeText={setConfirmPassword}
             secureTextEntry
+            error={error === strings.auth.passwordsDontMatch ? error : undefined}
           />
-          {error ? <Text style={{ color: palette.danger }}>{error}</Text> : null}
+          {error && error !== strings.auth.passwordsDontMatch ? (
+            <Text style={{ color: palette.danger }}>{error}</Text>
+          ) : null}
           <Button
             label={strings.auth.setPasswordAction}
             onPress={onSubmit}

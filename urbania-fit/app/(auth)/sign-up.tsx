@@ -2,7 +2,7 @@ import { Link, useRouter } from 'expo-router';
 import React, { useState } from 'react';
 import { Text, View } from 'react-native';
 
-import { Button, ScreenContainer, TextField } from '@/components/ui';
+import { BackButton, Button, ScreenContainer, TextField } from '@/components/ui';
 import { navigateAfterAuth } from '@/features/setup/usePostAuthNavigation';
 import { strings } from '@/i18n/es';
 import { useAuthStore } from '@/stores/authStore';
@@ -67,11 +67,16 @@ export default function SignUpScreen() {
 
   return (
     <ScreenContainer>
-      <Text style={[typography.h1, { color: palette.textPrimary, marginTop: spacing.xl }]}>
-        {strings.auth.signUpTitle}
-      </Text>
+      <BackButton />
 
-      <View style={{ marginTop: spacing.xxl, gap: spacing.lg }}>
+      <View style={{ marginTop: spacing.xl, gap: spacing.xs }}>
+        <Text style={[typography.h2, { color: palette.textPrimary, fontSize: 32 }]}>
+          {strings.auth.signUpTitle}
+        </Text>
+        <Text style={[typography.body, { color: palette.textSecondary }]}>{strings.auth.signUpSubtitle}</Text>
+      </View>
+
+      <View style={{ marginTop: spacing.xl, gap: spacing.lg }}>
         <TextField label={strings.auth.name} value={name} onChangeText={setName} autoComplete="name" />
         <TextField
           label={strings.auth.email}
