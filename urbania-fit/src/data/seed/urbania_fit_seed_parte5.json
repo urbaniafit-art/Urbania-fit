@@ -1,0 +1,532 @@
+{
+  "_meta": {
+    "project": "URBANIA FIT",
+    "version": "1.0-parte5",
+    "note": "Calistenia piso (progresiones de 3 variantes) (is_draft: true, pendiente de revision del entrenador)"
+  },
+  "exercises": [
+    {
+      "id": "flexion_rodillas_pecho",
+      "name": "Flexión de brazos con apoyo de rodillas",
+      "movement_pattern_id": "empuje_horizontal",
+      "primary_muscle_group_id": "pecho",
+      "synergist_muscle_ids": [
+        "triceps",
+        "hombros",
+        "core"
+      ],
+      "equipment_type_id": "peso_corporal",
+      "complexity": "baja",
+      "progression_group_id": "flexion_pecho_progresion",
+      "progression_order": 1,
+      "instructions": "Apóyese sobre las manos y las rodillas, alineando los hombros directamente sobre las muñecas. Descienda el pecho hacia el piso flexionando los codos a unos 45 grados del torso, manteniendo la cadera alineada con los hombros. Empuje de regreso a la posición inicial sin bloquear los codos por completo.",
+      "common_errors": "La cadera se hunde o se eleva en exceso durante el descenso. Los codos se abren demasiado hacia los costados generando tensión en el hombro. El rango de movimiento es incompleto y no se alcanza a acercar el pecho al piso.",
+      "video_placeholder": "Loop de 30s, mudo, indicaciones escritas. Ángulos: lateral y 3/4 frontal. Texto: 'Hombros sobre muñecas' / 'Cadera alineada' / 'Codos a 45°'."
+    },
+    {
+      "id": "flexion_brazos_estandar",
+      "name": "Flexión de brazos estándar",
+      "movement_pattern_id": "empuje_horizontal",
+      "primary_muscle_group_id": "pecho",
+      "synergist_muscle_ids": [
+        "triceps",
+        "hombros",
+        "core"
+      ],
+      "equipment_type_id": "peso_corporal",
+      "complexity": "media",
+      "progression_group_id": "flexion_pecho_progresion",
+      "progression_order": 2,
+      "instructions": "Ubíquese en posición de plancha alta con las manos ligeramente más anchas que los hombros y el cuerpo formando una línea recta desde la cabeza hasta los talones. Descienda el tronco flexionando los codos hasta que el pecho quede cerca del piso, manteniendo el core contraído. Extienda los brazos para regresar a la posición inicial sin perder la alineación corporal.",
+      "common_errors": "La cadera cae por falta de activación del core. La cabeza se adelanta o cuelga, rompiendo la alineación cervical. El descenso es demasiado rápido y sin control.",
+      "video_placeholder": "Loop de 30s, mudo, indicaciones escritas. Ángulos: lateral y cenital. Texto: 'Línea recta cabeza-talón' / 'Core activado' / 'Codos a 45°'."
+    },
+    {
+      "id": "flexion_pies_elevados_cajon",
+      "name": "Flexión de brazos con pies elevados en cajón",
+      "movement_pattern_id": "empuje_horizontal",
+      "primary_muscle_group_id": "pecho",
+      "synergist_muscle_ids": [
+        "triceps",
+        "hombros",
+        "core"
+      ],
+      "equipment_type_id": "cajon",
+      "complexity": "alta",
+      "progression_group_id": "flexion_pecho_progresion",
+      "progression_order": 3,
+      "instructions": "Apoye los pies sobre un cajón y las manos en el piso, ligeramente más anchas que los hombros, con el cuerpo alineado en diagonal. Descienda el pecho hacia el piso flexionando los codos, manteniendo el core y los glúteos contraídos para evitar que la cadera se hunda. Empuje de regreso a la posición inicial controlando el movimiento en todo momento.",
+      "common_errors": "La cadera se hunde por la mayor carga sobre el tren superior. El rango de movimiento se reduce para compensar la dificultad. Los pies pierden el apoyo estable sobre el cajón.",
+      "video_placeholder": "Loop de 30s, mudo, indicaciones escritas. Ángulos: lateral completo y 3/4. Texto: 'Pies en el cajón' / 'Cadera firme' / 'Control en el descenso'."
+    },
+    {
+      "id": "flexion_pica_asistida",
+      "name": "Flexión pica asistida",
+      "movement_pattern_id": "empuje_vertical",
+      "primary_muscle_group_id": "hombros",
+      "synergist_muscle_ids": [
+        "triceps",
+        "pecho",
+        "core"
+      ],
+      "equipment_type_id": "peso_corporal",
+      "complexity": "baja",
+      "progression_group_id": "pike_push_up_progresion",
+      "progression_order": 1,
+      "instructions": "Colóquese en posición de perro boca abajo con las rodillas ligeramente flexionadas para reducir el ángulo de pica. Flexione los codos hacia los lados descendiendo la coronilla hacia el piso, manteniendo la cadera elevada. Empuje con los hombros para regresar a la posición inicial.",
+      "common_errors": "La cadera desciende durante el movimiento perdiendo el ángulo de pica. Los codos se abren en exceso hacia los costados. El rango de descenso es mínimo y no involucra realmente al hombro.",
+      "video_placeholder": "Loop de 30s, mudo, indicaciones escritas. Ángulos: lateral y frontal. Texto: 'Rodillas flexionadas' / 'Cadera elevada' / 'Codos hacia atrás'."
+    },
+    {
+      "id": "flexion_pica_estandar",
+      "name": "Flexión pica estándar",
+      "movement_pattern_id": "empuje_vertical",
+      "primary_muscle_group_id": "hombros",
+      "synergist_muscle_ids": [
+        "triceps",
+        "pecho",
+        "core"
+      ],
+      "equipment_type_id": "peso_corporal",
+      "complexity": "media",
+      "progression_group_id": "pike_push_up_progresion",
+      "progression_order": 2,
+      "instructions": "Adopte una posición de V invertida con las piernas extendidas, las manos apoyadas en el piso y la cadera elevada al máximo. Flexione los codos descendiendo la coronilla hacia el punto entre las manos, manteniendo el peso sobre los hombros. Empuje de regreso a la posición inicial sin perder la forma de pica.",
+      "common_errors": "Las piernas se flexionan para compensar la falta de fuerza en el hombro. La mirada se dirige hacia adelante en lugar de hacia atrás, forzando el cuello. El movimiento se realiza con impulso en lugar de control.",
+      "video_placeholder": "Loop de 30s, mudo, indicaciones escritas. Ángulos: lateral completo y 3/4. Texto: 'Piernas extendidas' / 'Cadera arriba' / 'Peso sobre hombros'."
+    },
+    {
+      "id": "flexion_pica_pies_elevados",
+      "name": "Flexión pica con pies elevados en cajón",
+      "movement_pattern_id": "empuje_vertical",
+      "primary_muscle_group_id": "hombros",
+      "synergist_muscle_ids": [
+        "triceps",
+        "pecho",
+        "core"
+      ],
+      "equipment_type_id": "cajon",
+      "complexity": "alta",
+      "progression_group_id": "pike_push_up_progresion",
+      "progression_order": 3,
+      "instructions": "Apoye los pies sobre un cajón y las manos en el piso, formando una pica pronunciada que aumenta la carga vertical sobre el hombro. Flexione los codos descendiendo la coronilla hacia el piso con control, manteniendo el tronco estable. Empuje de regreso extendiendo los brazos por completo.",
+      "common_errors": "El cuerpo pierde la alineación vertical y se convierte en una flexión horizontal. El descenso se realiza sin control por el mayor ángulo de inclinación. Los pies se resbalan del cajón por falta de apoyo firme.",
+      "video_placeholder": "Loop de 30s, mudo, indicaciones escritas. Ángulos: lateral y frontal. Texto: 'Pies en el cajón' / 'Pica pronunciada' / 'Control total'."
+    },
+    {
+      "id": "remo_banda_asistido",
+      "name": "Remo con banda elástica asistido",
+      "movement_pattern_id": "traccion_horizontal",
+      "primary_muscle_group_id": "espalda",
+      "synergist_muscle_ids": [
+        "biceps",
+        "hombros",
+        "antebrazo"
+      ],
+      "equipment_type_id": "banda_elastica",
+      "complexity": "baja",
+      "progression_group_id": "remo_banda_progresion",
+      "progression_order": 1,
+      "instructions": "Ancle una banda elástica de resistencia baja a la altura del pecho y tome un extremo con cada mano, alejándose hasta generar tensión. Tire de la banda llevando los codos hacia atrás y juntando los omóplatos, manteniendo el torso erguido. Regrese controladamente a la posición inicial sin dejar que la banda tire del cuerpo hacia adelante.",
+      "common_errors": "El torso se inclina hacia adelante al momento de tirar. Los hombros se elevan hacia las orejas en lugar de mantenerse bajos. El regreso se realiza de forma brusca sin control excéntrico.",
+      "video_placeholder": "Loop de 30s, mudo, indicaciones escritas. Ángulos: lateral y posterior. Texto: 'Codos hacia atrás' / 'Omóplatos juntos' / 'Torso erguido'."
+    },
+    {
+      "id": "remo_banda_estandar",
+      "name": "Remo con banda elástica estándar",
+      "movement_pattern_id": "traccion_horizontal",
+      "primary_muscle_group_id": "espalda",
+      "synergist_muscle_ids": [
+        "biceps",
+        "hombros",
+        "antebrazo"
+      ],
+      "equipment_type_id": "banda_elastica",
+      "complexity": "media",
+      "progression_group_id": "remo_banda_progresion",
+      "progression_order": 2,
+      "instructions": "Ancle una banda elástica de resistencia media a la altura del pecho y tome un extremo con cada mano, retrocediendo hasta una tensión moderada. Tire de la banda llevando los codos pegados al torso hacia atrás, contrayendo la espalda al final del recorrido. Regrese de forma controlada extendiendo los brazos por completo.",
+      "common_errors": "Se utiliza impulso del torso en lugar de la fuerza de la espalda. Los codos se separan del cuerpo durante el tirón. La tensión de la banda se pierde en el punto inicial del movimiento.",
+      "video_placeholder": "Loop de 30s, mudo, indicaciones escritas. Ángulos: lateral y posterior. Texto: 'Codos pegados al torso' / 'Contracción final' / 'Tensión constante'."
+    },
+    {
+      "id": "remo_banda_unilateral",
+      "name": "Remo con banda elástica a una mano",
+      "movement_pattern_id": "traccion_horizontal",
+      "primary_muscle_group_id": "espalda",
+      "synergist_muscle_ids": [
+        "biceps",
+        "hombros",
+        "antebrazo",
+        "core"
+      ],
+      "equipment_type_id": "banda_elastica",
+      "complexity": "alta",
+      "progression_group_id": "remo_banda_progresion",
+      "progression_order": 3,
+      "instructions": "Ancle una banda elástica de resistencia alta a la altura del pecho y tome un extremo con una sola mano, ubicándose en posición de media zancada para mayor estabilidad. Tire de la banda hacia atrás llevando el codo pegado al costado, evitando la rotación del torso. Regrese con control y complete las repeticiones antes de cambiar de lado.",
+      "common_errors": "El torso rota hacia el lado contrario para compensar la resistencia. El equilibrio se pierde por una base de apoyo estrecha. La banda se afloja entre repeticiones perdiendo la tensión constante.",
+      "video_placeholder": "Loop de 30s, mudo, indicaciones escritas. Ángulos: frontal y lateral. Texto: 'Sin rotar el torso' / 'Codo pegado al costado' / 'Base estable'."
+    },
+    {
+      "id": "sentadilla_asistida_banco",
+      "name": "Sentadilla asistida con apoyo en banco",
+      "movement_pattern_id": "dominante_rodilla",
+      "primary_muscle_group_id": "cuadriceps",
+      "synergist_muscle_ids": [
+        "gluteos",
+        "isquiotibiales",
+        "core"
+      ],
+      "equipment_type_id": "banco",
+      "complexity": "baja",
+      "progression_group_id": "sentadilla_progresion",
+      "progression_order": 1,
+      "instructions": "Ubíquese de pie frente a un banco bajo con los pies separados al ancho de cadera. Descienda flexionando rodillas y cadera hasta apoyar ligeramente los glúteos sobre el banco, manteniendo el pecho erguido. Empuje a través de los talones para regresar a la posición inicial sin usar impulso.",
+      "common_errors": "Las rodillas colapsan hacia adentro durante el descenso. El peso se desplaza hacia la punta de los pies. Se deja caer el cuerpo sobre el banco en lugar de controlar el descenso.",
+      "video_placeholder": "Loop de 30s, mudo, indicaciones escritas. Ángulos: lateral y frontal. Texto: 'Rodillas alineadas' / 'Peso en los talones' / 'Descenso controlado'."
+    },
+    {
+      "id": "sentadilla_aire_libre",
+      "name": "Sentadilla al aire libre",
+      "movement_pattern_id": "dominante_rodilla",
+      "primary_muscle_group_id": "cuadriceps",
+      "synergist_muscle_ids": [
+        "gluteos",
+        "isquiotibiales",
+        "core"
+      ],
+      "equipment_type_id": "peso_corporal",
+      "complexity": "media",
+      "progression_group_id": "sentadilla_progresion",
+      "progression_order": 2,
+      "instructions": "Colóquese de pie con los pies separados al ancho de los hombros y las puntas ligeramente hacia afuera. Descienda la cadera hacia atrás y hacia abajo flexionando rodillas y caderas hasta que los muslos queden paralelos al piso, manteniendo la espalda neutra. Empuje a través de los talones para regresar a la posición inicial de forma completa.",
+      "common_errors": "La espalda baja se redondea en el punto más bajo del movimiento. Los talones se despegan del piso durante el descenso. La profundidad del movimiento es insuficiente.",
+      "video_placeholder": "Loop de 30s, mudo, indicaciones escritas. Ángulos: lateral y frontal. Texto: 'Espalda neutra' / 'Talones firmes' / 'Muslos paralelos al piso'."
+    },
+    {
+      "id": "sentadilla_pistol_asistida_cajon",
+      "name": "Sentadilla pistol asistida con apoyo en cajón",
+      "movement_pattern_id": "dominante_rodilla",
+      "primary_muscle_group_id": "cuadriceps",
+      "synergist_muscle_ids": [
+        "gluteos",
+        "isquiotibiales",
+        "core",
+        "abductores"
+      ],
+      "equipment_type_id": "cajon",
+      "complexity": "alta",
+      "progression_group_id": "sentadilla_progresion",
+      "progression_order": 3,
+      "instructions": "Párese sobre una pierna frente a un cajón bajo, extendiendo la pierna contraria al frente sin tocar el piso. Descienda de forma controlada flexionando la rodilla de apoyo hasta rozar los glúteos sobre el cajón, manteniendo el torso erguido y los brazos al frente para el equilibrio. Empuje a través del talón de apoyo para regresar a la posición inicial.",
+      "common_errors": "El talón de apoyo se despega del piso al final del descenso. El torso se inclina en exceso hacia adelante perdiendo el equilibrio. La rodilla de apoyo colapsa hacia adentro durante el movimiento.",
+      "video_placeholder": "Loop de 30s, mudo, indicaciones escritas. Ángulos: lateral completo y frontal. Texto: 'Talón firme' / 'Torso erguido' / 'Descenso controlado'."
+    },
+    {
+      "id": "puente_gluteo_basico",
+      "name": "Puente de glúteo",
+      "movement_pattern_id": "dominante_cadera",
+      "primary_muscle_group_id": "gluteos",
+      "synergist_muscle_ids": [
+        "isquiotibiales",
+        "core"
+      ],
+      "equipment_type_id": "peso_corporal",
+      "complexity": "baja",
+      "progression_group_id": "puente_gluteo_progresion",
+      "progression_order": 1,
+      "instructions": "Recuéstese boca arriba con las rodillas flexionadas y los pies apoyados en el piso a la altura de la cadera. Eleve la cadera contrayendo los glúteos hasta formar una línea recta entre hombros, cadera y rodillas. Descienda de forma controlada sin apoyar por completo la cadera en el piso entre repeticiones.",
+      "common_errors": "La zona lumbar se hiperextiende en lugar de que el trabajo lo realicen los glúteos. Los talones se alejan demasiado de la cadera reduciendo la efectividad. La cadera sube de forma asimétrica.",
+      "video_placeholder": "Loop de 30s, mudo, indicaciones escritas. Ángulos: lateral y cenital. Texto: 'Glúteos contraídos' / 'Línea recta hombro-rodilla' / 'Sin arquear lumbar'."
+    },
+    {
+      "id": "puente_gluteo_unipodal",
+      "name": "Puente de glúteo unipodal",
+      "movement_pattern_id": "dominante_cadera",
+      "primary_muscle_group_id": "gluteos",
+      "synergist_muscle_ids": [
+        "isquiotibiales",
+        "core",
+        "abductores"
+      ],
+      "equipment_type_id": "peso_corporal",
+      "complexity": "media",
+      "progression_group_id": "puente_gluteo_progresion",
+      "progression_order": 2,
+      "instructions": "Recuéstese boca arriba con una rodilla flexionada y el pie apoyado en el piso, mientras extiende la pierna contraria al frente. Eleve la cadera contrayendo el glúteo de la pierna de apoyo, manteniendo la cadera nivelada durante todo el recorrido. Descienda con control y complete las repeticiones antes de cambiar de lado.",
+      "common_errors": "La cadera del lado libre rota o cae hacia abajo. Se pierde el apoyo firme del talón en el piso. El rango de movimiento se acorta para evitar la exigencia unilateral.",
+      "video_placeholder": "Loop de 30s, mudo, indicaciones escritas. Ángulos: frontal y lateral. Texto: 'Cadera nivelada' / 'Talón firme' / 'Glúteo contraído'."
+    },
+    {
+      "id": "hip_thrust_elevado_banco",
+      "name": "Hip thrust con pies elevados en banco",
+      "movement_pattern_id": "dominante_cadera",
+      "primary_muscle_group_id": "gluteos",
+      "synergist_muscle_ids": [
+        "isquiotibiales",
+        "core"
+      ],
+      "equipment_type_id": "banco",
+      "complexity": "alta",
+      "progression_group_id": "puente_gluteo_progresion",
+      "progression_order": 3,
+      "instructions": "Apoye la espalda alta contra un banco y los pies sobre otro apoyo elevado o el mismo cajón, con las rodillas flexionadas a 90 grados. Descienda la cadera de forma controlada y luego empuje contrayendo los glúteos hasta alinear hombros, cadera y rodillas. Mantenga la contracción un instante en la parte superior antes de descender nuevamente.",
+      "common_errors": "El cuello se hiperextiende buscando apoyo en lugar de mantenerse neutro. La cadera sube en exageración arqueando la zona lumbar. Los pies pierden el apoyo estable sobre la superficie elevada.",
+      "video_placeholder": "Loop de 30s, mudo, indicaciones escritas. Ángulos: lateral completo y frontal. Texto: 'Rodillas a 90°' / 'Contracción arriba' / 'Cuello neutro'."
+    },
+    {
+      "id": "zancada_estatica_calistenia",
+      "name": "Zancada estática",
+      "movement_pattern_id": "unilateral_pierna",
+      "primary_muscle_group_id": "cuadriceps",
+      "synergist_muscle_ids": [
+        "gluteos",
+        "isquiotibiales",
+        "abductores"
+      ],
+      "equipment_type_id": "peso_corporal",
+      "complexity": "baja",
+      "progression_group_id": "zancada_progresion",
+      "progression_order": 1,
+      "instructions": "Colóquese en posición de paso con un pie adelante y el otro atrás, manteniendo el torso erguido. Descienda flexionando ambas rodillas hasta que la rodilla trasera casi roce el piso, sin desplazar los pies. Empuje a través del talón delantero para regresar a la posición inicial y complete las repeticiones antes de cambiar de lado.",
+      "common_errors": "La rodilla delantera se adelanta en exceso sobre la punta del pie. El torso se inclina hacia adelante perdiendo la postura erguida. El paso es demasiado corto, limitando el rango de movimiento.",
+      "video_placeholder": "Loop de 30s, mudo, indicaciones escritas. Ángulos: lateral y frontal. Texto: 'Torso erguido' / 'Rodilla trasera casi al piso' / 'Sin desplazar los pies'."
+    },
+    {
+      "id": "zancada_caminando",
+      "name": "Zancada caminando",
+      "movement_pattern_id": "unilateral_pierna",
+      "primary_muscle_group_id": "cuadriceps",
+      "synergist_muscle_ids": [
+        "gluteos",
+        "isquiotibiales",
+        "abductores",
+        "core"
+      ],
+      "equipment_type_id": "peso_corporal",
+      "complexity": "media",
+      "progression_group_id": "zancada_progresion",
+      "progression_order": 2,
+      "instructions": "Desde una posición de pie, dé un paso al frente y descienda flexionando ambas rodillas hasta que la rodilla trasera casi toque el piso. Empuje con la pierna delantera para avanzar y llevar el pie trasero al frente, continuando el movimiento de forma alternada. Mantenga el torso erguido y el core activado durante todo el desplazamiento.",
+      "common_errors": "El equilibrio se pierde entre un paso y otro por falta de control. Las rodillas colapsan hacia adentro durante el avance. El ritmo se acelera perdiendo el control del descenso.",
+      "video_placeholder": "Loop de 30s, mudo, indicaciones escritas. Ángulos: lateral completo y frontal. Texto: 'Torso erguido' / 'Paso controlado' / 'Rodilla alineada'."
+    },
+    {
+      "id": "zancada_bulgara_banco",
+      "name": "Zancada búlgara con pie elevado en banco",
+      "movement_pattern_id": "unilateral_pierna",
+      "primary_muscle_group_id": "cuadriceps",
+      "synergist_muscle_ids": [
+        "gluteos",
+        "isquiotibiales",
+        "abductores",
+        "core"
+      ],
+      "equipment_type_id": "banco",
+      "complexity": "alta",
+      "progression_group_id": "zancada_progresion",
+      "progression_order": 3,
+      "instructions": "Ubíquese de espaldas a un banco y apoye el empeine de un pie sobre este, con la pierna de apoyo adelante y el torso erguido. Descienda flexionando la rodilla delantera hasta un ángulo cercano a 90 grados, manteniendo el equilibrio y el core activado. Empuje a través del talón de apoyo para regresar a la posición inicial y complete las repeticiones antes de cambiar de lado.",
+      "common_errors": "El torso se inclina en exceso hacia adelante perdiendo la alineación. La rodilla de apoyo se adelanta demasiado sobre la punta del pie. El equilibrio se compensa apoyando el pie trasero con demasiado peso.",
+      "video_placeholder": "Loop de 30s, mudo, indicaciones escritas. Ángulos: lateral y frontal. Texto: 'Pie trasero en el banco' / 'Torso erguido' / 'Rodilla a 90°'."
+    },
+    {
+      "id": "plancha_rodillas_apoyadas",
+      "name": "Plancha de antebrazos con rodillas apoyadas",
+      "movement_pattern_id": "core_antiextension",
+      "primary_muscle_group_id": "core",
+      "synergist_muscle_ids": [
+        "hombros",
+        "gluteos"
+      ],
+      "equipment_type_id": "peso_corporal",
+      "complexity": "baja",
+      "progression_group_id": "plancha_progresion",
+      "progression_order": 1,
+      "instructions": "Apóyese sobre los antebrazos y las rodillas, alineando los codos debajo de los hombros. Contraiga el core y los glúteos formando una línea recta entre los hombros y las rodillas. Mantenga la posición respirando de forma controlada sin dejar que la cadera se hunda.",
+      "common_errors": "La cadera se eleva demasiado alto perdiendo la alineación. La zona lumbar se hunde por falta de activación del core. La respiración se contiene en lugar de mantenerse fluida.",
+      "video_placeholder": "Loop de 30s, mudo, indicaciones escritas. Ángulos: lateral y cenital. Texto: 'Codos bajo hombros' / 'Línea recta' / 'Core contraído'."
+    },
+    {
+      "id": "plancha_antebrazos_estandar",
+      "name": "Plancha de antebrazos estándar",
+      "movement_pattern_id": "core_antiextension",
+      "primary_muscle_group_id": "core",
+      "synergist_muscle_ids": [
+        "hombros",
+        "gluteos"
+      ],
+      "equipment_type_id": "peso_corporal",
+      "complexity": "media",
+      "progression_group_id": "plancha_progresion",
+      "progression_order": 2,
+      "instructions": "Apóyese sobre los antebrazos y las puntas de los pies, alineando los codos debajo de los hombros. Contraiga el core y los glúteos manteniendo una línea recta desde la cabeza hasta los talones. Sostenga la posición evitando que la cadera suba o baje durante el tiempo indicado.",
+      "common_errors": "La cadera se hunde a medida que avanza el tiempo de sostén. Los omóplatos se hunden entre sí en lugar de mantenerse estables. La cabeza cuelga rompiendo la alineación cervical.",
+      "video_placeholder": "Loop de 30s, mudo, indicaciones escritas. Ángulos: lateral completo y frontal. Texto: 'Línea recta cabeza-talón' / 'Core y glúteos activos' / 'Sin hundir cadera'."
+    },
+    {
+      "id": "plancha_elevacion_pierna_calistenia",
+      "name": "Plancha con elevación de pierna",
+      "movement_pattern_id": "core_antiextension",
+      "primary_muscle_group_id": "core",
+      "synergist_muscle_ids": [
+        "hombros",
+        "gluteos",
+        "isquiotibiales"
+      ],
+      "equipment_type_id": "peso_corporal",
+      "complexity": "alta",
+      "progression_group_id": "plancha_progresion",
+      "progression_order": 3,
+      "instructions": "Adopte la posición de plancha de antebrazos con el cuerpo alineado de la cabeza a los talones. Eleve una pierna manteniéndola extendida y sin rotar la cadera, sosteniendo la posición unos segundos. Regrese la pierna al piso con control y repita alternando el lado.",
+      "common_errors": "La cadera rota hacia el lado de la pierna elevada. La zona lumbar se arquea al levantar la pierna. La pierna se eleva con impulso en lugar de control.",
+      "video_placeholder": "Loop de 30s, mudo, indicaciones escritas. Ángulos: lateral y posterior. Texto: 'Sin rotar cadera' / 'Pierna extendida' / 'Control al elevar'."
+    },
+    {
+      "id": "crunch_abdominal_basico",
+      "name": "Crunch abdominal básico",
+      "movement_pattern_id": "core_flexion",
+      "primary_muscle_group_id": "core",
+      "synergist_muscle_ids": [],
+      "equipment_type_id": "peso_corporal",
+      "complexity": "baja",
+      "progression_group_id": "elevacion_piernas_progresion",
+      "progression_order": 1,
+      "instructions": "Recuéstese boca arriba con las rodillas flexionadas y los pies apoyados en el piso, colocando las manos detrás de la cabeza sin entrelazar los dedos. Flexione el tronco elevando los omóplatos del piso mediante la contracción abdominal, sin tirar del cuello. Descienda de forma controlada sin apoyar por completo la cabeza entre repeticiones.",
+      "common_errors": "Se tira del cuello con las manos para impulsar el movimiento. El movimiento se realiza con impulso en lugar de contracción abdominal. El rango de recorrido es excesivo, involucrando la zona lumbar.",
+      "video_placeholder": "Loop de 30s, mudo, indicaciones escritas. Ángulos: lateral y cenital. Texto: 'Sin tirar del cuello' / 'Contracción abdominal' / 'Movimiento controlado'."
+    },
+    {
+      "id": "elevacion_rodillas_pecho",
+      "name": "Elevación de rodillas al pecho",
+      "movement_pattern_id": "core_flexion",
+      "primary_muscle_group_id": "core",
+      "synergist_muscle_ids": [
+        "cuadriceps"
+      ],
+      "equipment_type_id": "peso_corporal",
+      "complexity": "media",
+      "progression_group_id": "elevacion_piernas_progresion",
+      "progression_order": 2,
+      "instructions": "Recuéstese boca arriba con las piernas extendidas y las manos apoyadas a los costados o debajo de la zona lumbar. Flexione las rodillas llevándolas hacia el pecho mediante la contracción del core, manteniendo la zona lumbar en contacto con el piso. Regrese las piernas a la posición inicial de forma controlada sin dejarlas caer.",
+      "common_errors": "La zona lumbar se despega del piso arqueando la espalda. Las piernas caen de golpe en lugar de descender con control. El movimiento se genera con impulso de la cadera en lugar del core.",
+      "video_placeholder": "Loop de 30s, mudo, indicaciones escritas. Ángulos: lateral completo. Texto: 'Lumbar en el piso' / 'Rodillas al pecho' / 'Descenso controlado'."
+    },
+    {
+      "id": "elevacion_piernas_rectas",
+      "name": "Elevación de piernas rectas",
+      "movement_pattern_id": "core_flexion",
+      "primary_muscle_group_id": "core",
+      "synergist_muscle_ids": [
+        "cuadriceps",
+        "isquiotibiales"
+      ],
+      "equipment_type_id": "peso_corporal",
+      "complexity": "alta",
+      "progression_group_id": "elevacion_piernas_progresion",
+      "progression_order": 3,
+      "instructions": "Recuéstese boca arriba con las piernas extendidas y unidas, y las manos apoyadas a los costados para mayor estabilidad. Eleve las piernas rectas hasta formar un ángulo cercano a 90 grados con el piso, manteniendo la zona lumbar pegada al suelo. Descienda las piernas de forma controlada sin llegar a tocar el piso por completo entre repeticiones.",
+      "common_errors": "La zona lumbar se arquea al descender las piernas. Las rodillas se flexionan reduciendo la exigencia del ejercicio. El descenso se realiza sin control, generando un rebote en el piso.",
+      "video_placeholder": "Loop de 30s, mudo, indicaciones escritas. Ángulos: lateral completo y cenital. Texto: 'Lumbar en el piso' / 'Piernas rectas' / 'Descenso controlado'."
+    },
+    {
+      "id": "elevacion_talones_piso",
+      "name": "Elevación de talones en el piso",
+      "movement_pattern_id": "flexion_plantar",
+      "primary_muscle_group_id": "pantorrillas",
+      "synergist_muscle_ids": [],
+      "equipment_type_id": "peso_corporal",
+      "complexity": "baja",
+      "progression_group_id": "elevacion_talones_progresion",
+      "progression_order": 1,
+      "instructions": "Póngase de pie con los pies separados al ancho de la cadera y, si lo necesita, apóyese levemente en una pared o superficie estable. Eleve los talones contrayendo las pantorrillas hasta pararse sobre las puntas de los pies. Descienda de forma controlada sin dejar caer el peso del cuerpo de golpe.",
+      "common_errors": "El movimiento se realiza con rebote en lugar de control. El apoyo en la pared se usa para impulsar en vez de solo equilibrar. El rango de subida es incompleto.",
+      "video_placeholder": "Loop de 30s, mudo, indicaciones escritas. Ángulos: lateral y posterior. Texto: 'Subida completa' / 'Descenso controlado' / 'Sin rebote'."
+    },
+    {
+      "id": "elevacion_talones_cajon",
+      "name": "Elevación de talones en cajón con rango completo",
+      "movement_pattern_id": "flexion_plantar",
+      "primary_muscle_group_id": "pantorrillas",
+      "synergist_muscle_ids": [],
+      "equipment_type_id": "cajon",
+      "complexity": "media",
+      "progression_group_id": "elevacion_talones_progresion",
+      "progression_order": 2,
+      "instructions": "Párese sobre el borde de un cajón con la punta de los pies apoyada y los talones suspendidos en el aire. Descienda los talones por debajo del nivel del cajón para ampliar el rango de estiramiento y luego eleve el cuerpo contrayendo las pantorrillas al máximo. Mantenga el equilibrio apoyándose levemente en un punto fijo si es necesario.",
+      "common_errors": "El descenso no aprovecha el rango completo que permite el cajón. El equilibrio se compensa flexionando las rodillas. La subida se realiza de forma incompleta sin llegar a la punta de los pies.",
+      "video_placeholder": "Loop de 30s, mudo, indicaciones escritas. Ángulos: lateral completo y posterior. Texto: 'Talones por debajo del cajón' / 'Subida máxima' / 'Equilibrio estable'."
+    },
+    {
+      "id": "elevacion_talones_unipodal_cajon",
+      "name": "Elevación de talones unipodal en cajón",
+      "movement_pattern_id": "flexion_plantar",
+      "primary_muscle_group_id": "pantorrillas",
+      "synergist_muscle_ids": [
+        "abductores"
+      ],
+      "equipment_type_id": "cajon",
+      "complexity": "alta",
+      "progression_group_id": "elevacion_talones_progresion",
+      "progression_order": 3,
+      "instructions": "Párese sobre un pie con la punta apoyada en el borde de un cajón y el talón suspendido, manteniendo la pierna contraria flexionada y elevada. Descienda el talón por debajo del nivel del cajón y luego eleve el cuerpo contrayendo la pantorrilla de la pierna de apoyo. Complete las repeticiones indicadas antes de cambiar de lado, apoyándose levemente en un punto fijo si necesita ayuda con el equilibrio.",
+      "common_errors": "El equilibrio se pierde por falta de control en el apoyo unipodal. El rango de movimiento se reduce para evitar la exigencia adicional. La cadera rota buscando compensar la inestabilidad.",
+      "video_placeholder": "Loop de 30s, mudo, indicaciones escritas. Ángulos: lateral y frontal. Texto: 'Apoyo unipodal' / 'Rango completo' / 'Equilibrio estable'."
+    },
+    {
+      "id": "escalador_lento",
+      "name": "Escalador lento",
+      "movement_pattern_id": "locomocion_cardio",
+      "primary_muscle_group_id": "core",
+      "synergist_muscle_ids": [
+        "hombros",
+        "cuadriceps"
+      ],
+      "equipment_type_id": "peso_corporal",
+      "complexity": "baja",
+      "progression_group_id": "mountain_climbers_progresion",
+      "progression_order": 1,
+      "instructions": "Adopte la posición de plancha alta con las manos debajo de los hombros y el cuerpo alineado. Lleve una rodilla hacia el pecho de forma lenta y controlada, y regrese a la posición inicial antes de repetir con la pierna contraria. Mantenga el core contraído durante todo el movimiento para preparar el cuerpo para el entrenamiento.",
+      "common_errors": "La cadera se eleva demasiado alto durante el movimiento. El ritmo se acelera perdiendo el control característico del calentamiento. Los hombros pierden su posición sobre las muñecas.",
+      "video_placeholder": "Loop de 30s, mudo, indicaciones escritas. Ángulos: lateral y cenital. Texto: 'Ritmo lento y controlado' / 'Cadera estable' / 'Core activado'."
+    },
+    {
+      "id": "escalador_estandar",
+      "name": "Escalador estándar",
+      "movement_pattern_id": "locomocion_cardio",
+      "primary_muscle_group_id": "core",
+      "synergist_muscle_ids": [
+        "hombros",
+        "cuadriceps",
+        "gluteos"
+      ],
+      "equipment_type_id": "peso_corporal",
+      "complexity": "media",
+      "progression_group_id": "mountain_climbers_progresion",
+      "progression_order": 2,
+      "instructions": "Ubíquese en posición de plancha alta con el cuerpo alineado de la cabeza a los talones. Alterne llevando cada rodilla hacia el pecho a un ritmo continuo y moderado, manteniendo el core contraído y la cadera estable. Continúe el movimiento durante el tiempo indicado sin perder la postura de plancha.",
+      "common_errors": "La cadera sube y baja excesivamente con cada repetición. El apoyo de las manos se desplaza perdiendo la base estable. La respiración se descoordina con el ritmo del ejercicio.",
+      "video_placeholder": "Loop de 30s, mudo, indicaciones escritas. Ángulos: lateral completo y frontal. Texto: 'Ritmo continuo' / 'Cadera estable' / 'Plancha firme'."
+    },
+    {
+      "id": "escalador_cruzado_rapido",
+      "name": "Escalador con rodilla cruzada rápida",
+      "movement_pattern_id": "locomocion_cardio",
+      "primary_muscle_group_id": "core",
+      "synergist_muscle_ids": [
+        "hombros",
+        "cuadriceps",
+        "gluteos",
+        "abductores"
+      ],
+      "equipment_type_id": "peso_corporal",
+      "complexity": "alta",
+      "progression_group_id": "mountain_climbers_progresion",
+      "progression_order": 3,
+      "instructions": "Adopte la posición de plancha alta con el cuerpo alineado y el core contraído. Lleve cada rodilla en diagonal hacia el codo contrario a un ritmo rápido, alternando las piernas de forma continua. Mantenga la cadera estable y el apoyo firme de las manos durante todo el ejercicio de alta intensidad.",
+      "common_errors": "La cadera rota en exceso al cruzar la rodilla hacia el codo contrario. El ritmo rápido provoca pérdida de la alineación de la plancha. Los hombros se desestabilizan por la velocidad del movimiento.",
+      "video_placeholder": "Loop de 30s, mudo, indicaciones escritas. Ángulos: lateral y 3/4 frontal. Texto: 'Rodilla al codo contrario' / 'Ritmo rápido' / 'Cadera estable'."
+    }
+  ]
+}

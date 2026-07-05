@@ -1,0 +1,790 @@
+{
+  "_meta": {
+    "project": "URBANIA FIT",
+    "version": "1.0-parte2",
+    "note": "Gym tren inferior: cuadriceps, isquiotibiales, gluteos, aductores, abductores, pantorrillas (is_draft: true, pendiente de revision del entrenador)"
+  },
+  "exercises": [
+    {
+      "id": "sentadilla_goblet",
+      "name": "Sentadilla Goblet con Mancuerna",
+      "movement_pattern_id": "dominante_rodilla",
+      "primary_muscle_group_id": "cuadriceps",
+      "synergist_muscle_ids": [
+        "gluteos",
+        "aductores",
+        "core"
+      ],
+      "equipment_type_id": "mancuernas",
+      "complexity": "media",
+      "progression_group_id": null,
+      "progression_order": null,
+      "instructions": "Sostenga una mancuerna en posición vertical contra el pecho, sujetándola con ambas manos por debajo del disco superior. Baje flexionando cadera y rodillas manteniendo el torso erguido y los codos rozando el interior de las rodillas al final del recorrido. Empuje a través de todo el pie para regresar a la posición inicial sin perder la curvatura natural de la columna.",
+      "common_errors": "Redondear la espalda baja al descender profundiza el riesgo de lesión lumbar. Levantar los talones del piso delata falta de movilidad de tobillo y desplaza la carga hacia el cuádriceps de forma insegura. Dejar que las rodillas colapsen hacia adentro reduce la activación glútea y sobrecarga la rodilla.",
+      "video_placeholder": "Loop de 30s, mudo, indicaciones escritas. Ángulos: frontal y lateral. Texto: 'Pecho erguido, codos rozan rodillas, empuje con todo el pie'."
+    },
+    {
+      "id": "sentadilla_hack",
+      "name": "Sentadilla en Máquina Hack",
+      "movement_pattern_id": "dominante_rodilla",
+      "primary_muscle_group_id": "cuadriceps",
+      "synergist_muscle_ids": [
+        "gluteos",
+        "isquiotibiales"
+      ],
+      "equipment_type_id": "maq_hack",
+      "complexity": "alta",
+      "progression_group_id": null,
+      "progression_order": null,
+      "instructions": "Ubíquese en la máquina hack con los hombros bajo las almohadillas y los pies apoyados al ancho de cadera sobre la plataforma. Descienda de forma controlada flexionando cadera y rodillas hasta alcanzar un ángulo cercano a noventa grados, manteniendo la espalda pegada al respaldo. Extienda las piernas empujando la plataforma sin bloquear las rodillas de forma brusca al finalizar.",
+      "common_errors": "Despegar la zona lumbar del respaldo durante el descenso genera flexión indeseada de columna bajo carga. Colocar los pies demasiado abajo en la plataforma concentra tensión excesiva en la rodilla. Descender más rápido de lo controlado aumenta el riesgo de pérdida de estabilidad.",
+      "video_placeholder": "Loop de 30s, mudo, indicaciones escritas. Ángulos: lateral y frontal. Texto: 'Espalda pegada al respaldo, descenso controlado, pies al ancho de cadera'."
+    },
+    {
+      "id": "sentadilla_smith",
+      "name": "Sentadilla en Máquina Smith",
+      "movement_pattern_id": "dominante_rodilla",
+      "primary_muscle_group_id": "cuadriceps",
+      "synergist_muscle_ids": [
+        "gluteos",
+        "isquiotibiales"
+      ],
+      "equipment_type_id": "maq_smith",
+      "complexity": "media",
+      "progression_group_id": null,
+      "progression_order": null,
+      "instructions": "Colóquese debajo de la barra guiada con los pies levemente adelantados respecto a la cadera para permitir una trayectoria vertical cómoda. Descienda controlando la velocidad hasta que los muslos queden paralelos al piso, manteniendo el pecho erguido. Ascienda empujando el piso con todo el pie hasta la extensión completa de cadera y rodilla.",
+      "common_errors": "Ubicar los pies justo debajo de la barra obliga a una trayectoria antinatural que sobrecarga la rodilla. Perder la tensión abdominal durante el descenso reduce la estabilidad de la columna. Apoyar el peso solo en la punta de los pies desplaza el equilibrio hacia adelante de forma insegura.",
+      "video_placeholder": "Loop de 30s, mudo, indicaciones escritas. Ángulos: lateral. Texto: 'Pies levemente adelantados, descenso hasta paralelo, empuje con todo el pie'."
+    },
+    {
+      "id": "spanish_squat",
+      "name": "Sentadilla Española con Banda",
+      "movement_pattern_id": "dominante_rodilla",
+      "primary_muscle_group_id": "cuadriceps",
+      "synergist_muscle_ids": [
+        "gluteos",
+        "core"
+      ],
+      "equipment_type_id": "banda_elastica",
+      "complexity": "alta",
+      "progression_group_id": null,
+      "progression_order": null,
+      "instructions": "Ancle una banda elástica a baja altura y colóquela detrás de ambas rodillas, quedando de pie con los talones fijos y la tensión de la banda hacia atrás. Descienda flexionando únicamente las rodillas manteniendo el torso vertical y las tibias casi perpendiculares al piso. Sostenga brevemente la posición baja antes de regresar a la extensión completa, priorizando la tensión constante del cuádriceps.",
+      "common_errors": "Inclinar el torso hacia adelante convierte el ejercicio en un patrón de cadera y reduce el énfasis en el cuádriceps. Levantar los talones durante el descenso indica una banda demasiado alta o mala colocación. Perder la tensión de la banda al final del recorrido interrumpe el estímulo isométrico buscado.",
+      "video_placeholder": "Loop de 30s, mudo, indicaciones escritas. Ángulos: lateral. Texto: 'Torso vertical, tibias casi perpendiculares, tensión constante de banda'."
+    },
+    {
+      "id": "extension_cuadriceps_una_pierna",
+      "name": "Extensión de Cuádriceps Unilateral en Máquina",
+      "movement_pattern_id": "dominante_rodilla",
+      "primary_muscle_group_id": "cuadriceps",
+      "synergist_muscle_ids": [],
+      "equipment_type_id": "maq_extension_cuadriceps",
+      "complexity": "media",
+      "progression_group_id": null,
+      "progression_order": null,
+      "instructions": "Siéntese en la máquina de extensión con la espalda apoyada y ajuste el respaldo para que la rodilla quede alineada con el eje de giro del aparato. Extienda una pierna a la vez de forma controlada hasta la extensión completa, sosteniendo brevemente en la parte superior. Descienda con control hasta la posición inicial sin dejar caer la carga.",
+      "common_errors": "Impulsar la extensión con un tirón brusco reduce el trabajo muscular y aumenta la tensión articular. Despegar la espalda o la cadera del asiento compensa con otros grupos musculares. Soltar la carga rápidamente en el descenso desaprovecha la fase excéntrica del ejercicio.",
+      "video_placeholder": "Loop de 30s, mudo, indicaciones escritas. Ángulos: lateral. Texto: 'Una pierna a la vez, extensión completa, descenso controlado'."
+    },
+    {
+      "id": "sentadilla_bulgara",
+      "name": "Sentadilla Búlgara con Mancuernas",
+      "movement_pattern_id": "unilateral_pierna",
+      "primary_muscle_group_id": "cuadriceps",
+      "synergist_muscle_ids": [
+        "gluteos",
+        "isquiotibiales",
+        "core"
+      ],
+      "equipment_type_id": "mancuernas",
+      "complexity": "alta",
+      "progression_group_id": null,
+      "progression_order": null,
+      "instructions": "Apoye el empeine de un pie sobre un banco detrás de usted y sostenga una mancuerna en cada mano junto al cuerpo. Descienda flexionando la rodilla de la pierna delantera hasta formar un ángulo cercano a noventa grados, manteniendo el torso estable. Empuje con el talón de la pierna delantera para regresar a la posición inicial sin apoyarse en la pierna trasera.",
+      "common_errors": "Colocar el pie delantero demasiado cerca del banco limita el rango de movimiento y sobrecarga la rodilla. Dejar que la rodilla delantera se desplace hacia adentro compromete la alineación articular. Utilizar la pierna trasera como apoyo principal reduce el estímulo sobre la pierna de trabajo.",
+      "video_placeholder": "Loop de 30s, mudo, indicaciones escritas. Ángulos: lateral y frontal. Texto: 'Pie trasero apoyado en banco, empuje con talón delantero, torso estable'."
+    },
+    {
+      "id": "zancadas_con_peso",
+      "name": "Zancadas Caminando con Mancuernas",
+      "movement_pattern_id": "unilateral_pierna",
+      "primary_muscle_group_id": "cuadriceps",
+      "synergist_muscle_ids": [
+        "gluteos",
+        "isquiotibiales",
+        "core"
+      ],
+      "equipment_type_id": "mancuernas",
+      "complexity": "media",
+      "progression_group_id": null,
+      "progression_order": null,
+      "instructions": "Sostenga una mancuerna en cada mano junto al cuerpo y dé un paso amplio hacia adelante, descendiendo hasta que ambas rodillas formen un ángulo cercano a noventa grados. Empuje con la pierna delantera para avanzar llevando la pierna trasera hacia adelante en el siguiente paso. Mantenga el torso erguido y la mirada al frente durante todo el desplazamiento.",
+      "common_errors": "Dar pasos demasiado cortos concentra la tensión en la rodilla delantera. Inclinar el torso hacia adelante desplaza el trabajo hacia la zona lumbar. Dejar que la rodilla trasera golpee el piso sin control aumenta el riesgo de lesión.",
+      "video_placeholder": "Loop de 30s, mudo, indicaciones escritas. Ángulos: lateral en desplazamiento. Texto: 'Paso amplio, ambas rodillas a noventa grados, torso erguido'."
+    },
+    {
+      "id": "step_up_con_peso",
+      "name": "Step-Up con Mancuernas sobre Cajón",
+      "movement_pattern_id": "unilateral_pierna",
+      "primary_muscle_group_id": "cuadriceps",
+      "synergist_muscle_ids": [
+        "gluteos",
+        "isquiotibiales"
+      ],
+      "equipment_type_id": "cajon",
+      "complexity": "media",
+      "progression_group_id": null,
+      "progression_order": null,
+      "instructions": "Sostenga una mancuerna en cada mano y coloque un pie completo sobre la superficie del cajón frente a usted. Empuje a través del talón de esa pierna para subir completamente el cuerpo sobre el cajón, evitando impulsarse con la pierna de atrás. Descienda con control regresando a la posición inicial antes de repetir o alternar la pierna de apoyo.",
+      "common_errors": "Impulsarse con la pierna trasera reduce el trabajo de la pierna que sube y puede generar pérdida de equilibrio. Apoyar solo la punta del pie sobre el cajón compromete la estabilidad del tobillo. Elegir una altura de cajón excesiva obliga a compensar con el torso.",
+      "video_placeholder": "Loop de 30s, mudo, indicaciones escritas. Ángulos: lateral. Texto: 'Pie completo sobre el cajón, empuje con talón, descenso controlado'."
+    },
+    {
+      "id": "prensa_unilateral",
+      "name": "Prensa de Piernas Unilateral",
+      "movement_pattern_id": "unilateral_pierna",
+      "primary_muscle_group_id": "cuadriceps",
+      "synergist_muscle_ids": [
+        "gluteos",
+        "isquiotibiales"
+      ],
+      "equipment_type_id": "maq_prensa",
+      "complexity": "media",
+      "progression_group_id": null,
+      "progression_order": null,
+      "instructions": "Ubíquese en la máquina de prensa y coloque un solo pie al centro de la plataforma al ancho de cadera. Desbloquee los seguros y descienda controladamente hasta lograr una flexión de rodilla cercana a noventa grados. Extienda la pierna de trabajo empujando la plataforma sin bloquear la rodilla de forma brusca.",
+      "common_errors": "Colocar el pie descentrado en la plataforma genera una carga asimétrica sobre la cadera. Descender más de lo que permite la movilidad provoca que la zona lumbar se despegue del respaldo. Extender con la rodilla completamente bloqueada al final del recorrido transfiere tensión a la articulación.",
+      "video_placeholder": "Loop de 30s, mudo, indicaciones escritas. Ángulos: lateral. Texto: 'Un pie centrado en la plataforma, descenso a noventa grados, sin bloquear la rodilla'."
+    },
+    {
+      "id": "zancada_estatica",
+      "name": "Zancada Estática con Mancuernas",
+      "movement_pattern_id": "unilateral_pierna",
+      "primary_muscle_group_id": "cuadriceps",
+      "synergist_muscle_ids": [
+        "gluteos",
+        "core"
+      ],
+      "equipment_type_id": "mancuernas",
+      "complexity": "baja",
+      "progression_group_id": null,
+      "progression_order": null,
+      "instructions": "Adopte una posición de paso fijo con un pie adelante y otro atrás, sosteniendo una mancuerna en cada mano. Descienda flexionando ambas rodillas hasta que la rodilla trasera casi roce el piso, manteniendo el torso vertical. Empuje con el talón delantero para regresar a la posición inicial sin desplazar los pies durante la serie.",
+      "common_errors": "Desplazar los pies entre repeticiones convierte el ejercicio en una zancada caminando y reduce la estabilidad buscada. Inclinar el torso hacia adelante transfiere tensión a la zona lumbar. Apoyar todo el peso en la punta del pie trasero limita el control del movimiento.",
+      "video_placeholder": "Loop de 30s, mudo, indicaciones escritas. Ángulos: lateral. Texto: 'Pies fijos durante toda la serie, torso vertical, rodilla trasera casi al piso'."
+    },
+    {
+      "id": "peso_muerto_rumano_barra",
+      "name": "Peso Muerto Rumano con Barra",
+      "movement_pattern_id": "dominante_cadera",
+      "primary_muscle_group_id": "isquiotibiales",
+      "synergist_muscle_ids": [
+        "gluteos",
+        "espalda",
+        "core"
+      ],
+      "equipment_type_id": "barra",
+      "complexity": "alta",
+      "progression_group_id": null,
+      "progression_order": null,
+      "instructions": "Sostenga la barra con agarre prono frente a los muslos y adopte una leve flexión de rodillas. Incline el torso hacia adelante desde la cadera, deslizando la barra cerca de las piernas hasta sentir tensión en los isquiotibiales, manteniendo la espalda neutra. Regrese a la posición inicial extendiendo la cadera sin redondear la columna.",
+      "common_errors": "Flexionar excesivamente las rodillas convierte el ejercicio en una sentadilla y reduce el estiramiento de isquiotibiales. Redondear la espalda baja durante la inclinación aumenta considerablemente el riesgo de lesión. Alejar la barra del cuerpo genera un brazo de palanca desfavorable sobre la columna.",
+      "video_placeholder": "Loop de 30s, mudo, indicaciones escritas. Ángulos: lateral. Texto: 'Barra cerca de las piernas, espalda neutra, bisagra de cadera'."
+    },
+    {
+      "id": "peso_muerto_rumano_mancuernas",
+      "name": "Peso Muerto Rumano con Mancuernas",
+      "movement_pattern_id": "dominante_cadera",
+      "primary_muscle_group_id": "isquiotibiales",
+      "synergist_muscle_ids": [
+        "gluteos",
+        "espalda",
+        "core"
+      ],
+      "equipment_type_id": "mancuernas",
+      "complexity": "media",
+      "progression_group_id": null,
+      "progression_order": null,
+      "instructions": "Sostenga una mancuerna en cada mano frente a los muslos con los brazos extendidos. Incline el torso hacia adelante desde la cadera manteniendo una leve flexión de rodillas y la espalda neutra, descendiendo las mancuernas cerca de las piernas. Regrese a la posición vertical extendiendo la cadera y contrayendo los glúteos e isquiotibiales.",
+      "common_errors": "Dejar que las mancuernas se alejen del cuerpo compromete la estabilidad de la columna. Redondear la parte alta de la espalda reduce la transferencia de fuerza y aumenta el riesgo lumbar. Buscar el rango de movimiento a costa de perder la neutralidad de la espalda limita los beneficios del ejercicio.",
+      "video_placeholder": "Loop de 30s, mudo, indicaciones escritas. Ángulos: lateral. Texto: 'Mancuernas pegadas a las piernas, bisagra de cadera, espalda neutra'."
+    },
+    {
+      "id": "buenos_dias_barra",
+      "name": "Buenos Días con Barra",
+      "movement_pattern_id": "dominante_cadera",
+      "primary_muscle_group_id": "isquiotibiales",
+      "synergist_muscle_ids": [
+        "gluteos",
+        "espalda",
+        "core"
+      ],
+      "equipment_type_id": "barra",
+      "complexity": "muy_alta",
+      "progression_group_id": null,
+      "progression_order": null,
+      "instructions": "Coloque la barra sobre la parte alta de la espalda como en una sentadilla y adopte una postura estable con leve flexión de rodillas. Incline el torso hacia adelante desde la cadera manteniendo la espalda rígida hasta sentir un estiramiento marcado en los isquiotibiales. Regrese a la posición vertical extendiendo la cadera de forma controlada.",
+      "common_errors": "Utilizar una carga excesiva para el nivel técnico compromete gravemente la integridad de la columna. Redondear la espalda durante la inclinación es el error más riesgoso de este ejercicio. Perder la posición estable de los pies durante el movimiento genera inestabilidad innecesaria.",
+      "video_placeholder": "Loop de 30s, mudo, indicaciones escritas. Ángulos: lateral. Texto: 'Espalda rígida, inclinación controlada, carga conservadora'."
+    },
+    {
+      "id": "curl_femoral_tumbado_maquina",
+      "name": "Curl Femoral Tumbado en Máquina",
+      "movement_pattern_id": "dominante_cadera",
+      "primary_muscle_group_id": "isquiotibiales",
+      "synergist_muscle_ids": [
+        "gluteos",
+        "pantorrillas"
+      ],
+      "equipment_type_id": "maq_curl_femoral",
+      "complexity": "baja",
+      "progression_group_id": null,
+      "progression_order": null,
+      "instructions": "Recuéstese boca abajo en la máquina alineando la articulación de la rodilla con el eje de giro del aparato. Flexione las rodillas llevando el rodillo hacia los glúteos de forma controlada, sin despegar la cadera del banco. Regrese a la extensión inicial controlando la fase excéntrica del movimiento.",
+      "common_errors": "Despegar la cadera del banco durante la flexión reduce el aislamiento de los isquiotibiales. Utilizar impulso en lugar de contracción muscular controlada disminuye el estímulo real. Soltar el rodillo bruscamente en el regreso desaprovecha la fase excéntrica.",
+      "video_placeholder": "Loop de 30s, mudo, indicaciones escritas. Ángulos: lateral. Texto: 'Cadera pegada al banco, flexión controlada, sin impulso'."
+    },
+    {
+      "id": "curl_femoral_sentado_maquina",
+      "name": "Curl Femoral Sentado en Máquina",
+      "movement_pattern_id": "dominante_cadera",
+      "primary_muscle_group_id": "isquiotibiales",
+      "synergist_muscle_ids": [
+        "gluteos",
+        "pantorrillas"
+      ],
+      "equipment_type_id": "maq_curl_femoral",
+      "complexity": "baja",
+      "progression_group_id": null,
+      "progression_order": null,
+      "instructions": "Siéntese en la máquina con la espalda apoyada y coloque los rodillos por encima de los tobillos según indique el fabricante. Flexione las rodillas llevando el rodillo inferior hacia el asiento de forma controlada. Regrese a la posición inicial sin dejar caer la carga de golpe.",
+      "common_errors": "Ajustar incorrectamente la posición del respaldo desalinea el eje de la rodilla con la máquina. Elevar la cadera del asiento durante el esfuerzo reduce la efectividad del ejercicio. Realizar el movimiento con velocidad excesiva limita el control muscular.",
+      "video_placeholder": "Loop de 30s, mudo, indicaciones escritas. Ángulos: lateral. Texto: 'Espalda apoyada, flexión controlada, cadera fija en el asiento'."
+    },
+    {
+      "id": "kettlebell_swing",
+      "name": "Kettlebell Swing",
+      "movement_pattern_id": "dominante_cadera",
+      "primary_muscle_group_id": "isquiotibiales",
+      "synergist_muscle_ids": [
+        "gluteos",
+        "espalda",
+        "core"
+      ],
+      "equipment_type_id": "kettlebell",
+      "complexity": "media",
+      "progression_group_id": null,
+      "progression_order": null,
+      "instructions": "Sostenga la kettlebell con ambas manos frente a la cadera y adopte una postura estable con los pies al ancho de hombros. Impulse la kettlebell hacia adelante mediante una extensión enérgica de cadera, dejando que el impulso lleve el peso hasta la altura del pecho. Deje que la kettlebell descienda entre las piernas controlando el movimiento antes de iniciar la siguiente repetición.",
+      "common_errors": "Elevar la kettlebell con los brazos en lugar de la extensión de cadera convierte el ejercicio en un levantamiento frontal ineficiente. Flexionar excesivamente las rodillas transforma el swing en una sentadilla. Redondear la espalda baja en la fase de descenso aumenta el riesgo de lesión.",
+      "video_placeholder": "Loop de 30s, mudo, indicaciones escritas. Ángulos: lateral. Texto: 'Extensión enérgica de cadera, brazos relajados, espalda neutra'."
+    },
+    {
+      "id": "curl_femoral_polea_tobillo",
+      "name": "Curl Femoral de Pie en Polea con Tobillera",
+      "movement_pattern_id": "dominante_cadera",
+      "primary_muscle_group_id": "isquiotibiales",
+      "synergist_muscle_ids": [
+        "gluteos",
+        "pantorrillas",
+        "core"
+      ],
+      "equipment_type_id": "polea",
+      "complexity": "media",
+      "progression_group_id": null,
+      "progression_order": null,
+      "instructions": "Coloque una tobillera conectada a la polea baja y ubíquese de espaldas al aparato sosteniéndose de un soporte fijo para mantener el equilibrio. Flexione la rodilla de la pierna conectada llevando el talón hacia el glúteo de forma controlada. Regrese a la extensión inicial sin balancear el torso ni la cadera.",
+      "common_errors": "Balancear la cadera hacia adelante para generar impulso reduce el aislamiento del isquiotibial. Realizar el recorrido de forma incompleta limita el estímulo muscular. Perder el equilibrio por falta de apoyo compromete la ejecución segura.",
+      "video_placeholder": "Loop de 30s, mudo, indicaciones escritas. Ángulos: lateral. Texto: 'Cadera fija, flexión controlada de rodilla, apoyo estable'."
+    },
+    {
+      "id": "hip_thrust_maquina",
+      "name": "Hip Thrust en Máquina",
+      "movement_pattern_id": "dominante_cadera",
+      "primary_muscle_group_id": "gluteos",
+      "synergist_muscle_ids": [
+        "isquiotibiales",
+        "core"
+      ],
+      "equipment_type_id": "maq_hip_thrust",
+      "complexity": "baja",
+      "progression_group_id": null,
+      "progression_order": null,
+      "instructions": "Siéntese en la máquina de hip thrust apoyando la parte alta de la espalda contra el respaldo acolchado y coloque el peso indicado sobre la cadera. Empuje la cadera hacia arriba contrayendo los glúteos hasta lograr la extensión completa del cuerpo. Descienda de forma controlada sin llegar a apoyar completamente la cadera en el asiento entre repeticiones.",
+      "common_errors": "Hiperextender la zona lumbar en la parte superior del movimiento sustituye el trabajo glúteo por tensión en la columna. Apoyar el cuello en lugar de la parte alta de la espalda genera tensión cervical innecesaria. Colocar los pies demasiado alejados o cercanos reduce la activación glútea óptima.",
+      "video_placeholder": "Loop de 30s, mudo, indicaciones escritas. Ángulos: lateral. Texto: 'Espalda alta apoyada, extensión completa de cadera, sin hiperextender lumbar'."
+    },
+    {
+      "id": "hip_thrust_barra",
+      "name": "Hip Thrust con Barra",
+      "movement_pattern_id": "dominante_cadera",
+      "primary_muscle_group_id": "gluteos",
+      "synergist_muscle_ids": [
+        "isquiotibiales",
+        "core"
+      ],
+      "equipment_type_id": "barra",
+      "complexity": "media",
+      "progression_group_id": null,
+      "progression_order": null,
+      "instructions": "Apoye la parte alta de la espalda contra un banco y coloque la barra acolchada sobre la cadera con los pies apoyados firmemente en el piso. Empuje la cadera hacia arriba contrayendo los glúteos hasta alinear rodillas, cadera y hombros en una línea recta. Descienda de forma controlada sin apoyar completamente el glúteo en el piso entre repeticiones.",
+      "common_errors": "Ubicar los pies demasiado lejos del cuerpo limita el rango útil de extensión de cadera. Hiperextender la espalda baja en la parte alta del movimiento reduce la activación glútea. Iniciar el empuje con velocidad descontrolada compromete la estabilidad de la barra sobre la cadera.",
+      "video_placeholder": "Loop de 30s, mudo, indicaciones escritas. Ángulos: lateral. Texto: 'Espalda alta en el banco, línea recta rodilla-cadera-hombro, control en el descenso'."
+    },
+    {
+      "id": "patada_gluteo_maquina",
+      "name": "Patada de Glúteo en Máquina",
+      "movement_pattern_id": "dominante_cadera",
+      "primary_muscle_group_id": "gluteos",
+      "synergist_muscle_ids": [
+        "isquiotibiales"
+      ],
+      "equipment_type_id": "maq_patada_gluteo",
+      "complexity": "baja",
+      "progression_group_id": null,
+      "progression_order": null,
+      "instructions": "Ubíquese en la máquina apoyando el pecho y las manos en los soportes indicados, colocando un pie sobre la plataforma o pedal posterior. Extienda la cadera empujando hacia atrás y arriba, contrayendo el glúteo al final del recorrido. Regrese con control a la posición inicial sin dejar caer el peso de golpe.",
+      "common_errors": "Arquear excesivamente la zona lumbar durante la extensión transfiere tensión a la columna. Utilizar impulso en lugar de contracción glútea controlada reduce el estímulo muscular. Realizar el recorrido de forma parcial limita los beneficios del ejercicio.",
+      "video_placeholder": "Loop de 30s, mudo, indicaciones escritas. Ángulos: lateral. Texto: 'Contracción glútea al final, sin arquear la espalda, control en el regreso'."
+    },
+    {
+      "id": "puente_gluteo_barra",
+      "name": "Puente de Glúteo con Barra",
+      "movement_pattern_id": "dominante_cadera",
+      "primary_muscle_group_id": "gluteos",
+      "synergist_muscle_ids": [
+        "isquiotibiales",
+        "core"
+      ],
+      "equipment_type_id": "barra",
+      "complexity": "media",
+      "progression_group_id": null,
+      "progression_order": null,
+      "instructions": "Recuéstese en el piso con las rodillas flexionadas y coloque la barra acolchada sobre la cadera, sujetándola con ambas manos. Empuje la cadera hacia arriba contrayendo los glúteos hasta alinear rodillas, cadera y hombros. Descienda de forma controlada hasta rozar el piso con la cadera antes de la siguiente repetición.",
+      "common_errors": "Empujar principalmente con la zona lumbar en lugar de los glúteos reduce la efectividad del ejercicio. Separar los pies de forma desigual genera una elevación asimétrica de la cadera. Descender con la barra de forma brusca puede generar molestias en la zona pélvica.",
+      "video_placeholder": "Loop de 30s, mudo, indicaciones escritas. Ángulos: lateral. Texto: 'Rodillas flexionadas, empuje con glúteos, línea recta en la parte alta'."
+    },
+    {
+      "id": "peso_muerto_sumo_barra",
+      "name": "Peso Muerto Sumo con Barra",
+      "movement_pattern_id": "dominante_cadera",
+      "primary_muscle_group_id": "gluteos",
+      "synergist_muscle_ids": [
+        "isquiotibiales",
+        "aductores",
+        "espalda"
+      ],
+      "equipment_type_id": "barra",
+      "complexity": "alta",
+      "progression_group_id": null,
+      "progression_order": null,
+      "instructions": "Adopte una postura amplia con las puntas de los pies levemente hacia afuera y sujete la barra con agarre estrecho entre las piernas. Descienda flexionando cadera y rodillas manteniendo el pecho erguido y la espalda neutra hasta sujetar la barra. Extienda cadera y rodillas simultáneamente para levantar la barra, finalizando con una extensión completa de cadera.",
+      "common_errors": "Redondear la espalda al iniciar el levantamiento desde el piso incrementa el riesgo de lesión lumbar. Adoptar una postura demasiado estrecha anula la ventaja biomecánica del sumo. Levantar la cadera antes que los hombros transforma el movimiento en un peso muerto rumano indeseado.",
+      "video_placeholder": "Loop de 30s, mudo, indicaciones escritas. Ángulos: frontal y lateral. Texto: 'Postura amplia, agarre estrecho, espalda neutra durante todo el recorrido'."
+    },
+    {
+      "id": "patada_gluteo_polea",
+      "name": "Patada de Glúteo en Polea",
+      "movement_pattern_id": "dominante_cadera",
+      "primary_muscle_group_id": "gluteos",
+      "synergist_muscle_ids": [
+        "isquiotibiales",
+        "core"
+      ],
+      "equipment_type_id": "polea",
+      "complexity": "media",
+      "progression_group_id": null,
+      "progression_order": null,
+      "instructions": "Conecte una tobillera al cable bajo de la polea y ubíquese de frente al aparato sosteniéndose del soporte para mantener el equilibrio. Extienda la cadera llevando la pierna hacia atrás y arriba, contrayendo el glúteo al final del recorrido. Regrese con control a la posición inicial sin balancear el torso.",
+      "common_errors": "Balancear el torso hacia adelante para generar impulso reduce el trabajo real del glúteo. Arquear la zona lumbar durante la extensión transfiere tensión a la columna. Realizar el movimiento con un rango incompleto limita la contracción muscular.",
+      "video_placeholder": "Loop de 30s, mudo, indicaciones escritas. Ángulos: lateral. Texto: 'Torso estable, extensión de cadera controlada, contracción glútea al final'."
+    },
+    {
+      "id": "elevacion_cadera_pie_elevado_banco",
+      "name": "Elevación de Cadera con Pies Elevados en Banco",
+      "movement_pattern_id": "dominante_cadera",
+      "primary_muscle_group_id": "gluteos",
+      "synergist_muscle_ids": [
+        "isquiotibiales",
+        "core"
+      ],
+      "equipment_type_id": "banco",
+      "complexity": "baja",
+      "progression_group_id": null,
+      "progression_order": null,
+      "instructions": "Recuéstese en el piso y apoye ambos talones sobre un banco con las rodillas flexionadas. Empuje la cadera hacia arriba contrayendo los glúteos hasta lograr una línea recta entre rodillas, cadera y hombros. Descienda de forma controlada hasta rozar el piso con la cadera antes de repetir.",
+      "common_errors": "Apoyar la punta del pie en lugar del talón sobre el banco reduce la activación glútea. Perder la alineación de la cadera hacia un lado genera un trabajo asimétrico. Realizar el movimiento con velocidad excesiva compromete el control de la contracción.",
+      "video_placeholder": "Loop de 30s, mudo, indicaciones escritas. Ángulos: lateral. Texto: 'Talones sobre el banco, empuje de cadera, línea recta en la parte alta'."
+    },
+    {
+      "id": "patada_gluteo_banda_elastica",
+      "name": "Patada de Glúteo con Banda Elástica",
+      "movement_pattern_id": "dominante_cadera",
+      "primary_muscle_group_id": "gluteos",
+      "synergist_muscle_ids": [
+        "isquiotibiales",
+        "core"
+      ],
+      "equipment_type_id": "banda_elastica",
+      "complexity": "baja",
+      "progression_group_id": null,
+      "progression_order": null,
+      "instructions": "Colóquese en cuadrupedia con la banda elástica alrededor de la planta de un pie y la otra rodilla, apoyando manos y rodilla contraria en el piso. Extienda la cadera empujando el pie hacia atrás y arriba contra la resistencia de la banda, contrayendo el glúteo al final. Regrese con control a la posición inicial sin perder la alineación de la columna.",
+      "common_errors": "Arquear excesivamente la zona lumbar durante la extensión reduce el aislamiento glúteo. Utilizar impulso en lugar de una contracción controlada disminuye el estímulo muscular. Perder el apoyo estable de manos y rodilla genera inestabilidad en el movimiento.",
+      "video_placeholder": "Loop de 30s, mudo, indicaciones escritas. Ángulos: lateral. Texto: 'Cuadrupedia estable, extensión contra la banda, contracción glútea al final'."
+    },
+    {
+      "id": "peso_muerto_sumo_mancuerna",
+      "name": "Peso Muerto Sumo con Mancuerna",
+      "movement_pattern_id": "dominante_cadera",
+      "primary_muscle_group_id": "gluteos",
+      "synergist_muscle_ids": [
+        "isquiotibiales",
+        "aductores",
+        "espalda"
+      ],
+      "equipment_type_id": "mancuernas",
+      "complexity": "media",
+      "progression_group_id": null,
+      "progression_order": null,
+      "instructions": "Adopte una postura amplia con las puntas de los pies levemente hacia afuera y sostenga una mancuerna con ambas manos frente al cuerpo. Descienda flexionando cadera y rodillas manteniendo la espalda neutra hasta que la mancuerna se aproxime al piso entre las piernas. Extienda cadera y rodillas de forma simultánea para regresar a la posición inicial.",
+      "common_errors": "Redondear la espalda al descender reduce la seguridad del ejercicio. Adoptar una postura demasiado estrecha limita la participación de aductores y glúteos. Levantar la mancuerna únicamente con los brazos en lugar de la extensión de cadera y rodilla reduce la efectividad.",
+      "video_placeholder": "Loop de 30s, mudo, indicaciones escritas. Ángulos: frontal. Texto: 'Postura amplia, espalda neutra, extensión simultánea de cadera y rodilla'."
+    },
+    {
+      "id": "aduccion_polea",
+      "name": "Aducción de Cadera en Polea",
+      "movement_pattern_id": "abduccion_aduccion_cadera",
+      "primary_muscle_group_id": "aductores",
+      "synergist_muscle_ids": [],
+      "equipment_type_id": "polea",
+      "complexity": "baja",
+      "progression_group_id": null,
+      "progression_order": null,
+      "instructions": "Conecte una tobillera al cable bajo de la polea y ubíquese de costado al aparato sosteniéndose del soporte para mantener el equilibrio. Cruce la pierna conectada hacia el lado contrario del cuerpo contra la resistencia del cable, manteniendo la pierna extendida. Regrese con control a la posición inicial sin balancear el torso.",
+      "common_errors": "Balancear el torso para generar impulso reduce el trabajo real de los aductores. Flexionar excesivamente la rodilla durante el recorrido disminuye la tensión sobre el músculo objetivo. Realizar el movimiento con un rango incompleto limita el estímulo.",
+      "video_placeholder": "Loop de 30s, mudo, indicaciones escritas. Ángulos: frontal. Texto: 'Pierna extendida, cruce controlado hacia el centro, torso estable'."
+    },
+    {
+      "id": "aduccion_mancuerna",
+      "name": "Aducción de Cadera Tumbado con Mancuerna",
+      "movement_pattern_id": "abduccion_aduccion_cadera",
+      "primary_muscle_group_id": "aductores",
+      "synergist_muscle_ids": [
+        "core"
+      ],
+      "equipment_type_id": "mancuernas",
+      "complexity": "baja",
+      "progression_group_id": null,
+      "progression_order": null,
+      "instructions": "Recuéstese de costado en el piso o en un banco y sostenga una mancuerna sobre la pierna inferior extendida, cruzando la pierna superior por delante apoyada en el piso. Eleve la pierna inferior con la mancuerna de forma controlada, contrayendo el aductor. Descienda sin apoyar completamente el peso entre repeticiones.",
+      "common_errors": "Rotar la cadera hacia atrás durante la elevación reduce el aislamiento del aductor. Utilizar impulso en lugar de un movimiento controlado disminuye el estímulo muscular. Elegir una carga excesiva limita el rango completo de movimiento.",
+      "video_placeholder": "Loop de 30s, mudo, indicaciones escritas. Ángulos: frontal, tumbado de costado. Texto: 'Pierna inferior extendida, elevación controlada, cadera estable'."
+    },
+    {
+      "id": "sentadilla_sumo_aductor",
+      "name": "Sentadilla Sumo con Mancuerna",
+      "movement_pattern_id": "abduccion_aduccion_cadera",
+      "primary_muscle_group_id": "aductores",
+      "synergist_muscle_ids": [
+        "gluteos",
+        "cuadriceps"
+      ],
+      "equipment_type_id": "mancuernas",
+      "complexity": "media",
+      "progression_group_id": null,
+      "progression_order": null,
+      "instructions": "Adopte una postura amplia con las puntas de los pies hacia afuera y sostenga una mancuerna con ambas manos frente al cuerpo. Descienda flexionando cadera y rodillas siguiendo la dirección de las puntas de los pies, manteniendo el torso erguido. Empuje a través de todo el pie para regresar a la posición inicial contrayendo los aductores.",
+      "common_errors": "Permitir que las rodillas colapsen hacia adentro reduce la tensión sobre los aductores y compromete la articulación. Adoptar una postura insuficientemente amplia limita el énfasis en la cara interna del muslo. Inclinar el torso hacia adelante desplaza la carga hacia la zona lumbar.",
+      "video_placeholder": "Loop de 30s, mudo, indicaciones escritas. Ángulos: frontal. Texto: 'Postura amplia, rodillas alineadas con los pies, torso erguido'."
+    },
+    {
+      "id": "zancada_lateral_mancuerna",
+      "name": "Zancada Lateral con Mancuerna",
+      "movement_pattern_id": "abduccion_aduccion_cadera",
+      "primary_muscle_group_id": "aductores",
+      "synergist_muscle_ids": [
+        "gluteos",
+        "cuadriceps",
+        "core"
+      ],
+      "equipment_type_id": "mancuernas",
+      "complexity": "media",
+      "progression_group_id": null,
+      "progression_order": null,
+      "instructions": "Sostenga una mancuerna con ambas manos frente al cuerpo y dé un paso amplio hacia un costado, flexionando la rodilla de esa pierna mientras la contraria permanece extendida. Mantenga el torso erguido y el pie extendido apoyado por completo en el piso. Empuje con la pierna flexionada para regresar a la posición inicial y repita hacia el lado contrario.",
+      "common_errors": "Flexionar la rodilla de la pierna extendida reduce el estiramiento de los aductores buscado. Inclinar el torso hacia adelante desplaza la tensión hacia la zona lumbar. Dar un paso lateral insuficiente limita el rango de movimiento efectivo.",
+      "video_placeholder": "Loop de 30s, mudo, indicaciones escritas. Ángulos: frontal. Texto: 'Paso lateral amplio, pierna contraria extendida, torso erguido'."
+    },
+    {
+      "id": "copenhagen_plank_apoyo_rodilla",
+      "name": "Plancha Copenhague con Apoyo en Rodilla (Regresión)",
+      "movement_pattern_id": "abduccion_aduccion_cadera",
+      "primary_muscle_group_id": "aductores",
+      "synergist_muscle_ids": [
+        "core"
+      ],
+      "equipment_type_id": "banco",
+      "complexity": "media",
+      "progression_group_id": null,
+      "progression_order": null,
+      "instructions": "Apoye el antebrazo de un lado en el piso y coloque la rodilla de la pierna superior sobre un banco, dejando la pierna inferior flexionada apoyada en el piso como base de sustentación. Eleve la cadera manteniendo el cuerpo alineado entre hombro y rodilla de apoyo, sosteniendo la posición de forma isométrica. Descienda con control antes de repetir la sostén.",
+      "common_errors": "Dejar caer la cadera hacia el piso reduce la tensión isométrica sobre el aductor. Rotar el torso durante la sostén compromete la alineación corporal. Sostener la posición por un tiempo insuficiente limita la adaptación buscada.",
+      "video_placeholder": "Loop de 30s, mudo, indicaciones escritas. Ángulos: lateral. Texto: 'Rodilla apoyada en banco como base, cadera elevada, cuerpo alineado'."
+    },
+    {
+      "id": "copenhagen_plank",
+      "name": "Plancha Copenhague",
+      "movement_pattern_id": "abduccion_aduccion_cadera",
+      "primary_muscle_group_id": "aductores",
+      "synergist_muscle_ids": [
+        "core"
+      ],
+      "equipment_type_id": "banco",
+      "complexity": "alta",
+      "progression_group_id": null,
+      "progression_order": null,
+      "instructions": "Apoye el antebrazo de un lado en el piso y coloque el empeine de la pierna superior sobre un banco, dejando la pierna inferior extendida sin apoyo en el piso. Eleve la cadera manteniendo el cuerpo alineado entre hombro, cadera y tobillo de apoyo, sosteniendo la posición de forma isométrica. Descienda con control antes de repetir la sostén.",
+      "common_errors": "Dejar caer la cadera durante la sostén reduce drásticamente la tensión isométrica sobre el aductor. Rotar el torso hacia adelante o atrás compromete la alineación corporal buscada. Elegir un tiempo de sostén excesivo para el nivel actual compromete la técnica en los últimos segundos.",
+      "video_placeholder": "Loop de 30s, mudo, indicaciones escritas. Ángulos: lateral. Texto: 'Empeine apoyado en banco, cadera elevada y alineada, sostén isométrico'."
+    },
+    {
+      "id": "sentadilla_sumo_barra",
+      "name": "Sentadilla Sumo con Barra",
+      "movement_pattern_id": "abduccion_aduccion_cadera",
+      "primary_muscle_group_id": "aductores",
+      "synergist_muscle_ids": [
+        "gluteos",
+        "cuadriceps"
+      ],
+      "equipment_type_id": "barra",
+      "complexity": "alta",
+      "progression_group_id": null,
+      "progression_order": null,
+      "instructions": "Adopte una postura amplia con las puntas de los pies hacia afuera y coloque la barra sobre la parte alta de la espalda como en una sentadilla tradicional. Descienda flexionando cadera y rodillas en la dirección de las puntas de los pies, manteniendo el torso erguido. Empuje a través de todo el pie para regresar a la extensión completa, contrayendo aductores y glúteos.",
+      "common_errors": "Permitir que las rodillas colapsen hacia adentro bajo carga compromete seriamente la articulación. Adoptar una postura insuficientemente amplia reduce el énfasis en los aductores que caracteriza a esta variante. Inclinar excesivamente el torso hacia adelante desplaza la tensión hacia la zona lumbar.",
+      "video_placeholder": "Loop de 30s, mudo, indicaciones escritas. Ángulos: frontal y lateral. Texto: 'Postura amplia, rodillas alineadas con los pies, torso erguido bajo carga'."
+    },
+    {
+      "id": "abduccion_cadera_maquina",
+      "name": "Abducción de Cadera en Máquina",
+      "movement_pattern_id": "abduccion_aduccion_cadera",
+      "primary_muscle_group_id": "abductores",
+      "synergist_muscle_ids": [
+        "gluteos"
+      ],
+      "equipment_type_id": "maq_abduccion",
+      "complexity": "baja",
+      "progression_group_id": null,
+      "progression_order": null,
+      "instructions": "Siéntese en la máquina de abducción con la espalda apoyada y coloque las piernas por dentro de las almohadillas laterales. Separe las piernas hacia afuera de forma controlada contra la resistencia hasta el límite cómodo de movilidad. Regrese a la posición inicial sin dejar que el peso golpee la pila entre repeticiones.",
+      "common_errors": "Utilizar impulso del torso para ayudar a separar las piernas reduce el aislamiento de los abductores. Realizar el recorrido de forma parcial limita el estímulo muscular completo. Ajustar incorrectamente el asiento desalinea la cadera con el eje de la máquina.",
+      "video_placeholder": "Loop de 30s, mudo, indicaciones escritas. Ángulos: frontal. Texto: 'Espalda apoyada, separación controlada, sin impulso del torso'."
+    },
+    {
+      "id": "almeja_banda_elastica",
+      "name": "Almeja con Banda Elástica",
+      "movement_pattern_id": "abduccion_aduccion_cadera",
+      "primary_muscle_group_id": "abductores",
+      "synergist_muscle_ids": [
+        "gluteos"
+      ],
+      "equipment_type_id": "banda_elastica",
+      "complexity": "baja",
+      "progression_group_id": null,
+      "progression_order": null,
+      "instructions": "Recuéstese de costado con las rodillas flexionadas y una banda elástica colocada alrededor de ambos muslos, cerca de las rodillas. Separe la rodilla superior hacia arriba manteniendo los talones en contacto, contrayendo el glúteo y el abductor. Descienda con control sin dejar caer la rodilla de golpe.",
+      "common_errors": "Rotar la cadera hacia atrás durante la apertura reduce el aislamiento del abductor. Separar los talones además de las rodillas disminuye la tensión sobre el músculo objetivo. Realizar el movimiento con velocidad excesiva limita el control de la contracción.",
+      "video_placeholder": "Loop de 30s, mudo, indicaciones escritas. Ángulos: lateral, tumbado de costado. Texto: 'Talones juntos, apertura controlada de rodilla, cadera estable'."
+    },
+    {
+      "id": "elevacion_lateral_pierna_tumbado",
+      "name": "Elevación Lateral de Pierna Tumbado",
+      "movement_pattern_id": "abduccion_aduccion_cadera",
+      "primary_muscle_group_id": "abductores",
+      "synergist_muscle_ids": [
+        "gluteos"
+      ],
+      "equipment_type_id": "peso_corporal",
+      "complexity": "baja",
+      "progression_group_id": null,
+      "progression_order": null,
+      "instructions": "Recuéstese de costado con las piernas extendidas y apiladas una sobre la otra, apoyando la cabeza sobre el brazo inferior. Eleve la pierna superior manteniéndola extendida y alineada con la cadera, sin rotar el torso hacia atrás. Descienda con control hasta rozar la pierna inferior antes de repetir.",
+      "common_errors": "Rotar la cadera hacia atrás durante la elevación reduce el aislamiento del abductor y facilita compensaciones. Flexionar la rodilla de la pierna en movimiento disminuye la efectividad del ejercicio. Elevar la pierna con impulso en lugar de control limita el estímulo muscular.",
+      "video_placeholder": "Loop de 30s, mudo, indicaciones escritas. Ángulos: lateral, tumbado de costado. Texto: 'Pierna extendida, elevación controlada, cadera sin rotar'."
+    },
+    {
+      "id": "monster_walk_banda",
+      "name": "Monster Walk con Banda Elástica",
+      "movement_pattern_id": "abduccion_aduccion_cadera",
+      "primary_muscle_group_id": "abductores",
+      "synergist_muscle_ids": [
+        "gluteos",
+        "core"
+      ],
+      "equipment_type_id": "banda_elastica",
+      "complexity": "media",
+      "progression_group_id": null,
+      "progression_order": null,
+      "instructions": "Coloque una banda elástica alrededor de ambos tobillos y adopte una posición de sentadilla parcial con leve flexión de rodillas y cadera. Dé pasos diagonales hacia adelante manteniendo la tensión constante de la banda y evitando que las rodillas colapsen hacia adentro. Alterne la dirección de los pasos manteniendo el torso estable durante todo el recorrido.",
+      "common_errors": "Perder la flexión de rodillas y cadera durante los pasos reduce la activación de los abductores. Dar pasos demasiado pequeños disminuye la tensión efectiva de la banda. Permitir que las rodillas colapsen hacia adentro compromete la alineación articular buscada.",
+      "video_placeholder": "Loop de 30s, mudo, indicaciones escritas. Ángulos: frontal, en desplazamiento. Texto: 'Sentadilla parcial, tensión constante de la banda, pasos diagonales controlados'."
+    },
+    {
+      "id": "abduccion_cadera_polea",
+      "name": "Abducción de Cadera en Polea",
+      "movement_pattern_id": "abduccion_aduccion_cadera",
+      "primary_muscle_group_id": "abductores",
+      "synergist_muscle_ids": [
+        "gluteos"
+      ],
+      "equipment_type_id": "polea",
+      "complexity": "media",
+      "progression_group_id": null,
+      "progression_order": null,
+      "instructions": "Conecte una tobillera al cable bajo de la polea y ubíquese de costado al aparato sosteniéndose del soporte para mantener el equilibrio. Separe la pierna conectada hacia afuera del cuerpo contra la resistencia del cable, manteniéndola extendida. Regrese con control a la posición inicial sin balancear el torso.",
+      "common_errors": "Balancear el torso hacia el lado contrario para generar impulso reduce el trabajo real del abductor. Flexionar la rodilla durante el recorrido disminuye la tensión sobre el músculo objetivo. Realizar el movimiento con un rango incompleto limita el estímulo muscular.",
+      "video_placeholder": "Loop de 30s, mudo, indicaciones escritas. Ángulos: frontal. Texto: 'Pierna extendida, separación controlada, torso estable'."
+    },
+    {
+      "id": "patada_lateral_pierna_de_pie",
+      "name": "Patada Lateral de Pierna de Pie con Banda",
+      "movement_pattern_id": "abduccion_aduccion_cadera",
+      "primary_muscle_group_id": "abductores",
+      "synergist_muscle_ids": [
+        "gluteos",
+        "core"
+      ],
+      "equipment_type_id": "banda_elastica",
+      "complexity": "media",
+      "progression_group_id": null,
+      "progression_order": null,
+      "instructions": "Coloque una banda elástica alrededor de ambos tobillos y sosténgase de un soporte fijo para mantener el equilibrio sobre una pierna. Eleve la pierna contraria hacia el costado manteniéndola extendida, contrayendo el abductor y el glúteo. Descienda con control sin dejar caer la pierna de golpe antes de repetir.",
+      "common_errors": "Inclinar el torso hacia el lado contrario para generar impulso reduce el aislamiento muscular. Rotar la cadera hacia atrás durante la elevación facilita compensaciones indeseadas. Perder el equilibrio en la pierna de apoyo compromete la seguridad del ejercicio.",
+      "video_placeholder": "Loop de 30s, mudo, indicaciones escritas. Ángulos: frontal. Texto: 'Apoyo estable en una pierna, elevación lateral controlada, torso erguido'."
+    },
+    {
+      "id": "abduccion_cadera_tumbado_con_peso_tobillo",
+      "name": "Abducción de Cadera Tumbado con Peso en Tobillo",
+      "movement_pattern_id": "abduccion_aduccion_cadera",
+      "primary_muscle_group_id": "abductores",
+      "synergist_muscle_ids": [
+        "gluteos"
+      ],
+      "equipment_type_id": "mancuernas",
+      "complexity": "baja",
+      "progression_group_id": null,
+      "progression_order": null,
+      "instructions": "Recuéstese de costado con las piernas extendidas y coloque una mancuerna ligera o peso de tobillo sobre la pierna superior. Eleve la pierna superior manteniéndola extendida y alineada con la cadera, contrayendo el abductor. Descienda con control hasta rozar la pierna inferior antes de repetir.",
+      "common_errors": "Rotar la cadera hacia atrás durante la elevación reduce el aislamiento del abductor. Utilizar un peso excesivo para el nivel actual limita el rango completo de movimiento. Elevar la pierna con impulso en lugar de control disminuye el estímulo muscular real.",
+      "video_placeholder": "Loop de 30s, mudo, indicaciones escritas. Ángulos: lateral, tumbado de costado. Texto: 'Peso en tobillo, elevación controlada, cadera sin rotar'."
+    },
+    {
+      "id": "elevacion_talones_de_pie_maquina",
+      "name": "Elevación de Talones de Pie en Máquina",
+      "movement_pattern_id": "flexion_plantar",
+      "primary_muscle_group_id": "pantorrillas",
+      "synergist_muscle_ids": [],
+      "equipment_type_id": "maq_gemelos",
+      "complexity": "baja",
+      "progression_group_id": null,
+      "progression_order": null,
+      "instructions": "Ubíquese en la máquina de gemelos con los hombros bajo las almohadillas y las puntas de los pies apoyadas en el borde de la plataforma. Eleve los talones lo más alto posible contrayendo las pantorrillas, sosteniendo brevemente la posición superior. Descienda controladamente hasta sentir un estiramiento completo antes de la siguiente repetición.",
+      "common_errors": "Realizar el movimiento con rebotes rápidos reduce el tiempo bajo tensión de las pantorrillas. Limitar el rango de descenso evita aprovechar el estiramiento completo del músculo. Flexionar las rodillas durante el movimiento transfiere trabajo hacia el cuádriceps.",
+      "video_placeholder": "Loop de 30s, mudo, indicaciones escritas. Ángulos: lateral. Texto: 'Puntas de los pies en el borde, elevación completa, descenso con estiramiento'."
+    },
+    {
+      "id": "elevacion_talones_sentado_maquina",
+      "name": "Elevación de Talones Sentado en Máquina",
+      "movement_pattern_id": "flexion_plantar",
+      "primary_muscle_group_id": "pantorrillas",
+      "synergist_muscle_ids": [],
+      "equipment_type_id": "maq_gemelos",
+      "complexity": "baja",
+      "progression_group_id": null,
+      "progression_order": null,
+      "instructions": "Siéntese en la máquina con las rodillas bajo las almohadillas acolchadas y las puntas de los pies apoyadas en la plataforma inferior. Eleve los talones contrayendo las pantorrillas hasta la posición más alta posible, sosteniendo brevemente. Descienda con control hasta sentir un estiramiento completo antes de repetir.",
+      "common_errors": "Utilizar rebotes en lugar de un movimiento controlado reduce la efectividad del ejercicio. Ajustar incorrectamente la almohadilla sobre las rodillas puede generar molestias articulares. Limitar el descenso evita aprovechar el estiramiento completo del músculo.",
+      "video_placeholder": "Loop de 30s, mudo, indicaciones escritas. Ángulos: lateral. Texto: 'Rodillas bajo la almohadilla, elevación completa, descenso con estiramiento'."
+    },
+    {
+      "id": "elevacion_talones_barra",
+      "name": "Elevación de Talones de Pie con Barra",
+      "movement_pattern_id": "flexion_plantar",
+      "primary_muscle_group_id": "pantorrillas",
+      "synergist_muscle_ids": [
+        "core"
+      ],
+      "equipment_type_id": "barra",
+      "complexity": "media",
+      "progression_group_id": null,
+      "progression_order": null,
+      "instructions": "Coloque una barra sobre la parte alta de la espalda como en una sentadilla y ubique las puntas de los pies sobre una superficie elevada o step. Eleve los talones lo más alto posible contrayendo las pantorrillas, sosteniendo brevemente la posición. Descienda con control hasta sentir un estiramiento completo antes de la siguiente repetición.",
+      "common_errors": "Utilizar impulso de rebote en lugar de contracción controlada reduce el estímulo muscular. Perder el equilibrio sobre la superficie elevada compromete la seguridad con carga sobre la espalda. Flexionar las rodillas durante el movimiento transfiere trabajo hacia otros grupos musculares.",
+      "video_placeholder": "Loop de 30s, mudo, indicaciones escritas. Ángulos: lateral. Texto: 'Puntas de pie sobre superficie elevada, elevación completa, descenso con estiramiento'."
+    },
+    {
+      "id": "elevacion_talones_mancuerna_unilateral",
+      "name": "Elevación de Talones Unilateral con Mancuerna",
+      "movement_pattern_id": "flexion_plantar",
+      "primary_muscle_group_id": "pantorrillas",
+      "synergist_muscle_ids": [
+        "core"
+      ],
+      "equipment_type_id": "mancuernas",
+      "complexity": "media",
+      "progression_group_id": null,
+      "progression_order": null,
+      "instructions": "Sostenga una mancuerna en la mano del lado de trabajo y apoye la punta de ese pie sobre una superficie elevada, sosteniéndose de un soporte fijo con la otra mano. Eleve el talón lo más alto posible contrayendo la pantorrilla, sosteniendo brevemente la posición. Descienda con control hasta sentir un estiramiento completo antes de repetir.",
+      "common_errors": "Apoyarse en exceso del soporte fijo reduce la demanda real sobre la pantorrilla de trabajo. Realizar el movimiento con rebotes rápidos disminuye el tiempo bajo tensión. Limitar el rango de descenso evita el estiramiento completo del músculo.",
+      "video_placeholder": "Loop de 30s, mudo, indicaciones escritas. Ángulos: lateral. Texto: 'Un pie en superficie elevada, elevación completa, apoyo mínimo del soporte'."
+    },
+    {
+      "id": "elevacion_talones_prensa",
+      "name": "Elevación de Talones en Prensa de Piernas",
+      "movement_pattern_id": "flexion_plantar",
+      "primary_muscle_group_id": "pantorrillas",
+      "synergist_muscle_ids": [],
+      "equipment_type_id": "maq_prensa",
+      "complexity": "media",
+      "progression_group_id": null,
+      "progression_order": null,
+      "instructions": "Ubíquese en la máquina de prensa con solo las puntas de los pies apoyadas en el borde inferior de la plataforma y las piernas extendidas. Eleve los talones empujando la plataforma con la punta de los pies, contrayendo las pantorrillas. Descienda con control hasta sentir un estiramiento completo antes de la siguiente repetición.",
+      "common_errors": "Flexionar las rodillas durante el movimiento transfiere el trabajo hacia el cuádriceps. Colocar los pies demasiado adentro de la plataforma limita el rango de movimiento disponible. Desbloquear los seguros de forma insegura antes de comenzar compromete la seguridad del ejercicio.",
+      "video_placeholder": "Loop de 30s, mudo, indicaciones escritas. Ángulos: lateral. Texto: 'Puntas de los pies en el borde, piernas extendidas, elevación completa'."
+    },
+    {
+      "id": "elevacion_talones_salto_pliometrico",
+      "name": "Elevación de Talones con Salto Pliométrico",
+      "movement_pattern_id": "flexion_plantar",
+      "primary_muscle_group_id": "pantorrillas",
+      "synergist_muscle_ids": [
+        "cuadriceps",
+        "core"
+      ],
+      "equipment_type_id": "peso_corporal",
+      "complexity": "alta",
+      "progression_group_id": null,
+      "progression_order": null,
+      "instructions": "Adopte una posición de pie estable con los pies al ancho de cadera y las rodillas ligeramente flexionadas. Impulse un salto vertical corto utilizando principalmente la extensión de tobillo, aterrizando con las puntas de los pies primero. Repita de forma continua controlando el tiempo de contacto con el piso entre saltos.",
+      "common_errors": "Aterrizar con el talón primero reduce el componente elástico buscado en las pantorrillas y aumenta el impacto articular. Flexionar excesivamente las rodillas transfiere el trabajo hacia el cuádriceps. Prolongar demasiado el tiempo de contacto con el piso entre saltos reduce el estímulo pliométrico.",
+      "video_placeholder": "Loop de 30s, mudo, indicaciones escritas. Ángulos: lateral. Texto: 'Aterrizaje en punta de pie, contacto breve con el piso, saltos continuos'."
+    },
+    {
+      "id": "elevacion_talones_banda_elastica",
+      "name": "Elevación de Talones con Banda Elástica",
+      "movement_pattern_id": "flexion_plantar",
+      "primary_muscle_group_id": "pantorrillas",
+      "synergist_muscle_ids": [],
+      "equipment_type_id": "banda_elastica",
+      "complexity": "baja",
+      "progression_group_id": null,
+      "progression_order": null,
+      "instructions": "Ancle una banda elástica a baja altura y colóquela alrededor de la planta de un pie, sosteniendo los extremos con las manos junto a la cadera. Eleve el talón de la pierna con la banda contrayendo la pantorrilla contra la resistencia. Descienda con control hasta sentir un estiramiento completo antes de repetir.",
+      "common_errors": "Utilizar una tensión de banda insuficiente limita el estímulo muscular real. Realizar el movimiento con rebotes en lugar de contracción controlada reduce la efectividad. Perder el equilibrio durante el ejercicio compromete la ejecución correcta.",
+      "video_placeholder": "Loop de 30s, mudo, indicaciones escritas. Ángulos: lateral. Texto: 'Banda anclada baja, elevación contra resistencia, descenso con estiramiento'."
+    }
+  ]
+}

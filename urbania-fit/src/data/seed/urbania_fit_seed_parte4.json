@@ -1,0 +1,743 @@
+{
+  "_meta": {
+    "project": "URBANIA FIT",
+    "version": "1.0-parte4",
+    "note": "Gym espalda, biceps, triceps y core (is_draft: true, pendiente de revision del entrenador)"
+  },
+  "exercises": [
+    {
+      "id": "remo_maquina",
+      "name": "Remo en máquina (agarre neutro)",
+      "movement_pattern_id": "traccion_horizontal",
+      "primary_muscle_group_id": "espalda",
+      "synergist_muscle_ids": [
+        "biceps",
+        "hombros",
+        "antebrazo"
+      ],
+      "equipment_type_id": "maq_remo",
+      "complexity": "baja",
+      "progression_group_id": null,
+      "progression_order": null,
+      "instructions": "Siéntese en la máquina de remo con el pecho apoyado en el respaldo y ajuste la altura de los agarres a la altura del esternón. Tire de las manijas hacia el torso llevando los codos hacia atrás y contrayendo los omóplatos, sin despegar el pecho del respaldo. Regrese con control hasta la extensión completa de los brazos sin perder la tensión en la espalda.",
+      "common_errors": "Despegar el pecho del respaldo para generar impulso con el torso. Elevar los hombros hacia las orejas en lugar de llevar los codos hacia atrás. Soltar el peso en la fase excéntrica sin control.",
+      "video_placeholder": "Loop de 30s, mudo, indicaciones escritas. Ángulos: lateral completo, detalle de omóplatos. Texto: 'Pecho fijo al respaldo' / 'Codos hacia atrás, no hacia arriba'."
+    },
+    {
+      "id": "remo_polea_baja",
+      "name": "Remo en polea baja con agarre cerrado",
+      "movement_pattern_id": "traccion_horizontal",
+      "primary_muscle_group_id": "espalda",
+      "synergist_muscle_ids": [
+        "biceps",
+        "hombros",
+        "antebrazo"
+      ],
+      "equipment_type_id": "polea",
+      "complexity": "baja",
+      "progression_group_id": null,
+      "progression_order": null,
+      "instructions": "Siéntese frente a la polea baja con las rodillas ligeramente flexionadas y tome el agarre en V o cerrado. Tire del agarre hacia el abdomen manteniendo la espalda recta y los hombros alejados de las orejas, llevando los codos pegados al torso. Extienda los brazos con control sin redondear la zona lumbar.",
+      "common_errors": "Balancear el torso hacia atrás para ayudarse con el impulso. Redondear la espalda baja al final del recorrido. Encoger los hombros en lugar de retraer los omóplatos.",
+      "video_placeholder": "Loop de 30s, mudo, indicaciones escritas. Ángulos: lateral, cenital de manos. Texto: 'Espalda recta, sin balanceo' / 'Codos pegados al cuerpo'."
+    },
+    {
+      "id": "remo_mancuerna_un_brazo",
+      "name": "Remo con mancuerna a un brazo",
+      "movement_pattern_id": "traccion_horizontal",
+      "primary_muscle_group_id": "espalda",
+      "synergist_muscle_ids": [
+        "biceps",
+        "hombros",
+        "antebrazo",
+        "core"
+      ],
+      "equipment_type_id": "mancuernas",
+      "complexity": "media",
+      "progression_group_id": null,
+      "progression_order": null,
+      "instructions": "Apoye una rodilla y una mano sobre un banco, manteniendo la espalda paralela al suelo y la columna neutra. Tire de la mancuerna hacia la cadera llevando el codo hacia atrás, sin rotar el torso. Descienda la mancuerna con control hasta la extensión completa del brazo antes de repetir.",
+      "common_errors": "Rotar el torso al tirar del peso para ganar rango de movimiento. Redondear la espalda baja durante la ejecución. Usar impulso del brazo contrario apoyado en el banco.",
+      "video_placeholder": "Loop de 30s, mudo, indicaciones escritas. Ángulos: lateral, posterior. Texto: 'Torso fijo, sin rotar' / 'Codo hacia atrás, no hacia afuera'."
+    },
+    {
+      "id": "remo_t_maquina",
+      "name": "Remo en T en máquina",
+      "movement_pattern_id": "traccion_horizontal",
+      "primary_muscle_group_id": "espalda",
+      "synergist_muscle_ids": [
+        "biceps",
+        "hombros",
+        "antebrazo"
+      ],
+      "equipment_type_id": "maq_remo_t",
+      "complexity": "media",
+      "progression_group_id": null,
+      "progression_order": null,
+      "instructions": "Colóquese sobre la plataforma de la máquina de remo en T con el pecho apoyado y tome las manijas con ambas manos. Tire del peso hacia el torso llevando los codos hacia atrás y juntando los omóplatos, manteniendo la cabeza en posición neutra. Regrese controladamente hasta la extensión completa de los brazos.",
+      "common_errors": "Levantar el pecho del soporte para sumar impulso lumbar. Realizar el recorrido de forma parcial sin llegar a la contracción completa. Tirar principalmente con los brazos en lugar de iniciar el movimiento con la espalda.",
+      "video_placeholder": "Loop de 30s, mudo, indicaciones escritas. Ángulos: lateral, detalle de espalda. Texto: 'Pecho apoyado siempre' / 'Iniciar con la espalda, no con el brazo'."
+    },
+    {
+      "id": "remo_invertido_trx",
+      "name": "Remo invertido en TRX",
+      "movement_pattern_id": "traccion_horizontal",
+      "primary_muscle_group_id": "espalda",
+      "synergist_muscle_ids": [
+        "biceps",
+        "hombros",
+        "core",
+        "antebrazo"
+      ],
+      "equipment_type_id": "trx",
+      "complexity": "media",
+      "progression_group_id": null,
+      "progression_order": null,
+      "instructions": "Sujete las cintas del TRX con los brazos extendidos y los talones apoyados en el suelo, formando una línea recta desde los tobillos hasta la cabeza. Tire del cuerpo hacia las manijas llevando los codos hacia atrás, manteniendo el core contraído durante todo el recorrido. Descienda con control hasta la extensión completa de los brazos sin que la cadera caiga.",
+      "common_errors": "Dejar caer la cadera y perder la alineación corporal. Ejecutar el recorrido de forma incompleta sin acercar el pecho a las manos. Empujar con las piernas en lugar de tirar con la espalda.",
+      "video_placeholder": "Loop de 30s, mudo, indicaciones escritas. Ángulos: lateral completo, detalle de cadera. Texto: 'Cuerpo en línea recta' / 'Pecho hacia las manos'."
+    },
+    {
+      "id": "remo_barra",
+      "name": "Remo con barra (Bent-over row)",
+      "movement_pattern_id": "traccion_horizontal",
+      "primary_muscle_group_id": "espalda",
+      "synergist_muscle_ids": [
+        "biceps",
+        "hombros",
+        "antebrazo",
+        "core",
+        "gluteos"
+      ],
+      "equipment_type_id": "barra",
+      "complexity": "alta",
+      "progression_group_id": null,
+      "progression_order": null,
+      "instructions": "Sujete la barra con agarre prono al ancho de los hombros y flexione la cadera hasta que el torso quede cerca de la horizontal, con las rodillas ligeramente flexionadas. Tire de la barra hacia la parte baja del torso llevando los codos hacia atrás y manteniendo la columna neutra. Descienda la barra con control hasta la extensión completa de los brazos sin perder la posición de la espalda.",
+      "common_errors": "Redondear la zona lumbar durante la tracción. Utilizar impulso de la cadera para levantar el peso en lugar de tirar con la espalda. Elevar demasiado el torso perdiendo la angulación de trabajo.",
+      "video_placeholder": "Loop de 30s, mudo, indicaciones escritas. Ángulos: lateral completo, posterior de columna. Texto: 'Columna neutra, sin redondear' / 'Codos hacia atrás y arriba'."
+    },
+    {
+      "id": "remo_pendlay",
+      "name": "Remo Pendlay",
+      "movement_pattern_id": "traccion_horizontal",
+      "primary_muscle_group_id": "espalda",
+      "synergist_muscle_ids": [
+        "biceps",
+        "hombros",
+        "antebrazo",
+        "core",
+        "gluteos"
+      ],
+      "equipment_type_id": "barra",
+      "complexity": "alta",
+      "progression_group_id": null,
+      "progression_order": null,
+      "instructions": "Ubique la barra en el suelo y adopte una posición de torso paralelo al piso con agarre prono al ancho de los hombros. Desde el reposo total en cada repetición, tire explosivamente de la barra hacia el abdomen bajo, manteniendo la espalda rígida y neutra. Devuelva la barra al suelo con control, deteniendo por completo el movimiento antes de iniciar la siguiente repetición.",
+      "common_errors": "Perder la rigidez de la columna al iniciar el tirón desde el suelo. No detener completamente la barra entre repeticiones, convirtiéndolo en un remo de rebote. Levantar la cadera antes que el torso al iniciar el tirón.",
+      "video_placeholder": "Loop de 30s, mudo, indicaciones escritas. Ángulos: lateral completo, detalle de barra en el suelo. Texto: 'Parada completa en cada rep' / 'Espalda rígida desde el suelo'."
+    },
+    {
+      "id": "jalon_pecho_polea",
+      "name": "Jalón al pecho en polea (agarre ancho)",
+      "movement_pattern_id": "traccion_vertical",
+      "primary_muscle_group_id": "espalda",
+      "synergist_muscle_ids": [
+        "biceps",
+        "hombros",
+        "antebrazo"
+      ],
+      "equipment_type_id": "polea",
+      "complexity": "baja",
+      "progression_group_id": null,
+      "progression_order": null,
+      "instructions": "Siéntese en la máquina de jalón con los muslos fijados bajo los soportes y tome la barra con agarre prono, más ancho que los hombros. Tire de la barra hacia la parte superior del pecho llevando los codos hacia abajo y atrás, sin inclinar el torso hacia atrás. Regrese la barra con control hasta la extensión completa de los brazos.",
+      "common_errors": "Inclinar excesivamente el torso hacia atrás para ayudarse con el peso del cuerpo. Tirar de la barra detrás de la nuca. Usar tirones bruscos en lugar de un recorrido controlado.",
+      "video_placeholder": "Loop de 30s, mudo, indicaciones escritas. Ángulos: lateral, frontal de agarre. Texto: 'Barra al pecho, no a la nuca' / 'Torso casi vertical'."
+    },
+    {
+      "id": "jalon_agarre_neutro",
+      "name": "Jalón al pecho con agarre neutro",
+      "movement_pattern_id": "traccion_vertical",
+      "primary_muscle_group_id": "espalda",
+      "synergist_muscle_ids": [
+        "biceps",
+        "hombros",
+        "antebrazo"
+      ],
+      "equipment_type_id": "polea",
+      "complexity": "baja",
+      "progression_group_id": null,
+      "progression_order": null,
+      "instructions": "Ajuste el agarre neutro en la polea alta y siéntese con los muslos fijados bajo los soportes. Tire de las manijas hacia el pecho manteniendo los codos cerca del cuerpo y contrayendo los omóplatos al final del recorrido. Extienda los brazos con control hasta la posición inicial sin perder la tensión en la espalda.",
+      "common_errors": "Encoger los hombros durante la tracción. Balancear el torso hacia atrás para completar el recorrido. Soltar el peso rápidamente en la fase de regreso.",
+      "video_placeholder": "Loop de 30s, mudo, indicaciones escritas. Ángulos: lateral, detalle de codos. Texto: 'Codos cerca del cuerpo' / 'Sin balanceo del torso'."
+    },
+    {
+      "id": "jalon_polea_unilateral",
+      "name": "Jalón al pecho unilateral en polea",
+      "movement_pattern_id": "traccion_vertical",
+      "primary_muscle_group_id": "espalda",
+      "synergist_muscle_ids": [
+        "biceps",
+        "hombros",
+        "antebrazo",
+        "core"
+      ],
+      "equipment_type_id": "polea",
+      "complexity": "media",
+      "progression_group_id": null,
+      "progression_order": null,
+      "instructions": "Siéntese frente a la polea alta con una manija de agarre simple y los muslos fijados bajo los soportes. Tire de la manija hacia el costado del torso llevando el codo hacia atrás, manteniendo el tronco estable y sin rotar. Regrese con control hasta la extensión completa del brazo antes de repetir del mismo lado.",
+      "common_errors": "Rotar el torso hacia el lado que tracciona para ganar recorrido. Usar el brazo libre para impulsarse en el asiento. Ejecutar el movimiento con tirones en lugar de tensión constante.",
+      "video_placeholder": "Loop de 30s, mudo, indicaciones escritas. Ángulos: frontal, lateral de torso. Texto: 'Tronco estable, sin rotar' / 'Codo hacia atrás'."
+    },
+    {
+      "id": "dominadas_asistidas_maquina",
+      "name": "Dominadas asistidas en máquina",
+      "movement_pattern_id": "traccion_vertical",
+      "primary_muscle_group_id": "espalda",
+      "synergist_muscle_ids": [
+        "biceps",
+        "hombros",
+        "antebrazo"
+      ],
+      "equipment_type_id": "maq_fondos_asistidos",
+      "complexity": "media",
+      "progression_group_id": null,
+      "progression_order": null,
+      "instructions": "Seleccione el nivel de asistencia adecuado en la máquina y ubique las rodillas o los pies sobre la plataforma de apoyo. Sujete las barras superiores con agarre prono y tire del cuerpo hacia arriba hasta que el mentón supere la barra, llevando los codos hacia abajo. Descienda con control hasta la extensión completa de los brazos.",
+      "common_errors": "Apoyarse con demasiado peso en la plataforma, reduciendo el trabajo real de tracción. Impulsar el cuerpo con balanceo en lugar de tracción controlada. Realizar recorridos parciales sin extender completamente los brazos.",
+      "video_placeholder": "Loop de 30s, mudo, indicaciones escritas. Ángulos: lateral completo, detalle de agarre. Texto: 'Mentón sobre la barra' / 'Extensión completa al bajar'."
+    },
+    {
+      "id": "jalon_agarre_supino",
+      "name": "Jalón al pecho con agarre supino",
+      "movement_pattern_id": "traccion_vertical",
+      "primary_muscle_group_id": "espalda",
+      "synergist_muscle_ids": [
+        "biceps",
+        "hombros",
+        "antebrazo"
+      ],
+      "equipment_type_id": "polea",
+      "complexity": "media",
+      "progression_group_id": null,
+      "progression_order": null,
+      "instructions": "Tome la barra recta con agarre supino al ancho de los hombros, con los muslos fijados bajo los soportes de la máquina. Tire de la barra hacia la parte alta del pecho llevando los codos hacia abajo y adelante, enfatizando la contracción de la espalda. Regrese con control hasta la extensión completa de los brazos sin balancear el torso.",
+      "common_errors": "Convertir el movimiento en un curl de bíceps flexionando solo los codos sin traccionar con la espalda. Inclinar el torso hacia atrás en exceso. Detener el recorrido antes de la extensión completa.",
+      "video_placeholder": "Loop de 30s, mudo, indicaciones escritas. Ángulos: lateral, detalle de agarre supino. Texto: 'Iniciar con la espalda' / 'Extensión completa arriba'."
+    },
+    {
+      "id": "dominadas_pronas",
+      "name": "Dominadas con agarre prono",
+      "movement_pattern_id": "traccion_vertical",
+      "primary_muscle_group_id": "espalda",
+      "synergist_muscle_ids": [
+        "biceps",
+        "hombros",
+        "antebrazo",
+        "core"
+      ],
+      "equipment_type_id": "barra_fija",
+      "complexity": "alta",
+      "progression_group_id": null,
+      "progression_order": null,
+      "instructions": "Sujete la barra fija con agarre prono, algo más ancho que los hombros, y cuelgue con los brazos completamente extendidos. Tire del cuerpo hacia arriba hasta que el mentón supere la barra, manteniendo el core contraído y evitando el balanceo de las piernas. Descienda con control hasta la extensión completa de los brazos antes de la siguiente repetición.",
+      "common_errors": "Utilizar impulso de piernas o cadera (kipping) para completar la repetición. No alcanzar la extensión completa de los brazos en la fase baja. Dejar caer los hombros hacia las orejas al colgar.",
+      "video_placeholder": "Loop de 30s, mudo, indicaciones escritas. Ángulos: lateral completo, frontal de agarre. Texto: 'Mentón sobre la barra' / 'Sin balanceo de piernas'."
+    },
+    {
+      "id": "dominadas_lastradas",
+      "name": "Dominadas con lastre",
+      "movement_pattern_id": "traccion_vertical",
+      "primary_muscle_group_id": "espalda",
+      "synergist_muscle_ids": [
+        "biceps",
+        "hombros",
+        "antebrazo",
+        "core"
+      ],
+      "equipment_type_id": "barra_fija",
+      "complexity": "alta",
+      "progression_group_id": null,
+      "progression_order": null,
+      "instructions": "Sujete un cinturón de lastre o una mancuerna entre las piernas y cuelgue de la barra fija con agarre prono y brazos extendidos. Tire del cuerpo hacia arriba hasta que el mentón supere la barra, manteniendo el core contraído para controlar el peso adicional. Descienda con control total hasta la extensión completa de los brazos antes de repetir.",
+      "common_errors": "Agregar más lastre del que permite mantener una técnica estricta. Generar balanceo con el peso adicional para ayudarse en la subida. No completar el rango de movimiento en la fase excéntrica.",
+      "video_placeholder": "Loop de 30s, mudo, indicaciones escritas. Ángulos: lateral completo, detalle del lastre. Texto: 'Carga que permita técnica estricta' / 'Descenso controlado'."
+    },
+    {
+      "id": "curl_polea_baja",
+      "name": "Curl de bíceps en polea baja",
+      "movement_pattern_id": "flexion_codo",
+      "primary_muscle_group_id": "biceps",
+      "synergist_muscle_ids": [
+        "antebrazo"
+      ],
+      "equipment_type_id": "polea",
+      "complexity": "baja",
+      "progression_group_id": null,
+      "progression_order": null,
+      "instructions": "Colóquese de pie frente a la polea baja con una barra recta o agarre en V y los codos pegados al torso. Flexione los codos llevando el agarre hacia los hombros, sin desplazar los codos hacia adelante. Extienda los brazos con control hasta la posición inicial sin bloquear por completo las articulaciones.",
+      "common_errors": "Balancear el torso hacia atrás para ayudarse con el impulso. Adelantar los codos durante la flexión. Soltar el peso rápidamente en la fase de descenso.",
+      "video_placeholder": "Loop de 30s, mudo, indicaciones escritas. Ángulos: lateral, frontal de codos. Texto: 'Codos fijos al torso' / 'Sin balanceo'."
+    },
+    {
+      "id": "curl_mancuernas_alterno",
+      "name": "Curl alterno con mancuernas",
+      "movement_pattern_id": "flexion_codo",
+      "primary_muscle_group_id": "biceps",
+      "synergist_muscle_ids": [
+        "antebrazo"
+      ],
+      "equipment_type_id": "mancuernas",
+      "complexity": "baja",
+      "progression_group_id": null,
+      "progression_order": null,
+      "instructions": "De pie con una mancuerna en cada mano y los brazos extendidos junto al torso, flexione un codo llevando la mancuerna hacia el hombro mientras rota el antebrazo hasta la posición supina. Descienda con control y repita alternando el brazo, manteniendo el codo fijo junto al cuerpo en todo momento.",
+      "common_errors": "Balancear el hombro hacia adelante para completar la repetición. Mover el codo hacia atrás o adelante durante la flexión. Realizar el descenso de forma rápida y sin control.",
+      "video_placeholder": "Loop de 30s, mudo, indicaciones escritas. Ángulos: frontal, lateral de codo. Texto: 'Codo fijo junto al cuerpo' / 'Rotar hasta supinar'."
+    },
+    {
+      "id": "curl_barra_recta",
+      "name": "Curl con barra recta",
+      "movement_pattern_id": "flexion_codo",
+      "primary_muscle_group_id": "biceps",
+      "synergist_muscle_ids": [
+        "antebrazo"
+      ],
+      "equipment_type_id": "barra",
+      "complexity": "media",
+      "progression_group_id": null,
+      "progression_order": null,
+      "instructions": "De pie con agarre prono al ancho de los hombros, sostenga la barra con los brazos extendidos frente a los muslos. Flexione los codos llevando la barra hacia los hombros, manteniendo los codos fijos junto al torso y sin mover la cadera. Descienda con control hasta la extensión completa de los brazos.",
+      "common_errors": "Impulsar la barra con un movimiento de cadera hacia adelante. Adelantar los codos durante la fase de subida. Detener el recorrido antes de la extensión completa de los brazos.",
+      "video_placeholder": "Loop de 30s, mudo, indicaciones escritas. Ángulos: lateral completo, detalle de codos. Texto: 'Sin balanceo de cadera' / 'Extensión completa al bajar'."
+    },
+    {
+      "id": "curl_martillo_mancuernas",
+      "name": "Curl martillo con mancuernas",
+      "movement_pattern_id": "flexion_codo",
+      "primary_muscle_group_id": "biceps",
+      "synergist_muscle_ids": [
+        "antebrazo"
+      ],
+      "equipment_type_id": "mancuernas",
+      "complexity": "media",
+      "progression_group_id": null,
+      "progression_order": null,
+      "instructions": "De pie con una mancuerna en cada mano en posición neutra (palmas enfrentadas), mantenga los codos fijos junto al torso. Flexione los codos llevando las mancuernas hacia los hombros sin rotar el antebrazo. Descienda con control hasta la extensión completa de los brazos.",
+      "common_errors": "Rotar la muñeca durante el recorrido, transformando el movimiento en un curl tradicional. Balancear el torso para generar impulso. Separar los codos del cuerpo durante la flexión.",
+      "video_placeholder": "Loop de 30s, mudo, indicaciones escritas. Ángulos: frontal, lateral de antebrazo. Texto: 'Palmas siempre enfrentadas' / 'Codos fijos'."
+    },
+    {
+      "id": "curl_predicador_scott",
+      "name": "Curl predicador en banco Scott",
+      "movement_pattern_id": "flexion_codo",
+      "primary_muscle_group_id": "biceps",
+      "synergist_muscle_ids": [
+        "antebrazo"
+      ],
+      "equipment_type_id": "banco",
+      "complexity": "media",
+      "progression_group_id": null,
+      "progression_order": null,
+      "instructions": "Apoye la parte posterior de los brazos sobre el banco Scott y sujete la barra con agarre supino al ancho de los hombros. Flexione los codos llevando la barra hacia los hombros sin despegar los brazos del soporte. Extienda los brazos con control evitando el bloqueo brusco de los codos en la fase baja.",
+      "common_errors": "Despegar los brazos del banco para ganar recorrido adicional. Bloquear los codos de forma brusca al extender. Realizar repeticiones parciales sin completar el rango de flexión.",
+      "video_placeholder": "Loop de 30s, mudo, indicaciones escritas. Ángulos: lateral completo, detalle de codos sobre el banco. Texto: 'Brazos siempre apoyados' / 'Extensión sin golpe'."
+    },
+    {
+      "id": "curl_arana_ez",
+      "name": "Curl araña con barra EZ",
+      "movement_pattern_id": "flexion_codo",
+      "primary_muscle_group_id": "biceps",
+      "synergist_muscle_ids": [
+        "antebrazo"
+      ],
+      "equipment_type_id": "barra",
+      "complexity": "alta",
+      "progression_group_id": null,
+      "progression_order": null,
+      "instructions": "Apoye el pecho y la parte frontal de los brazos sobre un banco inclinado en posición vertical, sujetando la barra EZ con agarre supino. Flexione los codos llevando la barra hacia la frente, manteniendo los brazos pegados al banco durante todo el recorrido. Descienda con control hasta la extensión casi completa sin perder el apoyo de los brazos.",
+      "common_errors": "Separar los brazos del banco al iniciar la flexión. Utilizar impulso del torso al no tener apoyo estable. Realizar el recorrido de forma incompleta en la fase de contracción máxima.",
+      "video_placeholder": "Loop de 30s, mudo, indicaciones escritas. Ángulos: lateral completo, detalle de apoyo de brazos. Texto: 'Brazos pegados al banco' / 'Contracción máxima arriba'."
+    },
+    {
+      "id": "curl_21_barra",
+      "name": "Curl 21 con barra",
+      "movement_pattern_id": "flexion_codo",
+      "primary_muscle_group_id": "biceps",
+      "synergist_muscle_ids": [
+        "antebrazo"
+      ],
+      "equipment_type_id": "barra",
+      "complexity": "alta",
+      "progression_group_id": null,
+      "progression_order": null,
+      "instructions": "De pie con agarre prono al ancho de los hombros, sostenga la barra con los brazos extendidos. Ejecute siete repeticiones del rango inferior (de la extensión a medio recorrido), siete del rango superior (de medio recorrido a la flexión completa) y siete del recorrido completo, sin pausas entre bloques. Mantenga los codos fijos junto al torso durante toda la serie.",
+      "common_errors": "Perder la fijación de los codos al cambiar de rango de movimiento. Utilizar impulso de cadera para compensar la fatiga acumulada. Acortar el rango de movimiento en los últimos bloques por fatiga.",
+      "video_placeholder": "Loop de 30s, mudo, indicaciones escritas. Ángulos: lateral completo, marcador de rangos. Texto: '7 abajo + 7 arriba + 7 completas' / 'Codos siempre fijos'."
+    },
+    {
+      "id": "extension_triceps_polea_cuerda",
+      "name": "Extensión de tríceps en polea con cuerda",
+      "movement_pattern_id": "extension_codo",
+      "primary_muscle_group_id": "triceps",
+      "synergist_muscle_ids": [
+        "hombros"
+      ],
+      "equipment_type_id": "polea",
+      "complexity": "baja",
+      "progression_group_id": null,
+      "progression_order": null,
+      "instructions": "De pie frente a la polea alta, sujete la cuerda con ambas manos y mantenga los codos fijos junto al torso. Extienda los codos llevando la cuerda hacia abajo y separando ligeramente los extremos al final del recorrido. Regrese con control hasta la flexión de partida sin despegar los codos del cuerpo.",
+      "common_errors": "Despegar los codos del torso durante la extensión. Inclinar el torso hacia adelante para ayudarse con el peso corporal. Detener el recorrido antes de la extensión completa.",
+      "video_placeholder": "Loop de 30s, mudo, indicaciones escritas. Ángulos: lateral, detalle de codos. Texto: 'Codos fijos al cuerpo' / 'Extensión completa abajo'."
+    },
+    {
+      "id": "patada_triceps_mancuerna",
+      "name": "Patada de tríceps con mancuerna",
+      "movement_pattern_id": "extension_codo",
+      "primary_muscle_group_id": "triceps",
+      "synergist_muscle_ids": [
+        "hombros",
+        "core"
+      ],
+      "equipment_type_id": "mancuernas",
+      "complexity": "baja",
+      "progression_group_id": null,
+      "progression_order": null,
+      "instructions": "Apoye una rodilla y una mano sobre un banco, con el torso paralelo al suelo y el brazo del lado activo pegado al costado con el codo a 90 grados. Extienda el codo llevando la mancuerna hacia atrás hasta que el brazo quede recto, sin mover el hombro. Flexione con control de regreso a la posición inicial.",
+      "common_errors": "Mover el hombro y el codo hacia arriba en lugar de mantenerlos fijos. Balancear el peso utilizando impulso en vez de contracción muscular. No completar la extensión total del codo.",
+      "video_placeholder": "Loop de 30s, mudo, indicaciones escritas. Ángulos: lateral completo, detalle de codo. Texto: 'Codo fijo junto al torso' / 'Extensión total atrás'."
+    },
+    {
+      "id": "press_frances_barra",
+      "name": "Press francés con barra",
+      "movement_pattern_id": "extension_codo",
+      "primary_muscle_group_id": "triceps",
+      "synergist_muscle_ids": [
+        "hombros"
+      ],
+      "equipment_type_id": "barra",
+      "complexity": "media",
+      "progression_group_id": null,
+      "progression_order": null,
+      "instructions": "Recostado sobre un banco plano, sostenga la barra EZ con agarre cerrado y los brazos extendidos perpendiculares al torso. Flexione los codos descendiendo la barra hacia la frente, manteniendo los brazos superiores fijos y perpendiculares al suelo. Extienda los codos con control hasta la posición inicial sin bloquear bruscamente.",
+      "common_errors": "Mover los hombros hacia atrás o adelante durante el descenso. Descender la barra hacia el cuello en lugar de la frente. Perder el control en la fase excéntrica por elegir una carga excesiva.",
+      "video_placeholder": "Loop de 30s, mudo, indicaciones escritas. Ángulos: lateral completo, detalle de codos. Texto: 'Brazos fijos, solo codos se mueven' / 'Barra hacia la frente'."
+    },
+    {
+      "id": "fondos_banco_triceps",
+      "name": "Fondos entre bancos",
+      "movement_pattern_id": "extension_codo",
+      "primary_muscle_group_id": "triceps",
+      "synergist_muscle_ids": [
+        "hombros",
+        "pecho"
+      ],
+      "equipment_type_id": "banco",
+      "complexity": "media",
+      "progression_group_id": null,
+      "progression_order": null,
+      "instructions": "Apoye las palmas de las manos en el borde de un banco con los dedos hacia adelante y los talones sobre otro banco o el suelo, extendiendo la cadera hacia adelante. Flexione los codos descendiendo el cuerpo hasta formar aproximadamente 90 grados en el brazo, manteniendo los hombros alejados de las orejas. Extienda los codos con control para regresar a la posición inicial.",
+      "common_errors": "Descender demasiado provocando estrés excesivo en el hombro. Dejar que los hombros se eleven hacia las orejas durante el movimiento. Alejar la cadera del banco perdiendo la alineación corporal.",
+      "video_placeholder": "Loop de 30s, mudo, indicaciones escritas. Ángulos: lateral completo, detalle de hombros. Texto: 'No bajar más de 90°' / 'Hombros lejos de las orejas'."
+    },
+    {
+      "id": "extension_triceps_mancuerna_un_brazo",
+      "name": "Extensión de tríceps con mancuerna a un brazo",
+      "movement_pattern_id": "extension_codo",
+      "primary_muscle_group_id": "triceps",
+      "synergist_muscle_ids": [
+        "hombros"
+      ],
+      "equipment_type_id": "mancuernas",
+      "complexity": "media",
+      "progression_group_id": null,
+      "progression_order": null,
+      "instructions": "De pie o sentado, sostenga una mancuerna con un brazo por encima de la cabeza, con el codo apuntando hacia adelante. Flexione el codo descendiendo la mancuerna detrás de la cabeza sin mover el brazo superior. Extienda el codo con control hasta la posición inicial, manteniendo el core estable.",
+      "common_errors": "Mover el brazo superior hacia adelante o los lados durante el descenso. Arquear excesivamente la zona lumbar para compensar la carga. Descender la mancuerna con demasiada velocidad sin control.",
+      "video_placeholder": "Loop de 30s, mudo, indicaciones escritas. Ángulos: lateral, frontal de brazo. Texto: 'Brazo superior fijo' / 'Core estable, sin arquear'."
+    },
+    {
+      "id": "press_cerrado_barra",
+      "name": "Press de banca con agarre cerrado",
+      "movement_pattern_id": "extension_codo",
+      "primary_muscle_group_id": "triceps",
+      "synergist_muscle_ids": [
+        "pecho",
+        "hombros"
+      ],
+      "equipment_type_id": "barra",
+      "complexity": "alta",
+      "progression_group_id": null,
+      "progression_order": null,
+      "instructions": "Recostado en el banco plano, sujete la barra con agarre prono más estrecho que el ancho de los hombros. Descienda la barra hacia la parte baja del pecho manteniendo los codos cerca del torso, y extienda los brazos empujando la barra hacia arriba. Mantenga los pies firmes en el suelo y la escápula retraída durante todo el movimiento.",
+      "common_errors": "Abrir demasiado los codos durante el descenso, perdiendo el énfasis en el tríceps. Rebotar la barra sobre el pecho para generar impulso. Utilizar un agarre demasiado estrecho que comprometa la muñeca.",
+      "video_placeholder": "Loop de 30s, mudo, indicaciones escritas. Ángulos: frontal, lateral de codos. Texto: 'Codos cerca del torso' / 'Sin rebote en el pecho'."
+    },
+    {
+      "id": "fondos_paralelas_triceps",
+      "name": "Fondos en paralelas (énfasis tríceps)",
+      "movement_pattern_id": "extension_codo",
+      "primary_muscle_group_id": "triceps",
+      "synergist_muscle_ids": [
+        "pecho",
+        "hombros",
+        "core"
+      ],
+      "equipment_type_id": "paralelas",
+      "complexity": "alta",
+      "progression_group_id": null,
+      "progression_order": null,
+      "instructions": "Sujete las barras paralelas con los brazos extendidos y el torso lo más vertical posible para enfatizar el trabajo del tríceps. Flexione los codos descendiendo el cuerpo hasta un ángulo de brazo cercano a 90 grados, manteniendo los codos cerca del torso. Extienda los codos con control para regresar a la posición inicial sin balancear las piernas.",
+      "common_errors": "Inclinar excesivamente el torso hacia adelante, desplazando el trabajo hacia el pecho. Descender más allá del rango que permite mantener los hombros estables. Balancear las piernas para generar impulso adicional.",
+      "video_placeholder": "Loop de 30s, mudo, indicaciones escritas. Ángulos: lateral completo, detalle de torso vertical. Texto: 'Torso vertical, codos cerca' / 'Sin balanceo de piernas'."
+    },
+    {
+      "id": "plancha_abdominal",
+      "name": "Plancha abdominal",
+      "movement_pattern_id": "core_antiextension",
+      "primary_muscle_group_id": "core",
+      "synergist_muscle_ids": [
+        "hombros",
+        "espalda",
+        "gluteos"
+      ],
+      "equipment_type_id": "peso_corporal",
+      "complexity": "baja",
+      "progression_group_id": null,
+      "progression_order": null,
+      "instructions": "Apóyese sobre los antebrazos y las puntas de los pies, formando una línea recta desde la cabeza hasta los talones. Contraiga el abdomen y los glúteos para evitar que la cadera caiga o se eleve en exceso. Mantenga la posición respirando de forma constante durante el tiempo indicado.",
+      "common_errors": "Dejar caer la cadera perdiendo la alineación corporal. Elevar excesivamente los glúteos formando un ángulo. Retener la respiración durante la sostenida.",
+      "video_placeholder": "Loop de 30s, mudo, indicaciones escritas. Ángulos: lateral completo, detalle de cadera. Texto: 'Línea recta cabeza-talones' / 'Respirar sin retener'."
+    },
+    {
+      "id": "dead_bug_basico",
+      "name": "Dead bug básico",
+      "movement_pattern_id": "core_antiextension",
+      "primary_muscle_group_id": "core",
+      "synergist_muscle_ids": [
+        "espalda",
+        "gluteos"
+      ],
+      "equipment_type_id": "peso_corporal",
+      "complexity": "baja",
+      "progression_group_id": null,
+      "progression_order": null,
+      "instructions": "Recuéstese boca arriba con los brazos extendidos hacia el techo y las caderas y rodillas flexionadas a 90 grados. Extienda simultáneamente el brazo y la pierna contrarios hacia el suelo, manteniendo la zona lumbar pegada al piso. Regrese a la posición inicial con control y repita alternando el lado.",
+      "common_errors": "Despegar la zona lumbar del suelo al extender el brazo y la pierna. Realizar el movimiento demasiado rápido perdiendo el control abdominal. Extender la pierna sin mantener la tensión del core.",
+      "video_placeholder": "Loop de 30s, mudo, indicaciones escritas. Ángulos: cenital, lateral de lumbar. Texto: 'Lumbar pegada al piso' / 'Movimiento lento y controlado'."
+    },
+    {
+      "id": "plancha_elevacion_pierna",
+      "name": "Plancha con elevación de pierna",
+      "movement_pattern_id": "core_antiextension",
+      "primary_muscle_group_id": "core",
+      "synergist_muscle_ids": [
+        "hombros",
+        "espalda",
+        "gluteos"
+      ],
+      "equipment_type_id": "peso_corporal",
+      "complexity": "media",
+      "progression_group_id": null,
+      "progression_order": null,
+      "instructions": "Adopte la posición de plancha abdominal sobre los antebrazos con el cuerpo alineado desde la cabeza hasta los talones. Eleve una pierna unos centímetros del suelo manteniendo la cadera nivelada y sin rotar el torso. Sostenga brevemente y descienda con control antes de alternar de pierna.",
+      "common_errors": "Rotar la cadera hacia el lado de la pierna elevada. Elevar la pierna en exceso comprometiendo la posición de la zona lumbar. Perder la alineación del torso al levantar la pierna.",
+      "video_placeholder": "Loop de 30s, mudo, indicaciones escritas. Ángulos: lateral completo, posterior de cadera. Texto: 'Cadera nivelada, sin rotar' / 'Elevación controlada'."
+    },
+    {
+      "id": "dead_bug_carga_mancuerna",
+      "name": "Dead bug con mancuerna",
+      "movement_pattern_id": "core_antiextension",
+      "primary_muscle_group_id": "core",
+      "synergist_muscle_ids": [
+        "espalda",
+        "gluteos",
+        "hombros"
+      ],
+      "equipment_type_id": "mancuernas",
+      "complexity": "media",
+      "progression_group_id": null,
+      "progression_order": null,
+      "instructions": "Recuéstese boca arriba sosteniendo una mancuerna con ambas manos por encima del pecho, con caderas y rodillas flexionadas a 90 grados. Extienda un brazo hacia atrás y la pierna contraria hacia el suelo simultáneamente, manteniendo la zona lumbar pegada al piso y la mancuerna estable. Regrese con control y repita alternando el lado.",
+      "common_errors": "Despegar la zona lumbar del suelo al agregar la carga. Perder la estabilidad del brazo que sostiene la mancuerna. Ejecutar el movimiento con velocidad excesiva sacrificando el control.",
+      "video_placeholder": "Loop de 30s, mudo, indicaciones escritas. Ángulos: lateral, cenital de lumbar. Texto: 'Lumbar pegada al piso' / 'Mancuerna estable arriba'."
+    },
+    {
+      "id": "plancha_inestable_trx",
+      "name": "Plancha con pies en TRX",
+      "movement_pattern_id": "core_antiextension",
+      "primary_muscle_group_id": "core",
+      "synergist_muscle_ids": [
+        "hombros",
+        "espalda",
+        "gluteos"
+      ],
+      "equipment_type_id": "trx",
+      "complexity": "media",
+      "progression_group_id": null,
+      "progression_order": null,
+      "instructions": "Coloque los pies dentro de las cintas del TRX y apóyese sobre las manos o los antebrazos, formando una línea recta desde la cabeza hasta los talones. Contraiga el abdomen y los glúteos para contrarrestar la inestabilidad de las cintas y evitar que la cadera se mueva. Mantenga la posición durante el tiempo indicado sin perder la alineación corporal.",
+      "common_errors": "Dejar que la cadera oscile por la inestabilidad de las cintas. Elevar los glúteos en exceso para compensar la falta de control. Colocar las manos demasiado adelantadas perdiendo la línea corporal.",
+      "video_placeholder": "Loop de 30s, mudo, indicaciones escritas. Ángulos: lateral completo, detalle de pies en TRX. Texto: 'Cadera estable, sin oscilar' / 'Línea recta constante'."
+    },
+    {
+      "id": "rollout_barra",
+      "name": "Rollout con barra (rueda abdominal)",
+      "movement_pattern_id": "core_antiextension",
+      "primary_muscle_group_id": "core",
+      "synergist_muscle_ids": [
+        "hombros",
+        "espalda",
+        "gluteos"
+      ],
+      "equipment_type_id": "barra",
+      "complexity": "alta",
+      "progression_group_id": null,
+      "progression_order": null,
+      "instructions": "Arrodíllese en el suelo sujetando una barra cargada con discos pequeños o una rueda abdominal con ambas manos. Extienda los brazos hacia adelante rodando el implemento mientras el torso se estira, sin dejar que la cadera descienda ni la zona lumbar se arquee. Regrese a la posición inicial contrayendo el abdomen para traer el implemento de vuelta.",
+      "common_errors": "Dejar caer la cadera y arquear la zona lumbar durante la extensión. Avanzar más allá del rango que permite mantener el control abdominal. Impulsar el regreso con los brazos en lugar de contraer el core.",
+      "video_placeholder": "Loop de 30s, mudo, indicaciones escritas. Ángulos: lateral completo, detalle de zona lumbar. Texto: 'Sin arquear la espalda baja' / 'Rango dentro del control'."
+    },
+    {
+      "id": "plancha_lateral_mancuerna",
+      "name": "Plancha lateral con mancuerna",
+      "movement_pattern_id": "core_antiextension",
+      "primary_muscle_group_id": "core",
+      "synergist_muscle_ids": [
+        "hombros",
+        "gluteos",
+        "abductores"
+      ],
+      "equipment_type_id": "mancuernas",
+      "complexity": "alta",
+      "progression_group_id": null,
+      "progression_order": null,
+      "instructions": "Apóyese sobre un antebrazo y el borde lateral del pie, formando una línea recta desde la cabeza hasta los tobillos, y sostenga una mancuerna en la cadera con el brazo libre. Mantenga la cadera elevada y alineada, evitando que se hunda hacia el suelo por el peso adicional. Sostenga la posición durante el tiempo indicado y repita del otro lado.",
+      "common_errors": "Dejar que la cadera se hunda por el peso de la mancuerna. Rotar el torso hacia adelante o atrás perdiendo la alineación lateral. Apoyar el peso corporal sobre el hombro en lugar del antebrazo.",
+      "video_placeholder": "Loop de 30s, mudo, indicaciones escritas. Ángulos: frontal, lateral de cadera. Texto: 'Cadera elevada y alineada' / 'Sin rotar el torso'."
+    },
+    {
+      "id": "crunch_polea_alta",
+      "name": "Crunch en polea alta (de rodillas)",
+      "movement_pattern_id": "core_flexion",
+      "primary_muscle_group_id": "core",
+      "synergist_muscle_ids": [
+        "espalda"
+      ],
+      "equipment_type_id": "polea",
+      "complexity": "baja",
+      "progression_group_id": null,
+      "progression_order": null,
+      "instructions": "Arrodíllese frente a la polea alta sujetando la cuerda a los lados de la cabeza, con la cadera fija y las caderas ligeramente hacia atrás. Flexione el torso llevando los codos hacia las rodillas mediante la contracción abdominal, sin tirar con los brazos ni el cuello. Regrese con control hasta la extensión parcial del torso sin perder la tensión abdominal.",
+      "common_errors": "Tirar de la cuerda con los brazos en lugar de flexionar el torso con el abdomen. Mover la cadera hacia adelante y atrás para generar impulso. Flexionar el cuello en lugar del torso.",
+      "video_placeholder": "Loop de 30s, mudo, indicaciones escritas. Ángulos: lateral completo, detalle de torso. Texto: 'Flexionar con el abdomen' / 'Cadera fija'."
+    },
+    {
+      "id": "crunch_balon_medicinal",
+      "name": "Crunch con balón medicinal",
+      "movement_pattern_id": "core_flexion",
+      "primary_muscle_group_id": "core",
+      "synergist_muscle_ids": [
+        "espalda"
+      ],
+      "equipment_type_id": "balon_medicinal",
+      "complexity": "baja",
+      "progression_group_id": null,
+      "progression_order": null,
+      "instructions": "Recuéstese boca arriba con las rodillas flexionadas y los pies apoyados en el suelo, sosteniendo el balón medicinal contra el pecho con ambas manos. Flexione el torso elevando los omóplatos del suelo mediante la contracción abdominal, manteniendo el balón estable. Descienda con control hasta apoyar nuevamente los omóplatos sin relajar por completo el abdomen.",
+      "common_errors": "Tirar del cuello con las manos en lugar de flexionar con el abdomen. Utilizar impulso de las piernas para elevar el torso. Soltar la tensión abdominal por completo entre repeticiones.",
+      "video_placeholder": "Loop de 30s, mudo, indicaciones escritas. Ángulos: lateral, frontal de torso. Texto: 'Omóplatos se despegan del piso' / 'Balón estable sobre el pecho'."
+    },
+    {
+      "id": "elevacion_piernas_colgado_rodillas",
+      "name": "Elevación de rodillas colgado",
+      "movement_pattern_id": "core_flexion",
+      "primary_muscle_group_id": "core",
+      "synergist_muscle_ids": [
+        "cuadriceps",
+        "antebrazo"
+      ],
+      "equipment_type_id": "barra_fija",
+      "complexity": "media",
+      "progression_group_id": null,
+      "progression_order": null,
+      "instructions": "Cuelgue de la barra fija con agarre prono y los brazos completamente extendidos. Flexione las caderas elevando las rodillas hacia el pecho mediante la contracción abdominal, evitando el balanceo del cuerpo. Descienda las piernas con control hasta la extensión completa antes de repetir.",
+      "common_errors": "Generar balanceo con las piernas para ganar impulso en lugar de contraer el abdomen. Flexionar excesivamente los brazos perdiendo la posición de colgado. Descender las piernas de forma brusca sin control.",
+      "video_placeholder": "Loop de 30s, mudo, indicaciones escritas. Ángulos: lateral completo, frontal de cadera. Texto: 'Sin balanceo del cuerpo' / 'Rodillas hacia el pecho'."
+    },
+    {
+      "id": "crunch_banco_declinado",
+      "name": "Crunch en banco declinado",
+      "movement_pattern_id": "core_flexion",
+      "primary_muscle_group_id": "core",
+      "synergist_muscle_ids": [
+        "espalda",
+        "cuadriceps"
+      ],
+      "equipment_type_id": "banco",
+      "complexity": "media",
+      "progression_group_id": null,
+      "progression_order": null,
+      "instructions": "Ubíquese en el banco declinado con los pies fijos bajo los soportes y las manos cruzadas sobre el pecho o detrás de la cabeza. Flexione el torso elevándolo mediante la contracción abdominal hasta un ángulo cercano a los 45 grados, sin tirar del cuello. Descienda con control hasta casi la horizontal sin relajar por completo el abdomen.",
+      "common_errors": "Tirar del cuello con las manos al elevar el torso. Utilizar el impulso de balanceo en lugar de la contracción abdominal controlada. Elevar el torso más allá de lo necesario, involucrando en exceso a los flexores de cadera.",
+      "video_placeholder": "Loop de 30s, mudo, indicaciones escritas. Ángulos: lateral completo, detalle de manos. Texto: 'Sin tirar del cuello' / 'Contracción controlada'."
+    },
+    {
+      "id": "situp_ghd_maquina",
+      "name": "Sit-up en máquina GHD",
+      "movement_pattern_id": "core_flexion",
+      "primary_muscle_group_id": "core",
+      "synergist_muscle_ids": [
+        "espalda",
+        "cuadriceps"
+      ],
+      "equipment_type_id": "maq_ghd",
+      "complexity": "media",
+      "progression_group_id": null,
+      "progression_order": null,
+      "instructions": "Ajuste los soportes de tobillo y cadera en la máquina GHD y ubíquese con el torso ligeramente por debajo de la horizontal. Flexione el torso hacia adelante mediante la contracción abdominal hasta quedar erguido, y extienda con control hacia atrás sin sobrepasar el rango que permite mantener la zona lumbar segura. Regrese a la posición inicial de forma controlada en cada repetición.",
+      "common_errors": "Extender demasiado el torso hacia atrás comprometiendo la zona lumbar. Utilizar impulso o rebote en lugar de contracción abdominal controlada. Ajustar incorrectamente los soportes, generando inestabilidad durante el movimiento.",
+      "video_placeholder": "Loop de 30s, mudo, indicaciones escritas. Ángulos: lateral completo, detalle de soportes. Texto: 'Rango seguro para la lumbar' / 'Sin rebote'."
+    },
+    {
+      "id": "elevacion_piernas_colgado_extendidas",
+      "name": "Elevación de piernas extendidas colgado",
+      "movement_pattern_id": "core_flexion",
+      "primary_muscle_group_id": "core",
+      "synergist_muscle_ids": [
+        "cuadriceps",
+        "antebrazo",
+        "espalda"
+      ],
+      "equipment_type_id": "barra_fija",
+      "complexity": "alta",
+      "progression_group_id": null,
+      "progression_order": null,
+      "instructions": "Cuelgue de la barra fija con agarre prono y los brazos completamente extendidos, manteniendo las piernas rectas. Flexione las caderas elevando las piernas extendidas hasta la altura de la barra o lo más alto posible mediante la contracción abdominal, sin generar balanceo. Descienda las piernas con control hasta la extensión completa antes de repetir.",
+      "common_errors": "Flexionar las rodillas para facilitar la elevación en lugar de mantenerlas extendidas. Generar balanceo del cuerpo para ganar impulso. Descender las piernas de forma brusca perdiendo el control abdominal.",
+      "video_placeholder": "Loop de 30s, mudo, indicaciones escritas. Ángulos: lateral completo, frontal de piernas. Texto: 'Piernas extendidas todo el recorrido' / 'Sin balanceo'."
+    },
+    {
+      "id": "l_sit_paralelas",
+      "name": "L-sit en paralelas",
+      "movement_pattern_id": "core_flexion",
+      "primary_muscle_group_id": "core",
+      "synergist_muscle_ids": [
+        "cuadriceps",
+        "hombros",
+        "triceps"
+      ],
+      "equipment_type_id": "paralelas",
+      "complexity": "alta",
+      "progression_group_id": null,
+      "progression_order": null,
+      "instructions": "Sujete las barras paralelas y eleve el cuerpo con los brazos extendidos hasta despegar completamente los pies del suelo. Extienda las piernas hacia adelante formando un ángulo de 90 grados con el torso, manteniendo la espalda recta y los hombros alejados de las orejas. Sostenga la posición durante el tiempo indicado sin flexionar las rodillas.",
+      "common_errors": "Flexionar las rodillas para reducir la exigencia sobre el abdomen. Encoger los hombros hacia las orejas perdiendo la estabilidad de la posición. Inclinar el torso hacia atrás para compensar la falta de fuerza abdominal.",
+      "video_placeholder": "Loop de 30s, mudo, indicaciones escritas. Ángulos: lateral completo, frontal de piernas. Texto: 'Piernas extendidas a 90°' / 'Hombros lejos de las orejas'."
+    }
+  ]
+}

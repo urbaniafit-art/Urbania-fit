@@ -1,0 +1,375 @@
+{
+  "_meta": {
+    "project": "URBANIA FIT",
+    "version": "1.0-parte3",
+    "note": "Gym pecho y hombros (is_draft: true, pendiente de revision del entrenador)"
+  },
+  "exercises": [
+    {
+      "id": "press_banca_barra",
+      "name": "Press de banca con barra",
+      "movement_pattern_id": "empuje_horizontal",
+      "primary_muscle_group_id": "pecho",
+      "synergist_muscle_ids": [
+        "hombros",
+        "triceps"
+      ],
+      "equipment_type_id": "barra",
+      "complexity": "alta",
+      "progression_group_id": null,
+      "progression_order": null,
+      "instructions": "Recuéstese en el banco plano con los pies firmes en el piso y tome la barra con un agarre ligeramente más ancho que los hombros. Descienda la barra de forma controlada hasta rozar la parte media del pecho y empuje en línea recta hacia arriba hasta extender los codos sin bloquearlos por completo. Mantenga los omóplatos retraídos y el core activado durante todo el recorrido.",
+      "common_errors": "Rebotar la barra sobre el pecho en lugar de controlar el descenso. Levantar la cadera del banco para generar impulso adicional. Abrir excesivamente los codos, lo que sobrecarga la articulación del hombro.",
+      "video_placeholder": "Loop de 30s, mudo, indicaciones escritas. Ángulos: lateral y frontal elevado. Texto: 'Baje controlado, codos a 45°, empuje recto hacia arriba'."
+    },
+    {
+      "id": "press_inclinado_mancuernas",
+      "name": "Press inclinado con mancuernas",
+      "movement_pattern_id": "empuje_horizontal",
+      "primary_muscle_group_id": "pecho",
+      "synergist_muscle_ids": [
+        "hombros",
+        "triceps"
+      ],
+      "equipment_type_id": "mancuernas",
+      "complexity": "media",
+      "progression_group_id": null,
+      "progression_order": null,
+      "instructions": "Siéntese en un banco inclinado entre 30 y 45 grados sosteniendo una mancuerna en cada mano a la altura del pecho. Empuje ambas mancuernas hacia arriba y ligeramente hacia adentro hasta casi juntar los extremos, sin chocar las pesas. Descienda de forma controlada hasta sentir un estiramiento moderado en la parte superior del pecho.",
+      "common_errors": "Utilizar una inclinación excesiva del banco que traslada el trabajo a los hombros. Dejar caer las mancuernas en la fase excéntrica sin control. Arquear demasiado la zona lumbar para compensar el peso.",
+      "video_placeholder": "Loop de 30s, mudo, indicaciones escritas. Ángulos: lateral y 3/4 frontal. Texto: 'Banco a 30-45°, empuje hacia arriba y adentro'."
+    },
+    {
+      "id": "press_banca_maquina",
+      "name": "Press de pecho en máquina",
+      "movement_pattern_id": "empuje_horizontal",
+      "primary_muscle_group_id": "pecho",
+      "synergist_muscle_ids": [
+        "hombros",
+        "triceps"
+      ],
+      "equipment_type_id": "maq_press_pecho",
+      "complexity": "baja",
+      "progression_group_id": null,
+      "progression_order": null,
+      "instructions": "Ajuste el asiento de la máquina de modo que las empuñaduras queden alineadas a la altura media del pecho. Empuje las manijas hacia adelante hasta extender los brazos sin bloquear por completo los codos y regrese con control hasta la posición inicial. Mantenga la espalda apoyada firmemente contra el respaldo durante todo el ejercicio.",
+      "common_errors": "No ajustar la altura del asiento, lo que descentra la trayectoria del movimiento. Despegar la espalda del respaldo al empujar el peso. Realizar el retorno de forma brusca en lugar de controlada.",
+      "video_placeholder": "Loop de 30s, mudo, indicaciones escritas. Ángulos: lateral. Texto: 'Ajuste el asiento, empuje sin bloquear codos'."
+    },
+    {
+      "id": "aperturas_pec_deck",
+      "name": "Aperturas en pec deck",
+      "movement_pattern_id": "empuje_horizontal",
+      "primary_muscle_group_id": "pecho",
+      "synergist_muscle_ids": [
+        "hombros"
+      ],
+      "equipment_type_id": "maq_pec_deck",
+      "complexity": "baja",
+      "progression_group_id": null,
+      "progression_order": null,
+      "instructions": "Siéntese con la espalda recta y apoye los antebrazos o las manos sobre las almohadillas de la máquina. Junte los brazos al frente del pecho en un arco controlado, contrayendo la musculatura pectoral en el punto final. Regrese lentamente hasta sentir un estiramiento suave, sin dejar caer el peso de golpe.",
+      "common_errors": "Usar impulso del tronco hacia adelante para completar el movimiento. Abrir los brazos más allá del rango cómodo del hombro. Elegir una carga excesiva que impide controlar la fase excéntrica.",
+      "video_placeholder": "Loop de 30s, mudo, indicaciones escritas. Ángulos: cenital y lateral. Texto: 'Junte los brazos al frente, contraiga el pecho'."
+    },
+    {
+      "id": "press_banca_inclinado_smith",
+      "name": "Press inclinado en máquina Smith",
+      "movement_pattern_id": "empuje_horizontal",
+      "primary_muscle_group_id": "pecho",
+      "synergist_muscle_ids": [
+        "hombros",
+        "triceps"
+      ],
+      "equipment_type_id": "maq_smith",
+      "complexity": "media",
+      "progression_group_id": null,
+      "progression_order": null,
+      "instructions": "Coloque un banco inclinado dentro de la máquina Smith y posiciónese de modo que la barra quede alineada con la parte superior del pecho. Desbloquee la barra, descienda de forma controlada hasta rozar el pecho y empuje en línea recta hasta la extensión casi completa de los codos. Vuelva a trabar la barra en los ganchos de seguridad al finalizar la serie.",
+      "common_errors": "Ubicar el banco de modo que la barra no quede alineada con el pecho, generando una trayectoria forzada. Olvidar trabar la barra en los ganchos de seguridad al terminar. Empujar con los pies despegados del piso.",
+      "video_placeholder": "Loop de 30s, mudo, indicaciones escritas. Ángulos: lateral. Texto: 'Alinee la barra con el pecho, empuje recto'."
+    },
+    {
+      "id": "cruce_poleas_pecho",
+      "name": "Cruce de poleas para pecho",
+      "movement_pattern_id": "empuje_horizontal",
+      "primary_muscle_group_id": "pecho",
+      "synergist_muscle_ids": [
+        "hombros"
+      ],
+      "equipment_type_id": "polea",
+      "complexity": "media",
+      "progression_group_id": null,
+      "progression_order": null,
+      "instructions": "Ubique las poleas altas a ambos lados y tome una empuñadura en cada mano con un paso adelante para generar tensión. Lleve ambas manos hacia adelante y abajo en un movimiento de arco hasta cruzarlas frente a la cadera, contrayendo el pecho. Regrese con control hasta la posición inicial sin perder la tensión del cable.",
+      "common_errors": "Flexionar excesivamente los codos, convirtiendo el ejercicio en un press en lugar de una apertura. Usar impulso del tronco para mover el peso. Soltar la tensión del cable en la fase de retorno.",
+      "video_placeholder": "Loop de 30s, mudo, indicaciones escritas. Ángulos: frontal. Texto: 'Cruce las manos frente a la cadera, contraiga el pecho'."
+    },
+    {
+      "id": "fondos_paralelas_pecho",
+      "name": "Fondos en paralelas (énfasis pecho)",
+      "movement_pattern_id": "empuje_horizontal",
+      "primary_muscle_group_id": "pecho",
+      "synergist_muscle_ids": [
+        "triceps",
+        "hombros"
+      ],
+      "equipment_type_id": "paralelas",
+      "complexity": "alta",
+      "progression_group_id": null,
+      "progression_order": null,
+      "instructions": "Sujétese de las barras paralelas con los brazos extendidos e incline el torso hacia adelante para orientar el trabajo hacia el pecho. Descienda flexionando los codos hasta que los brazos formen un ángulo cercano a 90 grados y empuje de regreso a la posición inicial. Mantenga los hombros alejados de las orejas durante todo el recorrido.",
+      "common_errors": "Descender demasiado profundo comprometiendo la articulación del hombro. Mantener el torso vertical, lo que traslada el énfasis al tríceps en lugar del pecho. Encoger los hombros hacia las orejas durante el descenso.",
+      "video_placeholder": "Loop de 30s, mudo, indicaciones escritas. Ángulos: lateral. Texto: 'Incline el torso adelante, baje a 90°'."
+    },
+    {
+      "id": "flexiones_lastre",
+      "name": "Flexiones de brazos con lastre",
+      "movement_pattern_id": "empuje_horizontal",
+      "primary_muscle_group_id": "pecho",
+      "synergist_muscle_ids": [
+        "triceps",
+        "hombros",
+        "core"
+      ],
+      "equipment_type_id": "peso_corporal",
+      "complexity": "muy_alta",
+      "progression_group_id": null,
+      "progression_order": null,
+      "instructions": "Coloque un chaleco o disco con arnés de lastre y adopte la posición de plancha con las manos ligeramente más anchas que los hombros. Descienda el cuerpo como un bloque rígido hasta que el pecho casi toque el piso y empuje de regreso a la extensión completa de los brazos. Mantenga el core firme para evitar que la cadera caiga durante el movimiento.",
+      "common_errors": "Dejar caer la cadera por falta de activación del core. Reducir el rango de movimiento a causa de la carga adicional. Elegir un lastre excesivo que obliga a compensar con la zona lumbar.",
+      "video_placeholder": "Loop de 30s, mudo, indicaciones escritas. Ángulos: lateral bajo. Texto: 'Cuerpo en bloque rígido, baje el pecho al piso'."
+    },
+    {
+      "id": "press_hombro_maquina",
+      "name": "Press de hombro en máquina",
+      "movement_pattern_id": "empuje_vertical",
+      "primary_muscle_group_id": "hombros",
+      "synergist_muscle_ids": [
+        "triceps"
+      ],
+      "equipment_type_id": "maq_press_hombro",
+      "complexity": "baja",
+      "progression_group_id": null,
+      "progression_order": null,
+      "instructions": "Ajuste el asiento de la máquina de modo que las empuñaduras queden a la altura de los hombros. Empuje las manijas hacia arriba hasta casi extender por completo los codos y descienda con control hasta la posición inicial. Mantenga la espalda apoyada contra el respaldo durante toda la serie.",
+      "common_errors": "No ajustar correctamente la altura del asiento antes de comenzar. Bloquear los codos con fuerza en la posición superior. Despegar la zona lumbar del respaldo al empujar.",
+      "video_placeholder": "Loop de 30s, mudo, indicaciones escritas. Ángulos: lateral. Texto: 'Ajuste el asiento, empuje sin bloquear codos'."
+    },
+    {
+      "id": "press_hombro_polea_pie",
+      "name": "Press de hombro de pie en polea",
+      "movement_pattern_id": "empuje_vertical",
+      "primary_muscle_group_id": "hombros",
+      "synergist_muscle_ids": [
+        "triceps",
+        "core"
+      ],
+      "equipment_type_id": "polea",
+      "complexity": "baja",
+      "progression_group_id": null,
+      "progression_order": null,
+      "instructions": "Ubique la polea baja detrás de usted y tome la empuñadura a la altura del hombro con el codo flexionado. Empuje en línea vertical hasta extender el brazo por completo y regrese con control hasta la posición inicial. Mantenga el core activado para evitar arquear la zona lumbar.",
+      "common_errors": "Arquear la espalda baja para ayudar a completar el empuje. Perder la verticalidad del brazo durante el recorrido. Usar una carga que impide extender el codo con control.",
+      "video_placeholder": "Loop de 30s, mudo, indicaciones escritas. Ángulos: lateral. Texto: 'Empuje vertical, core firme'."
+    },
+    {
+      "id": "press_militar_smith",
+      "name": "Press militar en máquina Smith",
+      "movement_pattern_id": "empuje_vertical",
+      "primary_muscle_group_id": "hombros",
+      "synergist_muscle_ids": [
+        "triceps",
+        "core"
+      ],
+      "equipment_type_id": "maq_smith",
+      "complexity": "media",
+      "progression_group_id": null,
+      "progression_order": null,
+      "instructions": "Siéntese o párese dentro de la máquina Smith con la barra alineada a la altura de la parte superior del pecho. Desbloquee la barra y empuje en línea recta hacia arriba hasta la extensión casi completa de los codos, luego descienda con control. Mantenga el core activado si realiza el ejercicio de pie para estabilizar el tronco.",
+      "common_errors": "Posicionar el cuerpo de modo que la barra no siga una trayectoria vertical limpia. Arquear excesivamente la zona lumbar al empujar de pie. Olvidar trabar la barra en los ganchos al finalizar la serie.",
+      "video_placeholder": "Loop de 30s, mudo, indicaciones escritas. Ángulos: lateral. Texto: 'Empuje vertical recto, core firme'."
+    },
+    {
+      "id": "press_mancuernas_sentado",
+      "name": "Press de hombro sentado con mancuernas",
+      "movement_pattern_id": "empuje_vertical",
+      "primary_muscle_group_id": "hombros",
+      "synergist_muscle_ids": [
+        "triceps"
+      ],
+      "equipment_type_id": "mancuernas",
+      "complexity": "media",
+      "progression_group_id": null,
+      "progression_order": null,
+      "instructions": "Siéntese en un banco con respaldo vertical y sostenga una mancuerna en cada mano a la altura de los hombros con las palmas hacia adelante. Empuje ambas mancuernas hacia arriba hasta casi extender los codos por completo, sin golpear las pesas entre sí. Descienda de forma controlada hasta la posición inicial.",
+      "common_errors": "Arquear la zona lumbar por falta de apoyo del respaldo. Empujar las mancuernas hacia adelante en lugar de hacia arriba. Dejar caer las pesas en la fase excéntrica sin control.",
+      "video_placeholder": "Loop de 30s, mudo, indicaciones escritas. Ángulos: frontal. Texto: 'Empuje arriba sin arquear la espalda'."
+    },
+    {
+      "id": "press_arnold_mancuernas",
+      "name": "Press Arnold con mancuernas",
+      "movement_pattern_id": "empuje_vertical",
+      "primary_muscle_group_id": "hombros",
+      "synergist_muscle_ids": [
+        "triceps"
+      ],
+      "equipment_type_id": "mancuernas",
+      "complexity": "media",
+      "progression_group_id": null,
+      "progression_order": null,
+      "instructions": "Siéntese sosteniendo las mancuernas frente a los hombros con las palmas mirando hacia usted. Empuje hacia arriba mientras rota las muñecas de forma progresiva hasta que las palmas terminen mirando hacia adelante con los brazos extendidos. Revierta la rotación al descender hasta volver a la posición inicial.",
+      "common_errors": "Realizar la rotación de forma brusca en lugar de progresiva durante el recorrido. Perder el control de las mancuernas en la fase de descenso. Usar una carga excesiva que impide completar la rotación completa de la muñeca.",
+      "video_placeholder": "Loop de 30s, mudo, indicaciones escritas. Ángulos: frontal. Texto: 'Rote las palmas al empujar hacia arriba'."
+    },
+    {
+      "id": "press_militar_barra",
+      "name": "Press militar con barra",
+      "movement_pattern_id": "empuje_vertical",
+      "primary_muscle_group_id": "hombros",
+      "synergist_muscle_ids": [
+        "triceps",
+        "core",
+        "pecho"
+      ],
+      "equipment_type_id": "barra",
+      "complexity": "alta",
+      "progression_group_id": null,
+      "progression_order": null,
+      "instructions": "De pie con los pies al ancho de cadera, sostenga la barra a la altura de la clavícula con un agarre ligeramente más ancho que los hombros. Empuje la barra en línea recta hacia arriba hasta extender los codos, desplazando levemente la cabeza hacia atrás para permitir el paso de la barra. Descienda con control hasta la posición inicial manteniendo el core y los glúteos firmes.",
+      "common_errors": "Arquear excesivamente la zona lumbar para compensar la falta de fuerza. No desplazar la cabeza, lo que obliga a mover la barra en una trayectoria curva. Impulsar el movimiento con las piernas en lugar de mantenerlas firmes.",
+      "video_placeholder": "Loop de 30s, mudo, indicaciones escritas. Ángulos: lateral. Texto: 'Empuje recto, core y glúteos firmes'."
+    },
+    {
+      "id": "pike_push_up",
+      "name": "Flexión pike (press de hombro con peso corporal)",
+      "movement_pattern_id": "empuje_vertical",
+      "primary_muscle_group_id": "hombros",
+      "synergist_muscle_ids": [
+        "triceps",
+        "core",
+        "pecho"
+      ],
+      "equipment_type_id": "peso_corporal",
+      "complexity": "alta",
+      "progression_group_id": null,
+      "progression_order": null,
+      "instructions": "Adopte una posición de V invertida con las manos y los pies apoyados en el piso y la cadera elevada. Flexione los codos para descender la cabeza hacia el piso entre las manos, manteniendo las piernas lo más extendidas posible. Empuje de regreso hasta la posición inicial contrayendo los hombros.",
+      "common_errors": "Perder la posición de cadera elevada durante el descenso. Descender demasiado rápido sin control de los codos. Colocar las manos demasiado separadas, lo que reduce la carga sobre el hombro.",
+      "video_placeholder": "Loop de 30s, mudo, indicaciones escritas. Ángulos: lateral. Texto: 'Cadera elevada, baje la cabeza entre las manos'."
+    },
+    {
+      "id": "elevaciones_laterales_mancuernas",
+      "name": "Elevaciones laterales con mancuernas",
+      "movement_pattern_id": "elevacion_hombro",
+      "primary_muscle_group_id": "hombros",
+      "synergist_muscle_ids": [
+        "espalda"
+      ],
+      "equipment_type_id": "mancuernas",
+      "complexity": "baja",
+      "progression_group_id": null,
+      "progression_order": null,
+      "instructions": "De pie con una mancuerna en cada mano a los costados del cuerpo, eleve los brazos hacia los lados con una leve flexión de codo hasta llegar a la altura de los hombros. Haga una pausa breve en la parte superior y descienda con control hasta la posición inicial. Evite usar impulso del tronco para levantar el peso.",
+      "common_errors": "Balancear el tronco para generar impulso en lugar de usar solo el hombro. Elevar los brazos por encima de la altura del hombro. Elegir una carga excesiva que impide controlar la fase excéntrica.",
+      "video_placeholder": "Loop de 30s, mudo, indicaciones escritas. Ángulos: frontal. Texto: 'Eleve hasta la altura del hombro, sin balanceo'."
+    },
+    {
+      "id": "elevaciones_laterales_polea",
+      "name": "Elevaciones laterales en polea baja",
+      "movement_pattern_id": "elevacion_hombro",
+      "primary_muscle_group_id": "hombros",
+      "synergist_muscle_ids": [
+        "espalda"
+      ],
+      "equipment_type_id": "polea",
+      "complexity": "baja",
+      "progression_group_id": null,
+      "progression_order": null,
+      "instructions": "Ubíquese de costado a la polea baja y tome la empuñadura con la mano más alejada del anclaje. Eleve el brazo hacia el lateral manteniendo una leve flexión de codo hasta la altura del hombro y regrese con control. Mantenga el torso estable sin inclinarlo hacia el lado contrario para compensar.",
+      "common_errors": "Inclinar el torso hacia el lado opuesto para ayudar a levantar el peso. Girar la muñeca durante la elevación en lugar de mantenerla neutra. Realizar el descenso de forma brusca perdiendo la tensión del cable.",
+      "video_placeholder": "Loop de 30s, mudo, indicaciones escritas. Ángulos: frontal. Texto: 'Eleve el brazo lateral, torso estable'."
+    },
+    {
+      "id": "elevacion_frontal_mancuernas",
+      "name": "Elevación frontal con mancuernas",
+      "movement_pattern_id": "elevacion_hombro",
+      "primary_muscle_group_id": "hombros",
+      "synergist_muscle_ids": [
+        "pecho"
+      ],
+      "equipment_type_id": "mancuernas",
+      "complexity": "media",
+      "progression_group_id": null,
+      "progression_order": null,
+      "instructions": "De pie con una mancuerna en cada mano frente a los muslos, eleve un brazo o ambos al frente hasta la altura del hombro con el codo ligeramente flexionado. Haga una breve pausa en la parte superior y descienda con control hasta la posición inicial. Mantenga el core activado para evitar arquear la zona lumbar.",
+      "common_errors": "Usar impulso de cadera para elevar el peso por encima de la capacidad real. Elevar los brazos por encima de la altura del hombro. Arquear la espalda baja durante la fase de elevación.",
+      "video_placeholder": "Loop de 30s, mudo, indicaciones escritas. Ángulos: lateral. Texto: 'Eleve al frente hasta el hombro, sin arquear'."
+    },
+    {
+      "id": "elevacion_frontal_polea",
+      "name": "Elevación frontal en polea baja",
+      "movement_pattern_id": "elevacion_hombro",
+      "primary_muscle_group_id": "hombros",
+      "synergist_muscle_ids": [
+        "pecho"
+      ],
+      "equipment_type_id": "polea",
+      "complexity": "media",
+      "progression_group_id": null,
+      "progression_order": null,
+      "instructions": "Colóquese de espaldas a la polea baja y tome la empuñadura con ambas manos o una sola frente a los muslos. Eleve el brazo o los brazos al frente en línea recta hasta la altura del hombro y regrese con control manteniendo la tensión del cable. Evite balancear el tronco durante el movimiento.",
+      "common_errors": "Balancear el tronco hacia atrás para ayudar a elevar el peso. Perder la tensión del cable en la fase de descenso. Elevar el brazo por encima de la altura del hombro de forma repetida.",
+      "video_placeholder": "Loop de 30s, mudo, indicaciones escritas. Ángulos: lateral. Texto: 'Eleve al frente con tensión constante'."
+    },
+    {
+      "id": "pajaro_mancuernas_inclinado",
+      "name": "Pájaro (reverse fly) con mancuernas inclinado",
+      "movement_pattern_id": "elevacion_hombro",
+      "primary_muscle_group_id": "hombros",
+      "synergist_muscle_ids": [
+        "espalda"
+      ],
+      "equipment_type_id": "mancuernas",
+      "complexity": "media",
+      "progression_group_id": null,
+      "progression_order": null,
+      "instructions": "Inclínese hacia adelante desde la cadera con una leve flexión de rodillas y sostenga una mancuerna en cada mano debajo del pecho. Eleve los brazos hacia los lados con una leve flexión de codo hasta la altura de la espalda, contrayendo los omóplatos. Descienda con control hasta la posición inicial sin perder la inclinación del torso.",
+      "common_errors": "Enderezar el torso durante la elevación en lugar de mantener la inclinación. Usar impulso en lugar de contraer conscientemente la parte posterior del hombro. Elevar los brazos demasiado alto forzando la articulación.",
+      "video_placeholder": "Loop de 30s, mudo, indicaciones escritas. Ángulos: lateral. Texto: 'Torso inclinado, eleve contrayendo omóplatos'."
+    },
+    {
+      "id": "face_pull_polea",
+      "name": "Face pull en polea alta",
+      "movement_pattern_id": "elevacion_hombro",
+      "primary_muscle_group_id": "hombros",
+      "synergist_muscle_ids": [
+        "espalda",
+        "biceps"
+      ],
+      "equipment_type_id": "polea",
+      "complexity": "alta",
+      "progression_group_id": null,
+      "progression_order": null,
+      "instructions": "Ajuste la polea a la altura de los ojos con una cuerda como accesorio y tome cada extremo con una mano en pronación. Tire de la cuerda hacia el rostro separando las manos y llevando los codos hacia atrás y arriba, rotando externamente los hombros. Regrese con control hasta la extensión casi completa de los brazos.",
+      "common_errors": "Tirar con los brazos por debajo de la altura de los ojos, reduciendo el trabajo del deltoide posterior. Encoger los hombros hacia las orejas durante la tracción. Usar una carga excesiva que impide completar la rotación externa.",
+      "video_placeholder": "Loop de 30s, mudo, indicaciones escritas. Ángulos: lateral. Texto: 'Tire hacia el rostro, rote los hombros afuera'."
+    },
+    {
+      "id": "reverse_fly_maquina_pec_deck",
+      "name": "Aperturas posteriores en pec deck (reverse fly)",
+      "movement_pattern_id": "elevacion_hombro",
+      "primary_muscle_group_id": "hombros",
+      "synergist_muscle_ids": [
+        "espalda"
+      ],
+      "equipment_type_id": "maq_pec_deck",
+      "complexity": "baja",
+      "progression_group_id": null,
+      "progression_order": null,
+      "instructions": "Siéntese de frente al respaldo de la máquina pec deck configurada en su modo inverso y tome las empuñaduras con los brazos ligeramente flexionados. Lleve los brazos hacia atrás en un arco amplio, contrayendo la parte posterior del hombro y los omóplatos. Regrese con control hasta la posición inicial sin dejar caer el peso de golpe.",
+      "common_errors": "Usar impulso del tronco hacia atrás para completar el movimiento. Flexionar excesivamente los codos, convirtiendo el ejercicio en un remo. Elegir una carga que impide controlar la fase de retorno.",
+      "video_placeholder": "Loop de 30s, mudo, indicaciones escritas. Ángulos: cenital. Texto: 'Lleve los brazos atrás, contraiga omóplatos'."
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "_meta": {
+    "note": "Contenido demo editable (is_demo=true): nutrición, comunidad, videos, artículos y retos. No proviene del entrenador — placeholder para que las pantallas de contenido tengan datos reales desde el primer arranque."
+  },
+  "articles": [
+    { "id": "art_calentamiento", "title": "Por qué nunca debería saltarse el calentamiento", "category": "Entrenamiento", "body": "Un calentamiento de 5 a 10 minutos aumenta la temperatura muscular, mejora la movilidad articular y reduce el riesgo de lesiones. Incluya movilidad articular general y unas series de aproximación del primer ejercicio antes de ir a la carga de trabajo.", "image_key": "article_warmup", "read_minutes": 3 },
+    { "id": "art_descanso_series", "title": "Cuánto descansar entre series según su objetivo", "category": "Entrenamiento", "body": "Los descansos cortos (30-45s) favorecen la resistencia muscular; los descansos largos (90-150s) favorecen la fuerza máxima. Ajustar el descanso a la semana de periodización es clave para progresar de forma segura.", "image_key": "article_rest", "read_minutes": 4 },
+    { "id": "art_tecnica_vs_peso", "title": "Técnica antes que peso: por qué importa", "category": "Entrenamiento", "body": "Levantar más peso con mala técnica no acelera el progreso, aumenta el riesgo de lesión. Domine el rango completo de movimiento antes de subir la carga.", "image_key": "article_technique", "read_minutes": 3 },
+    { "id": "art_progresion_calistenia", "title": "Cómo avanzar de variante en calistenia sin lastimarse", "category": "Calistenia", "body": "Antes de pasar a la variante más difícil de un ejercicio, complete el rango de repeticiones objetivo con buena técnica durante al menos dos sesiones seguidas.", "image_key": "article_calisthenics", "read_minutes": 4 },
+    { "id": "art_proteina_diaria", "title": "Cuánta proteína necesita realmente por día", "category": "Nutrición", "body": "Para quienes entrenan con regularidad, una ingesta de 1.6 a 2.2 gramos de proteína por kilo de peso corporal por día favorece la recuperación y el desarrollo muscular.", "image_key": "article_protein", "read_minutes": 5 },
+    { "id": "art_hidratacion", "title": "Hidratación y rendimiento en el entrenamiento", "category": "Nutrición", "body": "Una pérdida de solo 2% del peso corporal en agua puede reducir el rendimiento físico de forma notable. Hidrátese antes, durante y después de entrenar.", "image_key": "article_hydration", "read_minutes": 3 },
+    { "id": "art_sueno_recuperacion", "title": "El sueño es parte del entrenamiento", "category": "Recuperación", "body": "La mayor parte de la síntesis de proteína muscular ocurre durante el sueño profundo. Dormir menos de 7 horas de forma sostenida reduce las ganancias de fuerza y masa muscular.", "image_key": "article_sleep", "read_minutes": 4 },
+    { "id": "art_adulto_mayor_seguridad", "title": "Entrenamiento seguro para adultos mayores", "category": "Adulto mayor", "body": "El entrenamiento de fuerza en adultos mayores mejora el equilibrio y reduce el riesgo de caídas. Priorice siempre el control del movimiento por sobre la velocidad o la carga.", "image_key": "article_senior", "read_minutes": 4 }
+  ],
+  "workout_videos": [
+    { "id": "vid_sentadilla_tecnica", "title": "Técnica de sentadilla con barra", "category": "Piernas", "video_key": "video_squat", "duration_seconds": 30, "image_key": "video_squat_thumb" },
+    { "id": "vid_press_banca_tecnica", "title": "Técnica de press de banca", "category": "Pecho", "video_key": "video_bench", "duration_seconds": 30, "image_key": "video_bench_thumb" },
+    { "id": "vid_dominadas_progresion", "title": "Progresión hacia la primera dominada", "category": "Espalda", "video_key": "video_pullup", "duration_seconds": 30, "image_key": "video_pullup_thumb" },
+    { "id": "vid_plancha_correcta", "title": "Cómo hacer una plancha correctamente", "category": "Core", "video_key": "video_plank", "duration_seconds": 30, "image_key": "video_plank_thumb" },
+    { "id": "vid_peso_muerto_rumano", "title": "Peso muerto rumano paso a paso", "category": "Piernas", "video_key": "video_rdl", "duration_seconds": 30, "image_key": "video_rdl_thumb" },
+    { "id": "vid_movilidad_hombro", "title": "Movilidad de hombro pre-entrenamiento", "category": "Movilidad", "video_key": "video_shoulder_mobility", "duration_seconds": 30, "image_key": "video_mobility_thumb" }
+  ],
+  "meals": [
+    { "id": "meal_avena_frutas", "meal_type": "breakfast", "title": "Avena con frutas y semillas", "description": "Avena cocida con banana, arándanos y semillas de chía. Alto en fibra y carbohidratos de liberación lenta.", "kcal": 380, "image_key": "meal_oats" },
+    { "id": "meal_huevos_palta", "meal_type": "breakfast", "title": "Huevos revueltos con palta y tostadas integrales", "description": "Fuente completa de proteína y grasas saludables para empezar el día.", "kcal": 420, "image_key": "meal_eggs" },
+    { "id": "meal_yogur_granola", "meal_type": "breakfast", "title": "Yogur griego con granola casera", "description": "Alto en proteína, ideal para después de un entrenamiento matutino.", "kcal": 320, "image_key": "meal_yogurt" },
+    { "id": "meal_pollo_arroz", "meal_type": "lunch", "title": "Pollo grillado con arroz integral y vegetales", "description": "Combinación clásica de proteína magra, carbohidrato complejo y fibra.", "kcal": 550, "image_key": "meal_chicken_rice" },
+    { "id": "meal_ensalada_atun", "meal_type": "lunch", "title": "Ensalada de atún con garbanzos", "description": "Ligera y alta en proteína, ideal para días de menor gasto calórico.", "kcal": 410, "image_key": "meal_tuna_salad" },
+    { "id": "meal_carne_batata", "meal_type": "lunch", "title": "Carne magra con batata al horno", "description": "Buena fuente de hierro y carbohidratos complejos para reponer glucógeno.", "kcal": 580, "image_key": "meal_beef_sweet_potato" },
+    { "id": "meal_salmon_quinoa", "meal_type": "dinner", "title": "Salmón al horno con quinoa y espárragos", "description": "Rico en omega-3 y proteína completa, liviano para la noche.", "kcal": 490, "image_key": "meal_salmon" },
+    { "id": "meal_tofu_vegetales", "meal_type": "dinner", "title": "Salteado de tofu con vegetales", "description": "Opción vegetariana alta en proteína e ideal para cenas livianas.", "kcal": 380, "image_key": "meal_tofu" },
+    { "id": "meal_sopa_lentejas", "meal_type": "dinner", "title": "Sopa de lentejas con vegetales", "description": "Reconfortante y alta en fibra y proteína vegetal.", "kcal": 350, "image_key": "meal_lentil_soup" }
+  ],
+  "community_posts": [
+    { "id": "post_1", "author_name": "Marina G.", "avatar_key": "avatar_1", "body": "¡Completé mi primera dominada sin asistencia hoy! Gracias a la progresión de la app, en 3 meses pasé de negativas a dominada completa.", "created_at": "2026-06-20T14:30:00.000Z", "likes": 24 },
+    { "id": "post_2", "author_name": "Tomás R.", "avatar_key": "avatar_2", "body": "¿Alguien más siente que la semana de descarga es la más difícil mentalmente? Cuesta bajar la intensidad a propósito.", "created_at": "2026-06-25T09:15:00.000Z", "likes": 15 },
+    { "id": "post_3", "author_name": "Valentina S.", "avatar_key": "avatar_3", "body": "Empecé el programa de adulto mayor para mi mamá y ya noto mejor equilibrio después de un mes. Recomendadísimo.", "created_at": "2026-06-28T18:00:00.000Z", "likes": 31 },
+    { "id": "post_4", "author_name": "Diego M.", "avatar_key": "avatar_4", "body": "Subí de nivel 2 a nivel 3 en gym esta semana. Las super-series al principio cansan bastante más de lo que esperaba.", "created_at": "2026-07-01T11:00:00.000Z", "likes": 19 },
+    { "id": "post_5", "author_name": "Camila F.", "avatar_key": "avatar_5", "body": "Tip para calistenia piso: la progresión de plancha con elevación de pierna me costó semanas, no se frustren si tarda.", "created_at": "2026-07-02T20:45:00.000Z", "likes": 12 }
+  ],
+  "community_comments": [
+    { "id": "comment_1", "post_id": "post_1", "author_name": "Tomás R.", "body": "¡Excelente! ¿Cuánto tiempo entrenaste la variante asistida con banda?", "created_at": "2026-06-20T15:00:00.000Z" },
+    { "id": "comment_2", "post_id": "post_1", "author_name": "Marina G.", "body": "Como 6 semanas con banda gruesa antes de pasar a banda fina.", "created_at": "2026-06-20T15:20:00.000Z" },
+    { "id": "comment_3", "post_id": "post_2", "author_name": "Valentina S.", "body": "Totalmente, a mí me pasa igual. Trato de pensarlo como parte del plan, no como un retroceso.", "created_at": "2026-06-25T10:00:00.000Z" },
+    { "id": "comment_4", "post_id": "post_4", "author_name": "Camila F.", "body": "Felicitaciones! Las super-series pegan fuerte al principio pero el cuerpo se adapta rápido.", "created_at": "2026-07-01T12:00:00.000Z" }
+  ],
+  "challenges": [
+    { "id": "challenge_semanal_consistencia", "title": "Reto semanal: 0 sesiones salteadas", "description": "Complete todas las sesiones programadas de esta semana sin saltarse ninguna.", "image_key": "challenge_consistency", "starts_at": "2026-06-29T00:00:00.000Z", "ends_at": "2026-07-05T23:59:59.000Z", "is_weekly": true },
+    { "id": "challenge_dominadas_30dias", "title": "30 días hacia tu primera dominada", "description": "Siga la progresión de tracción vertical durante 30 días consecutivos y registre su avance.", "image_key": "challenge_pullup", "starts_at": "2026-06-01T00:00:00.000Z", "ends_at": "2026-06-30T23:59:59.000Z", "is_weekly": false },
+    { "id": "challenge_hidratacion", "title": "Reto de hidratación", "description": "Registre haber tomado al menos 2 litros de agua por día durante 7 días.", "image_key": "challenge_hydration", "starts_at": "2026-07-06T00:00:00.000Z", "ends_at": "2026-07-12T23:59:59.000Z", "is_weekly": true }
+  ]
+}

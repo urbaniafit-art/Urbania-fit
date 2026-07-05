@@ -1,0 +1,1065 @@
+{
+  "_meta": {
+    "project": "URBANIA FIT",
+    "version": "1.0-parte1",
+    "date": "2026-07-02",
+    "parts_plan": {
+      "total_parts": 7,
+      "detail": [
+        "parte1 (este archivo): taxonomia completa + periodizacion + plantilla de ejemplo + MUESTRA de ejercicios (bloque cuadriceps gym) para aprobacion de formato",
+        "parte2: ejercicios tren inferior gym (cuadriceps, isquiotibiales, gluteos, aductores, abductores, pantorrillas) + sustituciones",
+        "parte3: ejercicios pecho y hombros gym + sustituciones",
+        "parte4: ejercicios espalda, biceps, triceps y core gym + sustituciones",
+        "parte5: ejercicios calistenia piso (niveles 1-3, con 3 variantes c/u)",
+        "parte6: ejercicios calistenia en barras (niveles 1-3, con 3 variantes c/u) + adulto mayor casa",
+        "parte7: routine_templates completos (gym 2/3/5 dias x 3 niveles, calistenia, barras, adulto mayor) con calentamientos y slots"
+      ],
+      "note": "Las partes 2-7 se generan tras la aprobacion del bloque de muestra incluido en exercises[] de este archivo."
+    },
+    "schema_adjustments": [
+      "training_types: se agregan has_levels, has_periodization y parent_id (calistenia y adulto mayor tienen sub-opciones)",
+      "equipment_types: se agregan category (general|maquina), status (principal|opcional) y equivalent_equipment_ids[]",
+      "exercises: progression_group_id y progression_order son null en todo gym (sin variantes de progresion)",
+      "routine_templates: estructura days[] -> blocks[] (muscle_group_id) -> slots[]; cada slot incluye complement_exercise_id, set_type y substitution_ids[] en orden oficial Opcion 1->4",
+      "periodization: se agrega focus_load cualitativo (en gym la intensidad semanal se define por carga, no por rango fijo de reps)",
+      "favoritos: tabla de app user_slot_favorites(user_id, routine_template_id, slot_order, exercise_id); NO forma parte del seed"
+    ],
+    "open_items": [
+      "Definir rangos numericos de repeticiones por semana en gym (hoy cualitativos, fieles al documento)",
+      "Verificar descansos gym nivel 1 (provisional: true, se usaron los de nivel 2)",
+      "Verificar atribucion N2/N3 de periodizacion calistenia y N3 de barras contra documentos originales (provisional: true)",
+      "Contenido pendiente del entrenador: 3 variantes de adulto mayor y version gimnasio de adulto mayor"
+    ],
+    "note_parte7": "El routine_template de muestra (gym_5d_n1, solo dia 1) se removio de esta parte: parte 7 lo reemplaza completo (los 5 dias)."
+  },
+  "training_types": [
+    {
+      "id": "gym",
+      "name": "Gym",
+      "parent_id": null,
+      "has_levels": true,
+      "has_periodization": true,
+      "days_options": [
+        2,
+        3,
+        5
+      ]
+    },
+    {
+      "id": "calistenia",
+      "name": "Calistenia",
+      "parent_id": null,
+      "has_levels": true,
+      "has_periodization": true,
+      "days_options": [
+        3
+      ]
+    },
+    {
+      "id": "calistenia_piso",
+      "name": "Calistenia — Piso",
+      "parent_id": "calistenia",
+      "has_levels": true,
+      "has_periodization": true,
+      "days_options": [
+        3
+      ]
+    },
+    {
+      "id": "calistenia_barras",
+      "name": "Calistenia — En barras",
+      "parent_id": "calistenia",
+      "has_levels": true,
+      "has_periodization": true,
+      "days_options": [
+        3
+      ]
+    },
+    {
+      "id": "adulto_mayor",
+      "name": "Adulto mayor",
+      "parent_id": null,
+      "has_levels": false,
+      "has_periodization": false,
+      "days_options": [
+        3,
+        5
+      ]
+    },
+    {
+      "id": "adulto_mayor_casa",
+      "name": "Adulto mayor — En casa",
+      "parent_id": "adulto_mayor",
+      "has_levels": false,
+      "has_periodization": false,
+      "days_options": [
+        3,
+        5
+      ]
+    },
+    {
+      "id": "adulto_mayor_gym",
+      "name": "Adulto mayor — Gimnasio",
+      "parent_id": "adulto_mayor",
+      "has_levels": false,
+      "has_periodization": false,
+      "days_options": [
+        3,
+        5
+      ],
+      "content_pending": true
+    }
+  ],
+  "equipment_types": [
+    {
+      "id": "peso_corporal",
+      "name": "Peso corporal",
+      "category": "general",
+      "status": "principal",
+      "equivalent_equipment_ids": []
+    },
+    {
+      "id": "barra",
+      "name": "Barra (libre)",
+      "category": "general",
+      "status": "principal",
+      "equivalent_equipment_ids": [
+        "mancuernas",
+        "maq_smith"
+      ]
+    },
+    {
+      "id": "mancuernas",
+      "name": "Mancuernas",
+      "category": "general",
+      "status": "principal",
+      "equivalent_equipment_ids": [
+        "barra",
+        "kettlebell",
+        "banda_elastica"
+      ]
+    },
+    {
+      "id": "kettlebell",
+      "name": "Kettlebell",
+      "category": "general",
+      "status": "principal",
+      "equivalent_equipment_ids": [
+        "mancuernas"
+      ]
+    },
+    {
+      "id": "banda_elastica",
+      "name": "Banda elástica",
+      "category": "general",
+      "status": "principal",
+      "equivalent_equipment_ids": [
+        "polea",
+        "mancuernas"
+      ]
+    },
+    {
+      "id": "polea",
+      "name": "Polea (alta/baja/cruce; incluye jalón al pecho)",
+      "category": "general",
+      "status": "principal",
+      "equivalent_equipment_ids": [
+        "banda_elastica"
+      ]
+    },
+    {
+      "id": "barra_fija",
+      "name": "Barra fija",
+      "category": "general",
+      "status": "principal",
+      "equivalent_equipment_ids": [
+        "polea",
+        "maq_fondos_asistidos"
+      ]
+    },
+    {
+      "id": "paralelas",
+      "name": "Paralelas / parallettes",
+      "category": "general",
+      "status": "principal",
+      "equivalent_equipment_ids": [
+        "banco",
+        "maq_fondos_asistidos"
+      ]
+    },
+    {
+      "id": "banco",
+      "name": "Banco (plano/inclinado)",
+      "category": "general",
+      "status": "principal",
+      "equivalent_equipment_ids": [
+        "cajon"
+      ]
+    },
+    {
+      "id": "trx",
+      "name": "TRX / suspensión",
+      "category": "general",
+      "status": "principal",
+      "equivalent_equipment_ids": [
+        "barra_fija",
+        "banda_elastica"
+      ]
+    },
+    {
+      "id": "balon_medicinal",
+      "name": "Balón medicinal",
+      "category": "general",
+      "status": "principal",
+      "equivalent_equipment_ids": [
+        "mancuernas"
+      ]
+    },
+    {
+      "id": "cajon",
+      "name": "Cajón / superficie elevada",
+      "category": "general",
+      "status": "principal",
+      "equivalent_equipment_ids": [
+        "banco"
+      ]
+    },
+    {
+      "id": "maq_prensa",
+      "name": "Prensa de piernas",
+      "category": "maquina",
+      "status": "principal",
+      "equivalent_equipment_ids": [
+        "maq_hack",
+        "maq_smith"
+      ]
+    },
+    {
+      "id": "maq_hack",
+      "name": "Hack squat",
+      "category": "maquina",
+      "status": "principal",
+      "equivalent_equipment_ids": [
+        "maq_prensa",
+        "maq_smith"
+      ]
+    },
+    {
+      "id": "maq_smith",
+      "name": "Máquina Smith (multipower)",
+      "category": "maquina",
+      "status": "principal",
+      "equivalent_equipment_ids": [
+        "maq_prensa",
+        "maq_hack",
+        "maq_press_pecho",
+        "maq_press_hombro"
+      ]
+    },
+    {
+      "id": "maq_extension_cuadriceps",
+      "name": "Extensión de cuádriceps",
+      "category": "maquina",
+      "status": "principal",
+      "equivalent_equipment_ids": [
+        "maq_prensa"
+      ]
+    },
+    {
+      "id": "maq_curl_femoral",
+      "name": "Curl femoral (tumbado/sentado/de pie)",
+      "category": "maquina",
+      "status": "principal",
+      "equivalent_equipment_ids": [
+        "maq_ghd"
+      ]
+    },
+    {
+      "id": "maq_abduccion",
+      "name": "Abducción de cadera",
+      "category": "maquina",
+      "status": "principal",
+      "equivalent_equipment_ids": [
+        "maq_multi_hip",
+        "polea"
+      ]
+    },
+    {
+      "id": "maq_aduccion",
+      "name": "Aducción de cadera",
+      "category": "maquina",
+      "status": "principal",
+      "equivalent_equipment_ids": [
+        "maq_multi_hip",
+        "polea"
+      ]
+    },
+    {
+      "id": "maq_press_pecho",
+      "name": "Press de pecho (plano/inclinado)",
+      "category": "maquina",
+      "status": "principal",
+      "equivalent_equipment_ids": [
+        "maq_smith",
+        "maq_pec_deck"
+      ]
+    },
+    {
+      "id": "maq_pec_deck",
+      "name": "Aperturas (pec deck)",
+      "category": "maquina",
+      "status": "principal",
+      "equivalent_equipment_ids": [
+        "polea",
+        "maq_press_pecho"
+      ]
+    },
+    {
+      "id": "maq_remo",
+      "name": "Remo en máquina",
+      "category": "maquina",
+      "status": "principal",
+      "equivalent_equipment_ids": [
+        "maq_remo_t",
+        "polea"
+      ]
+    },
+    {
+      "id": "maq_press_hombro",
+      "name": "Press de hombro",
+      "category": "maquina",
+      "status": "principal",
+      "equivalent_equipment_ids": [
+        "maq_smith"
+      ]
+    },
+    {
+      "id": "maq_fondos_asistidos",
+      "name": "Fondos / dominadas asistidas",
+      "category": "maquina",
+      "status": "principal",
+      "equivalent_equipment_ids": [
+        "polea",
+        "banda_elastica"
+      ]
+    },
+    {
+      "id": "maq_hip_thrust",
+      "name": "Hip thrust",
+      "category": "maquina",
+      "status": "principal",
+      "equivalent_equipment_ids": [
+        "maq_smith",
+        "maq_patada_gluteo"
+      ]
+    },
+    {
+      "id": "maq_patada_gluteo",
+      "name": "Patada de glúteo",
+      "category": "maquina",
+      "status": "principal",
+      "equivalent_equipment_ids": [
+        "maq_multi_hip",
+        "polea",
+        "maq_hip_thrust"
+      ]
+    },
+    {
+      "id": "maq_gemelos",
+      "name": "Gemelos (de pie/sentado)",
+      "category": "maquina",
+      "status": "principal",
+      "equivalent_equipment_ids": [
+        "maq_prensa",
+        "maq_smith"
+      ]
+    },
+    {
+      "id": "maq_multi_hip",
+      "name": "Multi-cadera (multi-hip)",
+      "category": "maquina",
+      "status": "opcional",
+      "equivalent_equipment_ids": [
+        "maq_abduccion",
+        "maq_aduccion",
+        "maq_patada_gluteo"
+      ]
+    },
+    {
+      "id": "maq_ghd",
+      "name": "GHD (glute-ham developer)",
+      "category": "maquina",
+      "status": "opcional",
+      "equivalent_equipment_ids": [
+        "maq_curl_femoral"
+      ]
+    },
+    {
+      "id": "maq_remo_t",
+      "name": "Remo T con apoyo al pecho",
+      "category": "maquina",
+      "status": "opcional",
+      "equivalent_equipment_ids": [
+        "maq_remo"
+      ]
+    }
+  ],
+  "muscle_groups": [
+    {
+      "id": "pecho",
+      "name": "Pecho"
+    },
+    {
+      "id": "espalda",
+      "name": "Espalda"
+    },
+    {
+      "id": "hombros",
+      "name": "Hombros"
+    },
+    {
+      "id": "biceps",
+      "name": "Bíceps"
+    },
+    {
+      "id": "triceps",
+      "name": "Tríceps"
+    },
+    {
+      "id": "antebrazo",
+      "name": "Antebrazo"
+    },
+    {
+      "id": "cuadriceps",
+      "name": "Cuádriceps"
+    },
+    {
+      "id": "isquiotibiales",
+      "name": "Isquiotibiales"
+    },
+    {
+      "id": "gluteos",
+      "name": "Glúteos"
+    },
+    {
+      "id": "aductores",
+      "name": "Aductores"
+    },
+    {
+      "id": "abductores",
+      "name": "Abductores"
+    },
+    {
+      "id": "pantorrillas",
+      "name": "Pantorrillas"
+    },
+    {
+      "id": "core",
+      "name": "Core"
+    }
+  ],
+  "movement_patterns": [
+    {
+      "id": "empuje_horizontal",
+      "name": "Empuje horizontal",
+      "description": "Empujar una carga alejándola del torso en el plano horizontal: press de banca, flexiones, fondos con énfasis en pecho."
+    },
+    {
+      "id": "empuje_vertical",
+      "name": "Empuje vertical",
+      "description": "Empujar una carga por encima de la cabeza o en dirección vertical: press militar, pike push-up, handstand push-up."
+    },
+    {
+      "id": "traccion_horizontal",
+      "name": "Tracción horizontal",
+      "description": "Traer una carga hacia el torso en el plano horizontal: remos con barra, mancuerna, máquina o barra baja."
+    },
+    {
+      "id": "traccion_vertical",
+      "name": "Tracción vertical",
+      "description": "Traer el cuerpo o una carga en dirección vertical: dominadas y jalón al pecho."
+    },
+    {
+      "id": "dominante_rodilla",
+      "name": "Dominante de rodilla (sentadilla)",
+      "description": "Flexo-extensión de rodilla con torso relativamente vertical: sentadilla, prensa, hack squat."
+    },
+    {
+      "id": "dominante_cadera",
+      "name": "Dominante de cadera (bisagra)",
+      "description": "Bisagra de cadera con rodillas semiflexionadas: peso muerto rumano, buenos días, hip thrust, kettlebell swing."
+    },
+    {
+      "id": "unilateral_pierna",
+      "name": "Unilateral de pierna",
+      "description": "Trabajo de pierna a un apoyo o con apoyos asimétricos: zancadas, sentadilla búlgara, step-up, pistol squat."
+    },
+    {
+      "id": "core_antiextension",
+      "name": "Core anti-extensión",
+      "description": "Resistir la extensión o el movimiento del tronco de forma isométrica: planchas, dead bug."
+    },
+    {
+      "id": "core_flexion",
+      "name": "Core flexión",
+      "description": "Flexionar el tronco o la cadera contra resistencia: elevaciones de piernas, crunch, L-sit."
+    },
+    {
+      "id": "flexion_codo",
+      "name": "Flexión de codo (bíceps)",
+      "description": "Flexionar el codo contra resistencia: curls con barra, mancuernas, polea o banda."
+    },
+    {
+      "id": "extension_codo",
+      "name": "Extensión de codo (tríceps)",
+      "description": "Extender el codo contra resistencia: press francés, extensiones en polea, press cerrado, fondos entre bancos."
+    },
+    {
+      "id": "abduccion_aduccion_cadera",
+      "name": "Abducción/aducción de cadera",
+      "description": "Separar o juntar la pierna respecto de la línea media: abducciones y aducciones en máquina, polea o banda, almeja, Copenhagen plank."
+    },
+    {
+      "id": "elevacion_hombro",
+      "name": "Elevación de hombro",
+      "description": "Elevar los brazos contra resistencia en aislamiento de hombro: elevaciones laterales y frontales, face pull."
+    },
+    {
+      "id": "flexion_plantar",
+      "name": "Flexión plantar (pantorrillas)",
+      "description": "Extensión de tobillo contra resistencia: elevaciones de talones de pie o sentado."
+    },
+    {
+      "id": "locomocion_cardio",
+      "name": "Locomoción/cardio",
+      "description": "Movimientos cíclicos de activación general: trote en el lugar, jumping jacks, skipping, marcha. Uso principal: calentamientos y adulto mayor."
+    }
+  ],
+  "periodization": [
+    {
+      "training_type_id": "gym",
+      "level": 1,
+      "week": 1,
+      "focus": "Fuerza",
+      "sets": "3",
+      "reps": "según carga pesada (rango numérico a definir por el entrenador)",
+      "focus_load": "pesado",
+      "tempo": "controlado",
+      "rest_seconds": "90-120",
+      "provisional": true
+    },
+    {
+      "training_type_id": "gym",
+      "level": 1,
+      "week": 2,
+      "focus": "Velocidad",
+      "sets": "3",
+      "reps": "según carga (a definir)",
+      "focus_load": "explosivo con carga liviana-moderada",
+      "tempo": "explosivo en fase concéntrica, bajada controlada",
+      "rest_seconds": "120-150",
+      "provisional": true
+    },
+    {
+      "training_type_id": "gym",
+      "level": 1,
+      "week": 3,
+      "focus": "Resistencia",
+      "sets": "3",
+      "reps": "reps altas (a definir)",
+      "focus_load": "liviano-moderado",
+      "tempo": "continuo y controlado",
+      "rest_seconds": "30-45",
+      "provisional": true
+    },
+    {
+      "training_type_id": "gym",
+      "level": 1,
+      "week": 4,
+      "focus": "Descarga",
+      "sets": "3",
+      "reps": "carga mínima, técnica (a definir)",
+      "focus_load": "carga mínima",
+      "tempo": "lento y controlado",
+      "rest_seconds": "60",
+      "provisional": true
+    },
+    {
+      "training_type_id": "gym",
+      "level": 2,
+      "week": 1,
+      "focus": "Fuerza",
+      "sets": "4",
+      "reps": "según carga pesada (a definir)",
+      "focus_load": "pesado; ejercicios 2+ en bi-serie con complemento",
+      "tempo": "controlado",
+      "rest_seconds": "90-120",
+      "provisional": false
+    },
+    {
+      "training_type_id": "gym",
+      "level": 2,
+      "week": 2,
+      "focus": "Velocidad",
+      "sets": "4",
+      "reps": "según carga (a definir)",
+      "focus_load": "explosivo; bi-series",
+      "tempo": "explosivo en fase concéntrica",
+      "rest_seconds": "120-150",
+      "provisional": false
+    },
+    {
+      "training_type_id": "gym",
+      "level": 2,
+      "week": 3,
+      "focus": "Resistencia",
+      "sets": "4",
+      "reps": "reps altas (a definir)",
+      "focus_load": "liviano-moderado; bi-series",
+      "tempo": "continuo",
+      "rest_seconds": "30-45",
+      "provisional": false
+    },
+    {
+      "training_type_id": "gym",
+      "level": 2,
+      "week": 4,
+      "focus": "Descarga",
+      "sets": "4",
+      "reps": "carga mínima (a definir)",
+      "focus_load": "carga mínima; bi-series suaves",
+      "tempo": "lento y controlado",
+      "rest_seconds": "60",
+      "provisional": false
+    },
+    {
+      "training_type_id": "gym",
+      "level": 3,
+      "week": 1,
+      "focus": "Fuerza",
+      "sets": "6",
+      "reps": "1ª serie del principal cercana a 1-3RM; resto según carga (a definir)",
+      "focus_load": "peso máximo en principal; super-series; dropset (-20/30%) en última serie del principal",
+      "tempo": "controlado",
+      "rest_seconds": "120-150",
+      "provisional": false
+    },
+    {
+      "training_type_id": "gym",
+      "level": 3,
+      "week": 2,
+      "focus": "Velocidad",
+      "sets": "6",
+      "reps": "según carga (a definir)",
+      "focus_load": "explosivo; super-series; dropset en última serie",
+      "tempo": "máxima velocidad en fase concéntrica",
+      "rest_seconds": "150-180",
+      "provisional": false
+    },
+    {
+      "training_type_id": "gym",
+      "level": 3,
+      "week": 3,
+      "focus": "Resistencia",
+      "sets": "6",
+      "reps": "reps altas (a definir)",
+      "focus_load": "liviano-moderado; super-series",
+      "tempo": "continuo",
+      "rest_seconds": "30-45",
+      "provisional": false
+    },
+    {
+      "training_type_id": "gym",
+      "level": 3,
+      "week": 4,
+      "focus": "Descarga",
+      "sets": "6",
+      "reps": "carga mínima (a definir)",
+      "focus_load": "carga mínima; técnica",
+      "tempo": "lento y controlado",
+      "rest_seconds": "60",
+      "provisional": true
+    },
+    {
+      "training_type_id": "calistenia_piso",
+      "level": 1,
+      "week": 1,
+      "focus": "Fuerza",
+      "sets": "3",
+      "reps": "6-8",
+      "focus_load": "variante más exigente que permita completar el rango con buena técnica",
+      "tempo": "3-1-1",
+      "rest_seconds": "90",
+      "provisional": false
+    },
+    {
+      "training_type_id": "calistenia_piso",
+      "level": 1,
+      "week": 2,
+      "focus": "Velocidad",
+      "sets": "3",
+      "reps": "6-8",
+      "focus_load": "prioridad a la velocidad; detener la serie si se pierde técnica",
+      "tempo": "explosivo en subida, bajada controlada",
+      "rest_seconds": "120",
+      "provisional": false
+    },
+    {
+      "training_type_id": "calistenia_piso",
+      "level": 1,
+      "week": 3,
+      "focus": "Resistencia",
+      "sets": "3",
+      "reps": "12-15 (circuito)",
+      "focus_load": "puede usarse variante más sencilla para sostener el volumen",
+      "tempo": "continuo y controlado",
+      "rest_seconds": "30-45 entre ejercicios; 90 entre vueltas",
+      "provisional": false
+    },
+    {
+      "training_type_id": "calistenia_piso",
+      "level": 1,
+      "week": 4,
+      "focus": "Descarga",
+      "sets": "2",
+      "reps": "8-10",
+      "focus_load": "variante más sencilla de cada ejercicio; recuperación activa",
+      "tempo": "lento y controlado",
+      "rest_seconds": "90",
+      "provisional": false
+    },
+    {
+      "training_type_id": "calistenia_piso",
+      "level": 2,
+      "week": 1,
+      "focus": "Fuerza",
+      "sets": "4",
+      "reps": "6-8",
+      "focus_load": "variante más exigente con buena técnica",
+      "tempo": "3-1-1",
+      "rest_seconds": "90-120",
+      "provisional": true
+    },
+    {
+      "training_type_id": "calistenia_piso",
+      "level": 2,
+      "week": 2,
+      "focus": "Velocidad",
+      "sets": "4",
+      "reps": "6-8",
+      "focus_load": "velocidad y potencia",
+      "tempo": "explosivo en subida, bajada controlada",
+      "rest_seconds": "120-150",
+      "provisional": true
+    },
+    {
+      "training_type_id": "calistenia_piso",
+      "level": 2,
+      "week": 3,
+      "focus": "Resistencia",
+      "sets": "3",
+      "reps": "12-15 (circuito)",
+      "focus_load": "variante más sencilla si hace falta",
+      "tempo": "continuo y controlado",
+      "rest_seconds": "30-45 entre ejercicios; 90 entre vueltas",
+      "provisional": true
+    },
+    {
+      "training_type_id": "calistenia_piso",
+      "level": 2,
+      "week": 4,
+      "focus": "Descarga",
+      "sets": "2",
+      "reps": "8-10",
+      "focus_load": "variante más sencilla; recuperación activa",
+      "tempo": "lento y controlado",
+      "rest_seconds": "90",
+      "provisional": true
+    },
+    {
+      "training_type_id": "calistenia_piso",
+      "level": 3,
+      "week": 1,
+      "focus": "Fuerza",
+      "sets": "4",
+      "reps": "6-8",
+      "focus_load": "variante más exigente con buena técnica",
+      "tempo": "3-1-1",
+      "rest_seconds": "120",
+      "provisional": true
+    },
+    {
+      "training_type_id": "calistenia_piso",
+      "level": 3,
+      "week": 2,
+      "focus": "Velocidad",
+      "sets": "4",
+      "reps": "5-6",
+      "focus_load": "máxima potencia; detener ante pérdida de técnica",
+      "tempo": "máxima velocidad en empuje/tirón/salto, bajada controlada",
+      "rest_seconds": "150",
+      "provisional": true
+    },
+    {
+      "training_type_id": "calistenia_piso",
+      "level": 3,
+      "week": 3,
+      "focus": "Resistencia",
+      "sets": "4",
+      "reps": "12-15 (circuito)",
+      "focus_load": "variante más sencilla si hace falta",
+      "tempo": "continuo y controlado",
+      "rest_seconds": "30-45 entre ejercicios; 90-120 entre vueltas",
+      "provisional": true
+    },
+    {
+      "training_type_id": "calistenia_piso",
+      "level": 3,
+      "week": 4,
+      "focus": "Descarga",
+      "sets": "2-3",
+      "reps": "8-10",
+      "focus_load": "variante más sencilla; recuperación activa",
+      "tempo": "lento y controlado",
+      "rest_seconds": "90-120",
+      "provisional": true
+    },
+    {
+      "training_type_id": "calistenia_barras",
+      "level": 1,
+      "week": 1,
+      "focus": "Fuerza",
+      "sets": "3",
+      "reps": "6-8",
+      "focus_load": "variante más exigente con buena técnica",
+      "tempo": "3-1-1",
+      "rest_seconds": "90",
+      "provisional": false
+    },
+    {
+      "training_type_id": "calistenia_barras",
+      "level": 1,
+      "week": 2,
+      "focus": "Velocidad",
+      "sets": "3",
+      "reps": "6-8",
+      "focus_load": "prioridad a la velocidad",
+      "tempo": "explosivo en subida/empuje/tirón, bajada controlada",
+      "rest_seconds": "120",
+      "provisional": false
+    },
+    {
+      "training_type_id": "calistenia_barras",
+      "level": 1,
+      "week": 3,
+      "focus": "Resistencia",
+      "sets": "3",
+      "reps": "12-15 (circuito)",
+      "focus_load": "variante más sencilla si hace falta",
+      "tempo": "continuo y controlado",
+      "rest_seconds": "30-45 entre ejercicios; 90 entre vueltas",
+      "provisional": false
+    },
+    {
+      "training_type_id": "calistenia_barras",
+      "level": 1,
+      "week": 4,
+      "focus": "Descarga",
+      "sets": "2",
+      "reps": "8-10",
+      "focus_load": "variante más sencilla; recuperación activa",
+      "tempo": "lento y controlado",
+      "rest_seconds": "90",
+      "provisional": false
+    },
+    {
+      "training_type_id": "calistenia_barras",
+      "level": 2,
+      "week": 1,
+      "focus": "Fuerza",
+      "sets": "4",
+      "reps": "6-8",
+      "focus_load": "variante más exigente con buena técnica",
+      "tempo": "3-1-1",
+      "rest_seconds": "90-120",
+      "provisional": false
+    },
+    {
+      "training_type_id": "calistenia_barras",
+      "level": 2,
+      "week": 2,
+      "focus": "Velocidad",
+      "sets": "4",
+      "reps": "6-8",
+      "focus_load": "velocidad y potencia",
+      "tempo": "explosivo, bajada controlada",
+      "rest_seconds": "120-150",
+      "provisional": false
+    },
+    {
+      "training_type_id": "calistenia_barras",
+      "level": 2,
+      "week": 3,
+      "focus": "Resistencia",
+      "sets": "3",
+      "reps": "12-15 (circuito)",
+      "focus_load": "variante más sencilla si hace falta",
+      "tempo": "continuo y controlado",
+      "rest_seconds": "30-45 entre ejercicios; 90 entre vueltas",
+      "provisional": false
+    },
+    {
+      "training_type_id": "calistenia_barras",
+      "level": 2,
+      "week": 4,
+      "focus": "Descarga",
+      "sets": "2",
+      "reps": "8-10",
+      "focus_load": "variante más sencilla; recuperación activa",
+      "tempo": "lento y controlado",
+      "rest_seconds": "90",
+      "provisional": false
+    },
+    {
+      "training_type_id": "calistenia_barras",
+      "level": 3,
+      "week": 1,
+      "focus": "Fuerza",
+      "sets": "4",
+      "reps": "6-8",
+      "focus_load": "variante más exigente con buena técnica",
+      "tempo": "3-1-1",
+      "rest_seconds": "120",
+      "provisional": true
+    },
+    {
+      "training_type_id": "calistenia_barras",
+      "level": 3,
+      "week": 2,
+      "focus": "Velocidad",
+      "sets": "4",
+      "reps": "5-6",
+      "focus_load": "máxima potencia",
+      "tempo": "máxima velocidad, bajada controlada",
+      "rest_seconds": "150",
+      "provisional": true
+    },
+    {
+      "training_type_id": "calistenia_barras",
+      "level": 3,
+      "week": 3,
+      "focus": "Resistencia",
+      "sets": "4",
+      "reps": "12-15 (circuito)",
+      "focus_load": "variante más sencilla si hace falta",
+      "tempo": "continuo y controlado",
+      "rest_seconds": "30-45 entre ejercicios; 90-120 entre vueltas",
+      "provisional": true
+    },
+    {
+      "training_type_id": "calistenia_barras",
+      "level": 3,
+      "week": 4,
+      "focus": "Descarga",
+      "sets": "2-3",
+      "reps": "8-10",
+      "focus_load": "variante más sencilla; recuperación activa",
+      "tempo": "lento y controlado",
+      "rest_seconds": "90-120",
+      "provisional": true
+    },
+    {
+      "training_type_id": "adulto_mayor",
+      "level": 1,
+      "week": null,
+      "focus": "Constante (sin periodización)",
+      "sets": "2",
+      "reps": "10-12",
+      "focus_load": "sin impacto, baja complejidad, sin llegar a la fatiga",
+      "tempo": "lento y controlado en ambas fases",
+      "rest_seconds": "60-90",
+      "provisional": false
+    }
+  ],
+  "exercises": [
+    {
+      "id": "sentadilla_barra",
+      "name": "Sentadilla con barra",
+      "movement_pattern_id": "dominante_rodilla",
+      "primary_muscle_group_id": "cuadriceps",
+      "synergist_muscle_ids": [
+        "gluteos",
+        "isquiotibiales",
+        "core"
+      ],
+      "equipment_type_id": "barra",
+      "complexity": "alta",
+      "progression_group_id": null,
+      "progression_order": null,
+      "instructions": "De pie, con la barra apoyada sobre la parte alta de la espalda (trapecios) y los pies separados al ancho de los hombros, descienda flexionando rodillas y cadera como si fuera a sentarse, manteniendo el pecho erguido y la espalda neutra. Baje hasta que los muslos queden al menos paralelos al piso y empuje contra el suelo para volver a la posición inicial, exhalando en la subida.",
+      "common_errors": "Despegar los talones del piso o trasladar el peso a las puntas. Dejar que las rodillas colapsen hacia adentro en la subida. Redondear la zona lumbar al llegar abajo por falta de movilidad.",
+      "video_placeholder": "Loop de 30 s, mudo, con indicaciones escritas. Ángulos: lateral (profundidad y espalda neutra) y frontal a 45° (rodillas alineadas con puntas de pies). Mostrar posición de la barra, descenso completo y subida; insertar texto de error a evitar: 'no despegar talones'."
+    },
+    {
+      "id": "sentadilla_frontal_barra",
+      "name": "Sentadilla frontal con barra",
+      "movement_pattern_id": "dominante_rodilla",
+      "primary_muscle_group_id": "cuadriceps",
+      "synergist_muscle_ids": [
+        "gluteos",
+        "core"
+      ],
+      "equipment_type_id": "barra",
+      "complexity": "muy_alta",
+      "progression_group_id": null,
+      "progression_order": null,
+      "instructions": "Con la barra apoyada sobre la parte frontal de los hombros y los codos elevados apuntando al frente, descienda flexionando rodillas y cadera con el torso lo más vertical posible. Baje de forma controlada hasta la profundidad que permita mantener la técnica y empuje para volver arriba sin dejar caer los codos.",
+      "common_errors": "Dejar caer los codos, lo que hace rodar la barra hacia adelante. Inclinar el torso como en una sentadilla trasera. Apoyar la barra sobre las muñecas en lugar de los hombros.",
+      "video_placeholder": "Loop de 30 s, mudo, con indicaciones escritas. Ángulos: lateral (torso vertical) y frontal (posición de codos y agarre). Destacar en texto: 'codos altos durante todo el recorrido'."
+    },
+    {
+      "id": "prensa_piernas_pies_bajos",
+      "name": "Prensa de piernas (pies bajos, énfasis cuádriceps)",
+      "movement_pattern_id": "dominante_rodilla",
+      "primary_muscle_group_id": "cuadriceps",
+      "synergist_muscle_ids": [
+        "gluteos"
+      ],
+      "equipment_type_id": "maq_prensa",
+      "complexity": "baja",
+      "progression_group_id": null,
+      "progression_order": null,
+      "instructions": "Sentado en la prensa con la espalda y la cadera bien apoyadas en el respaldo, coloque los pies en la parte baja de la plataforma, separados al ancho de los hombros. Baje la plataforma flexionando las rodillas de forma controlada hasta un ángulo cercano a 90° y empuje hasta extender las piernas sin bloquear las rodillas.",
+      "common_errors": "Despegar la cadera o la zona lumbar del respaldo al bajar demasiado. Bloquear las rodillas por completo en la extensión. Empujar con las puntas de los pies en lugar de todo el pie.",
+      "video_placeholder": "Loop de 30 s, mudo, con indicaciones escritas. Ángulos: lateral (rango de flexión y cadera apoyada) y detalle de posición de pies en la plataforma. Texto: 'cadera siempre en contacto con el respaldo'."
+    },
+    {
+      "id": "extension_cuadriceps_maquina",
+      "name": "Extensión de cuádriceps en máquina",
+      "movement_pattern_id": "dominante_rodilla",
+      "primary_muscle_group_id": "cuadriceps",
+      "synergist_muscle_ids": [],
+      "equipment_type_id": "maq_extension_cuadriceps",
+      "complexity": "baja",
+      "progression_group_id": null,
+      "progression_order": null,
+      "instructions": "Sentado en la máquina con la espalda apoyada y el rodillo sobre la parte baja de las tibias, extienda las rodillas hasta que las piernas queden rectas, haciendo una breve pausa arriba. Baje de forma controlada sin dejar que el peso golpee al final del recorrido.",
+      "common_errors": "Usar impulso o balancear el torso para subir el peso. Dejar caer el peso en la bajada en lugar de controlarla. Regular mal el asiento, con el eje de la rodilla desalineado del eje de la máquina.",
+      "video_placeholder": "Loop de 30 s, mudo, con indicaciones escritas. Ángulos: lateral (extensión completa y bajada controlada) y detalle del ajuste del asiento y del rodillo. Texto: 'pausa de 1 segundo arriba'."
+    },
+    {
+      "id": "aduccion_cadera_maquina",
+      "name": "Aducción de cadera en máquina",
+      "movement_pattern_id": "abduccion_aduccion_cadera",
+      "primary_muscle_group_id": "aductores",
+      "synergist_muscle_ids": [],
+      "equipment_type_id": "maq_aduccion",
+      "complexity": "baja",
+      "progression_group_id": null,
+      "progression_order": null,
+      "instructions": "Sentado en la máquina con la espalda apoyada y las piernas abiertas contra las almohadillas internas, junte las piernas apretando los aductores hasta que las almohadillas se acerquen, haciendo una breve pausa. Regrese de forma controlada hasta la apertura inicial sin soltar la tensión.",
+      "common_errors": "Abrir demasiado el rango inicial forzando la ingle. Cerrar con impulso y devolver el peso sin control. Despegar la espalda del respaldo durante la repetición.",
+      "video_placeholder": "Loop de 30 s, mudo, con indicaciones escritas. Ángulos: frontal (recorrido de cierre y apertura) y detalle del ajuste de apertura inicial. Texto: 'movimiento controlado en ambas fases'."
+    }
+  ]
+}
