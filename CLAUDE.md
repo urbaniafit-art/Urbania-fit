@@ -190,6 +190,7 @@ Auth migrada del mock local a Supabase Auth (solo auth — **todos los datos sig
 | 7 — Endurecimiento | ✅ completa (sin probar en emulador) | `tsc --noEmit` limpio · `jest` 45/45 verde · `expo-doctor` 20/20 · `expo export --platform android` bundlea 2427 módulos sin error · `SUPABASE_MIGRATION.md` y `docs/qa-checklist.md` escritos | 2026-07-04 |
 | 8 — Supabase Auth + Google | ✅ código completo (falta config del usuario) | `tsc --noEmit` limpio · `jest` 45/45 verde · `expo export` android y web bundlean sin error · **falta**: completar `docs/SUPABASE_SETUP_GUIA.md` (proyecto Supabase + Google Cloud) y probar login/Google/recovery en web y Expo Go | 2026-07-05 |
 | 9 — Pendientes de código vía loop | ✅ completa | `tsc --noEmit` limpio · `jest` 54/54 verde · `expo-doctor` 20/20 · `expo export --platform android` bundlea sin error · dedupe de sugerencia de nivel, `docs/IMAGENES_REQUERIDAS.md`, `imageMap.ts` + placeholders cableados, mock in-memory de expo-sqlite + tests de repos | 2026-07-05 |
+| 10 — Diseño de mockups | ✅ completa | `tsc --noEmit` limpio · `jest` 54/54 verde · `expo-doctor` 20/20 · `expo export --platform android` bundlea sin error · 44 pantallas del diseño implementadas via `BACKLOG_DISENO.md` (tokens, componentes base, onboarding/auth, setup, núcleo, contenido, perfil, estados) | 2026-07-05 |
 
 ## Pendientes de codigo via loop (Fase 9 -- completo)
 
@@ -227,6 +228,56 @@ verificado antes del primer commit).
 **Verificacion real**: `tsc --noEmit` limpio · `jest` 54/54 verde (45 previos +
 2 de `client.test.ts` + 7 de `sqliteRepos.test.ts`) · `expo-doctor` 20/20 ·
 `expo export --platform android` bundlea sin error.
+
+## Diseño de mockups implementado (Fase 10 -- completo)
+
+Implementacion visual de `Urbania Fit - Mockups (standalone).html` (44 pantallas
+iOS premium modo oscuro 393x852, paleta masculina como base + variantes
+femenina/adulto mayor + estados, con hoja de tokens propia) sobre las pantallas
+reales de la app. Seguido via `BACKLOG_DISENO.md` (raiz), mismo protocolo que
+`BACKLOG.md`: una tarea por commit, verificado con tsc+jest (y expo export en
+los cierres de grupo).
+
+- **Tokens**: `src/theme/tokens.ts` actualizado a la escala del diseño
+  (largeTitle 34/700, title1 30/700 para el wizard, title2 24/700, headline
+  17/600, numXL 120/800 para reps del player, numTimer 72/800 para el
+  countdown de descanso), radios (control 14, card 18, sheet 28) y margen de
+  pantalla `spacing.page` (20). Las paletas de `palettes.ts` ya coincidian 1:1
+  con la hoja de tokens (mismo origen), sin cambios.
+- **Componentes base**: `Button` primario con gradiente
+  `primary -> primaryDark` a 135 grados (h56), `TextField` (h52),
+  `ToggleChip`/chips (h40-44), `BackButton` nuevo (circulo 44 con
+  chevron-back, reutilizado en casi todas las pantallas con header), margen
+  horizontal de `ScreenContainer` a 20.
+- **Onboarding + auth** (mockups 01-06): login/registro/recuperar
+  contraseña/nueva contraseña/huella restilados; carousel de bienvenida con
+  badge dorado y dots grandes/chicos manteniendo sus 4 slides.
+- **Setup wizard** (07-18): `SetupStepLayout` con barra de progreso + contador
+  N/12 en el header; `SelectableCard` con icono circular + check circular.
+- **Nucleo** (19-27): Home (saludo, card de ciclo, hero gradiente "Empezar"),
+  Rutina del dia (bi-serie/super-serie con badge + A1/A2), Player
+  (calentamiento/serie/descanso con countdown circular SVG), modal de
+  sustitucion (bottom sheet con equipamiento real), resumen de sesion (stats +
+  oferta de subir de nivel), ficha de ejercicio, progreso, favoritos, soporte.
+- **Contenido** (28-40): nutricion, videos, comunidad, retos, articulos,
+  busqueda, rutinas explorar, crear rutina — headers consistentes con
+  `BackButton` + titulo centrado.
+- **Perfil** (41-44): perfil, editar, configuracion (switch + selector de hora
+  con botones -/+ circulares), notificaciones (borde + punto para no leidas).
+- **Estados**: `ErrorState` restilado (circulo danger + boton gradiente
+  Reintentar) se propaga automaticamente a las ~10 pantallas que ya lo usan.
+  `EmptyState` nuevo cableado en Favoritos como referencia. Skeleton de carga
+  (EST-A del diseño) **no implementado** — requeriria placeholders shimmer en
+  cada lista, desproporcionado para esta fase; loading sigue con
+  `ActivityIndicator`.
+- **Fuera de alcance consciente**: variante tipografica de adulto mayor (+2-4pt
+  por rol) y variantes AM/FEM de los mockups son referencia de theming, ya
+  cubierta por `ThemeProvider` segun genero — no se duplicaron pantallas.
+
+**Verificacion real**: `tsc --noEmit` limpio · `jest` 54/54 verde ·
+`expo-doctor` 20/20 · `expo export --platform android` bundlea sin error en
+cada cierre de grupo. Login con Google validado en `npx expo start --web`
+durante esta misma sesión (Fase 8 quedó confirmada funcionando).
 
 ## Comandos
 
