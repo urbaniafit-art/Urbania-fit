@@ -31,7 +31,7 @@ Contexto general del proyecto: leer `CLAUDE.md` (raíz). Reglas duras que NUNCA 
   - Cablear en: `app/(tabs)/home/workout/exercise/[exerciseId].tsx`, `nutrition/index.tsx` + `[mealId].tsx`, `videos/index.tsx` + `[videoId].tsx`, `articles/index.tsx` + `[articleId].tsx`. Regla: si `getImageSource` devuelve null, se mantiene EXACTAMENTE el fallback actual de Ionicons — con el mapa vacío la app se ve idéntica a hoy.
   - Verificar: `npx tsc --noEmit` + `npm test` + `npx expo export --platform android` (desde `urbania-fit/`).
 
-- [ ] **4. Mock in-memory de `expo-sqlite` para Jest**
+- [x] **4. Mock in-memory de `expo-sqlite` para Jest** — `better-sqlite3` como devDependency + `src/data/db/__tests__/testDb.ts` (wrapper con el subset async getFirstAsync/getAllAsync/runAsync/execAsync/withTransactionAsync) + `client.test.ts` corre MIGRATIONS v1->v2 completas y verifica tablas + idempotencia. No se toco client.ts ni jest.config.js.
   - Leer primero `urbania-fit/src/data/db/client.ts` para ver el subset exacto del API de expo-sqlite que se usa.
   - Implementar mock en `urbania-fit/src/data/db/__mocks__/` o vía `moduleNameMapper` de `jest.config.js`, respaldado por `better-sqlite3` como devDependency (instalar con `npm install -D better-sqlite3`). Adaptar el API async de expo-sqlite sobre el API sync de better-sqlite3.
   - No activarlo globalmente si rompe los tests existentes: alcanza con que un test nuevo (`client.test.ts`) pueda abrir DB in-memory, correr las migraciones v1→v3 y verificar las tablas.
