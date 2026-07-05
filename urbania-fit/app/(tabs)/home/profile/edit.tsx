@@ -3,7 +3,7 @@ import React, { useState } from 'react';
 import { Text, View } from 'react-native';
 
 import { SelectableCard } from '@/components/setup/SelectableCard';
-import { Button, ScreenContainer, TextField } from '@/components/ui';
+import { BackButton, Button, ScreenContainer, TextField } from '@/components/ui';
 import { getRepos } from '@/data/repositories';
 import { strings } from '@/i18n/es';
 import { useAuthStore } from '@/stores/authStore';
@@ -68,29 +68,37 @@ export default function EditProfileScreen() {
 
   return (
     <ScreenContainer>
-      <Text style={[typography.h1, { color: palette.textPrimary, marginTop: spacing.xl }]}>
-        {strings.profile.editTitle}
-      </Text>
+      <View style={{ flexDirection: 'row', alignItems: 'center' }}>
+        <BackButton />
+        <Text style={[typography.h3, { color: palette.textPrimary, flex: 1, textAlign: 'center', marginRight: 44 }]}>
+          {strings.profile.editTitle}
+        </Text>
+      </View>
 
-      <View style={{ marginTop: spacing.xl, gap: spacing.md }}>
+      <View style={{ marginTop: spacing.lg, gap: spacing.md }}>
         <TextField label={strings.profile.name} value={name} onChangeText={setName} />
 
-        <Text style={[typography.label, { color: palette.textSecondary, marginTop: spacing.md }]}>
-          {strings.profile.physicalDataTitle}
-        </Text>
-        <TextField label={strings.setup.ageTitle} value={age} onChangeText={setAge} keyboardType="number-pad" />
-        <TextField
-          label={`${strings.setup.weightTitle} (${strings.setup.weightUnit})`}
-          value={weight}
-          onChangeText={setWeight}
-          keyboardType="decimal-pad"
-        />
-        <TextField
-          label={`${strings.setup.heightTitle} (${strings.setup.heightUnit})`}
-          value={height}
-          onChangeText={setHeight}
-          keyboardType="decimal-pad"
-        />
+        <View style={{ flexDirection: 'row', gap: spacing.sm }}>
+          <View style={{ flex: 1 }}>
+            <TextField label={strings.setup.ageTitle} value={age} onChangeText={setAge} keyboardType="number-pad" />
+          </View>
+          <View style={{ flex: 1 }}>
+            <TextField
+              label={strings.setup.weightUnit}
+              value={weight}
+              onChangeText={setWeight}
+              keyboardType="decimal-pad"
+            />
+          </View>
+          <View style={{ flex: 1 }}>
+            <TextField
+              label={strings.setup.heightUnit}
+              value={height}
+              onChangeText={setHeight}
+              keyboardType="decimal-pad"
+            />
+          </View>
+        </View>
 
         <Text style={[typography.label, { color: palette.textSecondary, marginTop: spacing.md }]}>
           {strings.profile.goalTitle}

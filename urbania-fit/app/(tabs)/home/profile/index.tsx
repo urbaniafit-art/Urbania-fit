@@ -4,12 +4,51 @@ import { useRouter } from 'expo-router';
 import React from 'react';
 import { Alert, Pressable, Text, View } from 'react-native';
 
-import { Card, Pill, ScreenContainer } from '@/components/ui';
+import { BackButton, ScreenContainer } from '@/components/ui';
 import { getRepos } from '@/data/repositories';
 import { strings } from '@/i18n/es';
 import { useAuthStore } from '@/stores/authStore';
 import { useProfileStore } from '@/stores/profileStore';
 import { useTheme } from '@/theme';
+
+function ProfileRow({
+  icon,
+  label,
+  danger,
+  showDivider,
+  onPress,
+}: {
+  icon: React.ComponentProps<typeof Ionicons>['name'];
+  label: string;
+  danger?: boolean;
+  showDivider?: boolean;
+  onPress: () => void;
+}) {
+  const { palette, spacing } = useTheme();
+  return (
+    <>
+      <Pressable onPress={onPress} style={{ padding: spacing.md, flexDirection: 'row', alignItems: 'center', gap: spacing.md }}>
+        <View
+          style={{
+            width: 40,
+            height: 40,
+            borderRadius: 12,
+            backgroundColor: palette.primaryDark,
+            alignItems: 'center',
+            justifyContent: 'center',
+          }}
+        >
+          <Ionicons name={icon} size={20} color={danger ? palette.danger : palette.highlight} />
+        </View>
+        <Text style={{ flex: 1, fontSize: 16, fontWeight: '600', color: danger ? palette.danger : palette.textPrimary }}>
+          {label}
+        </Text>
+        {!danger ? <Ionicons name="chevron-forward" size={17} color={palette.textMuted} /> : null}
+      </Pressable>
+      {showDivider ? <View style={{ height: 0.5, backgroundColor: palette.border, marginHorizontal: spacing.md }} /> : null}
+    </>
+  );
+}
 
 export default function ProfileScreen() {
   const { palette, spacing, typography, radii } = useTheme();
@@ -39,65 +78,64 @@ export default function ProfileScreen() {
 
   return (
     <ScreenContainer>
-      <Text style={[typography.h1, { color: palette.textPrimary, marginTop: spacing.xl }]}>{strings.profile.title}</Text>
+      <View style={{ flexDirection: 'row', alignItems: 'center' }}>
+        <BackButton />
+        <Text style={[typography.h3, { color: palette.textPrimary, flex: 1, textAlign: 'center', marginRight: 44 }]}>
+          {strings.profile.title}
+        </Text>
+      </View>
 
-      <Card style={{ marginTop: spacing.xl, alignItems: 'center' }}>
+      <View style={{ alignItems: 'center', marginTop: spacing.md, gap: spacing.sm }}>
         <View
           style={{
-            width: 72,
-            height: 72,
-            borderRadius: radii.pill,
-            backgroundColor: palette.surface,
+            width: 104,
+            height: 104,
+            borderRadius: 52,
+            backgroundColor: palette.surfaceCard,
             alignItems: 'center',
             justifyContent: 'center',
           }}
         >
-          <Ionicons name="person" color={palette.highlight} size={36} />
+          <Ionicons name="person" color={palette.highlight} size={48} />
         </View>
-        <Text style={[typography.h2, { color: palette.textPrimary, marginTop: spacing.md }]}>{user?.name}</Text>
-        <Text style={[typography.caption, { color: palette.textSecondary, marginTop: spacing.xs }]}>{user?.email}</Text>
-        {profile?.gender ? (
-          <Pill label={profile.gender} tone="highlight" style={{ marginTop: spacing.sm }} />
-        ) : null}
-      </Card>
-
-      <View style={{ marginTop: spacing.xl, gap: spacing.md }}>
-        <Pressable onPress={() => router.push('/(tabs)/home/profile/edit')}>
-          <Card>
-            <View style={{ flexDirection: 'row', alignItems: 'center', gap: spacing.md }}>
-              <Ionicons name="create-outline" color={palette.textPrimary} size={20} />
-              <Text style={[typography.bodyStrong, { color: palette.textPrimary }]}>{strings.profile.editTitle}</Text>
-            </View>
-          </Card>
-        </Pressable>
-
-        <Pressable onPress={() => router.push('/(tabs)/home/profile/settings')}>
-          <Card>
-            <View style={{ flexDirection: 'row', alignItems: 'center', gap: spacing.md }}>
-              <Ionicons name="settings-outline" color={palette.textPrimary} size={20} />
-              <Text style={[typography.bodyStrong, { color: palette.textPrimary }]}>{strings.profile.settingsLink}</Text>
-            </View>
-          </Card>
-        </Pressable>
-
-        <Pressable onPress={() => router.push('/(tabs)/home/profile/notifications')}>
-          <Card>
-            <View style={{ flexDirection: 'row', alignItems: 'center', gap: spacing.md }}>
-              <Ionicons name="notifications-outline" color={palette.textPrimary} size={20} />
-              <Text style={[typography.bodyStrong, { color: palette.textPrimary }]}>{strings.profile.notificationsLink}</Text>
-            </View>
-          </Card>
-        </Pressable>
-
-        <Pressable onPress={confirmLogout}>
-          <Card>
-            <View style={{ flexDirection: 'row', alignItems: 'center', gap: spacing.md }}>
-              <Ionicons name="log-out-outline" color={palette.danger} size={20} />
-              <Text style={[typography.bodyStrong, { color: palette.danger }]}>{strings.profile.logoutButton}</Text>
-            </View>
-          </Card>
-        </Pressable>
+        <View style={{ alignItems: 'center', gap: 2 }}>
+          <Text style={[typography.h3, { color: palette.textPrimary, fontSize: 22 }]}>{user?.name}</Text>
+          <Text style={[typography.caption, { color: palette.textSecondary }]}>{user?.email}</Text>
+        </View>
       </View>
+
+      <View style={{ marginTop: spacing.xl, backgroundColor: palette.surfaceCard, borderRadius: radii.xl, overflow: 'hidden' }}>
+        <ProfileRow
+          icon="person-outline"
+          label={strings.profile.editTitle}
+          showDivider
+          onPress={() => router.push('/(tabs)/home/profile/edit')}
+        />
+        <ProfileRow
+          icon="settings-outline"
+          label={strings.profile.settingsLink}
+          showDivider
+          onPress={() => router.push('/(tabs)/home/profile/settings')}
+        />
+        <ProfileRow
+          icon="notifications-outline"
+          label={strings.profile.notificationsLink}
+          showDivider
+          onPress={() => router.push('/(tabs)/home/profile/notifications')}
+        />
+        <ProfileRow
+          icon="log-out-outline"
+          label={strings.profile.logoutButton}
+          danger
+          onPress={confirmLogout}
+        />
+      </View>
+
+      {profile?.gender ? (
+        <Text style={[typography.caption, { color: palette.textSecondary, textAlign: 'center', marginTop: spacing.lg }]}>
+          {profile.gender === 'femenino' ? 'Perfil femenino' : 'Perfil masculino'}
+        </Text>
+      ) : null}
     </ScreenContainer>
   );
 }

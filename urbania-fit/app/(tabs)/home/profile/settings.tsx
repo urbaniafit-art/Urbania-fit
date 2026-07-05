@@ -4,7 +4,7 @@ import React, { useState } from 'react';
 import { Pressable, Switch, Text, View } from 'react-native';
 
 import { authService } from '@/auth';
-import { Button, Card, ScreenContainer, TextField } from '@/components/ui';
+import { BackButton, Button, ScreenContainer, TextField } from '@/components/ui';
 import { getRepos } from '@/data/repositories';
 import { syncWorkoutReminder } from '@/features/notifications/reminders';
 import { strings } from '@/i18n/es';
@@ -16,7 +16,7 @@ function pad(n: number): string {
 }
 
 export default function SettingsScreen() {
-  const { palette, spacing, typography } = useTheme();
+  const { palette, spacing, typography, radii } = useTheme();
   const userId = useAuthStore((s) => s.userId)!;
   const queryClient = useQueryClient();
 
@@ -88,61 +88,86 @@ export default function SettingsScreen() {
 
   return (
     <ScreenContainer>
-      <Text style={[typography.h1, { color: palette.textPrimary, marginTop: spacing.xl }]}>{strings.settings.title}</Text>
+      <View style={{ flexDirection: 'row', alignItems: 'center' }}>
+        <BackButton />
+        <Text style={[typography.h3, { color: palette.textPrimary, flex: 1, textAlign: 'center', marginRight: 44 }]}>
+          {strings.settings.title}
+        </Text>
+      </View>
 
-      <Card style={{ marginTop: spacing.xl }}>
-        <View style={{ flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center' }}>
-          <Text style={[typography.bodyStrong, { color: palette.textPrimary, flex: 1 }]}>
-            {strings.settings.remindersTitle}
-          </Text>
+      <View style={{ backgroundColor: palette.surfaceCard, borderRadius: radii.xl, padding: spacing.lg, marginTop: spacing.lg, gap: spacing.md }}>
+        <View style={{ flexDirection: 'row', alignItems: 'center', gap: spacing.md }}>
+          <View style={{ flex: 1 }}>
+            <Text style={[typography.h3, { color: palette.textPrimary, fontSize: 17 }]}>
+              {strings.settings.remindersTitle}
+            </Text>
+            <Text style={[typography.caption, { color: palette.textSecondary, marginTop: 2 }]}>
+              {strings.settings.remindersBody}
+            </Text>
+          </View>
           <Switch
             value={prefs?.reminderEnabled ?? false}
             onValueChange={toggleReminder}
-            trackColor={{ true: palette.primary }}
+            trackColor={{ true: palette.primary, false: palette.surface }}
+            thumbColor="#FFFFFF"
           />
         </View>
-        <Text style={[typography.caption, { color: palette.textSecondary, marginTop: spacing.xs }]}>
-          {strings.settings.remindersBody}
-        </Text>
 
         {prefs?.reminderEnabled ? (
-          <View style={{ flexDirection: 'row', alignItems: 'center', gap: spacing.md, marginTop: spacing.md }}>
-            <Text style={[typography.label, { color: palette.textSecondary }]}>{strings.settings.reminderTime}</Text>
-            <Pressable onPress={() => changeHour(-1)}>
-              <Ionicons name="remove-circle-outline" color={palette.textPrimary} size={24} />
-            </Pressable>
-            <Text style={[typography.bodyStrong, { color: palette.textPrimary }]}>
-              {pad(prefs.reminderHour)}:{pad(prefs.reminderMinute)}
-            </Text>
-            <Pressable onPress={() => changeHour(1)}>
-              <Ionicons name="add-circle-outline" color={palette.textPrimary} size={24} />
-            </Pressable>
-          </View>
+          <>
+            <View style={{ height: 0.5, backgroundColor: palette.border }} />
+            <View style={{ flexDirection: 'row', alignItems: 'center', justifyContent: 'center', gap: spacing.lg }}>
+              <Pressable
+                onPress={() => changeHour(-1)}
+                style={{
+                  width: 56,
+                  height: 56,
+                  borderRadius: 28,
+                  backgroundColor: palette.surface,
+                  borderWidth: 1,
+                  borderColor: palette.border,
+                  alignItems: 'center',
+                  justifyContent: 'center',
+                }}
+              >
+                <Ionicons name="remove" size={22} color={palette.highlight} />
+                <Text style={{ fontSize: 10, color: palette.textSecondary, fontWeight: '700' }}>MENOS</Text>
+              </Pressable>
+              <Text style={{ fontSize: 44, fontWeight: '800', color: palette.textPrimary }}>
+                {pad(prefs.reminderHour)}:{pad(prefs.reminderMinute)}
+              </Text>
+              <Pressable
+                onPress={() => changeHour(1)}
+                style={{
+                  width: 56,
+                  height: 56,
+                  borderRadius: 28,
+                  backgroundColor: palette.surface,
+                  borderWidth: 1,
+                  borderColor: palette.border,
+                  alignItems: 'center',
+                  justifyContent: 'center',
+                }}
+              >
+                <Ionicons name="add" size={22} color={palette.highlight} />
+                <Text style={{ fontSize: 10, color: palette.textSecondary, fontWeight: '700' }}>MÁS</Text>
+              </Pressable>
+            </View>
+          </>
         ) : null}
 
         {permissionError ? (
-          <Text style={[typography.caption, { color: palette.danger, marginTop: spacing.sm }]}>
-            {strings.settings.permissionDenied}
-          </Text>
+          <Text style={[typography.caption, { color: palette.danger }]}>{strings.settings.permissionDenied}</Text>
         ) : null}
-      </Card>
+      </View>
 
       {hasPasswordProvider ? (
-      <Card style={{ marginTop: spacing.lg }}>
-        <Text style={[typography.bodyStrong, { color: palette.textPrimary }]}>{strings.settings.changePasswordTitle}</Text>
-        <View style={{ marginTop: spacing.md, gap: spacing.sm }}>
-          <TextField
-            label={strings.settings.oldPassword}
-            value={oldPassword}
-            onChangeText={setOldPassword}
-            secureTextEntry
-          />
-          <TextField
-            label={strings.settings.newPassword}
-            value={newPassword}
-            onChangeText={setNewPassword}
-            secureTextEntry
-          />
+        <View style={{ backgroundColor: palette.surfaceCard, borderRadius: radii.xl, padding: spacing.lg, marginTop: spacing.lg, gap: spacing.sm }}>
+          <Text style={[typography.h3, { color: palette.textPrimary, fontSize: 17 }]}>
+            {strings.settings.changePasswordTitle}
+          </Text>
+          <TextField label={strings.settings.oldPassword} value={oldPassword} onChangeText={setOldPassword} secureTextEntry />
+          <TextField label={strings.settings.newPassword} value={newPassword} onChangeText={setNewPassword} secureTextEntry />
           <TextField
             label={strings.settings.confirmNewPassword}
             value={confirmPassword}
@@ -157,7 +182,6 @@ export default function SettingsScreen() {
           ) : null}
           <Button label={strings.settings.changePasswordAction} onPress={changePassword} loading={changingPassword} />
         </View>
-      </Card>
       ) : null}
     </ScreenContainer>
   );
