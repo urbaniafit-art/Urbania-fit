@@ -9,6 +9,7 @@ export const strings = {
     done: 'Listo',
     loading: 'Cargando...',
     retry: 'Reintentar',
+    errorStateTitle: 'No pudimos cargar el contenido',
     genericError: 'Ocurrió un error. Intente nuevamente.',
   },
   onboarding: {

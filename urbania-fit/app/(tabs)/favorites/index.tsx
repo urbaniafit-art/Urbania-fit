@@ -5,7 +5,7 @@ import React, { useState } from 'react';
 import { ActivityIndicator, Image, Pressable, Text, View } from 'react-native';
 
 import { getImageSource } from '@/assets/imageMap';
-import { ErrorState, ScreenContainer } from '@/components/ui';
+import { EmptyState, ErrorState, ScreenContainer } from '@/components/ui';
 import { getRepos } from '@/data/repositories';
 import { useCatalog } from '@/hooks/useCatalog';
 import { strings } from '@/i18n/es';
@@ -142,7 +142,13 @@ export default function FavoritesScreen() {
               );
             })
           ) : (
-            <Text style={[typography.body, { color: palette.textSecondary }]}>{strings.favorites.emptyWorkouts}</Text>
+            <EmptyState
+              icon="star-outline"
+              title="Aún no tiene favoritos"
+              body={strings.favorites.emptyWorkouts}
+              actionLabel="Explorar ejercicios"
+              onAction={() => router.push('/(tabs)/home/search')}
+            />
           )
         ) : tab === 'video' ? (
           favoriteIds && favoriteIds.length > 0 && videos ? (
