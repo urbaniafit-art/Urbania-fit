@@ -20,7 +20,7 @@ Contexto general del proyecto: leer `CLAUDE.md` (raíz). Reglas duras que NUNCA 
   - Actualizar `CLAUDE.md`: quitar la nota de "simplificación consciente" de Fase 4 y la mención en Fase 6/7 de que sigue abierta.
   - Verificar: `npx tsc --noEmit` + `npm test`.
 
-- [ ] **2. `urbania-fit/docs/IMAGENES_REQUERIDAS.md`**
+- [x] **2. `urbania-fit/docs/IMAGENES_REQUERIDAS.md`** — generado: 215 ejercicios + 8 articulos + 6 videos + 9 comidas + seccion de avatares/branding, con formato sugerido y pantalla donde se usa cada uno.
   - Documento (sin código) que inventaría TODO el material visual que debe proveer el entrenador, para que lo use como checklist.
   - Secciones: ejercicios (215 — listar id + nombre agrupados por parte del seed, leyendo `urbania-fit/src/data/seed/urbania_fit_seed_parte*.json`), comidas y videos y artículos (de `demoContent.json`), avatares/branding (launch, onboarding).
   - Por sección: formato sugerido (jpg/png/mp4), tamaño/aspect ratio sugerido, y en qué pantalla se muestra.
