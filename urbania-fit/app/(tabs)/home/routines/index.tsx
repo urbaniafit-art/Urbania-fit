@@ -3,7 +3,7 @@ import { useRouter } from 'expo-router';
 import React, { useState } from 'react';
 import { Alert, Pressable, Text, View } from 'react-native';
 
-import { Button, Card, Pill, ScreenContainer } from '@/components/ui';
+import { BackButton, ScreenContainer } from '@/components/ui';
 import { getRepos } from '@/data/repositories';
 import { toISODate } from '@/engine';
 import type { CycleState } from '@/engine';
@@ -21,7 +21,7 @@ const LEVEL_LABELS: Record<number, string> = {
 };
 
 export default function RoutinesBrowseScreen() {
-  const { palette, spacing, typography } = useTheme();
+  const { palette, spacing, typography, radii } = useTheme();
   const router = useRouter();
   const queryClient = useQueryClient();
   const userId = useAuthStore((s) => s.userId)!;
@@ -76,44 +76,85 @@ export default function RoutinesBrowseScreen() {
 
   return (
     <ScreenContainer>
-      <Text style={[typography.h1, { color: palette.textPrimary, marginTop: spacing.xl }]}>
-        {strings.routines.browseTitle}
+      <View style={{ flexDirection: 'row', alignItems: 'center' }}>
+        <BackButton />
+        <Text style={[typography.h3, { color: palette.textPrimary, flex: 1, textAlign: 'center', marginRight: 44 }]}>
+          {strings.routines.browseTitle}
+        </Text>
+      </View>
+
+      <Text style={[typography.caption, { color: palette.textSecondary, marginTop: spacing.md }]}>
+        Plantillas para su perfil: {trainingType?.name} · {profile.daysPerWeek} días
       </Text>
 
-      <View style={{ marginTop: spacing.xl, gap: spacing.md }}>
+      <View style={{ marginTop: spacing.md, gap: spacing.md }}>
         {templates.map((template) => {
           const isActive = cycleState?.routineTemplateId === template.id;
           return (
-            <Card key={template.id}>
-              <View style={{ flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center' }}>
-                <Text style={[typography.bodyStrong, { color: palette.textPrimary }]}>
-                  {template.level ? LEVEL_LABELS[template.level] ?? `Nivel ${template.level}` : trainingType?.name}
-                </Text>
-                {isActive ? <Pill label={strings.routines.active} tone="highlight" /> : null}
+            <View
+              key={template.id}
+              style={{
+                backgroundColor: palette.surfaceCard,
+                borderRadius: radii.xl,
+                padding: spacing.lg,
+                gap: spacing.sm,
+                borderWidth: isActive ? 1 : 0,
+                borderColor: palette.primary,
+              }}
+            >
+              <View style={{ flexDirection: 'row', gap: spacing.sm }}>
+                {template.level ? (
+                  <View style={{ backgroundColor: palette.primaryDark, borderRadius: radii.pill, paddingVertical: 4, paddingHorizontal: 10 }}>
+                    <Text style={{ fontSize: 12, fontWeight: '700', color: palette.highlight }}>
+                      NIVEL {template.level}
+                    </Text>
+                  </View>
+                ) : null}
+                {isActive ? (
+                  <View style={{ backgroundColor: palette.primaryDark, borderRadius: radii.pill, paddingVertical: 4, paddingHorizontal: 10 }}>
+                    <Text style={{ fontSize: 12, fontWeight: '700', color: palette.success }}>ACTIVA</Text>
+                  </View>
+                ) : null}
               </View>
-              <Text style={[typography.caption, { color: palette.textSecondary, marginTop: spacing.xs }]}>
-                {template.daysPerWeek} {strings.routines.daysPerWeek}
+              <Text style={[typography.h3, { color: palette.textPrimary }]}>
+                {template.level ? LEVEL_LABELS[template.level] ?? `Nivel ${template.level}` : trainingType?.name}
+                {` · ${template.daysPerWeek} días`}
               </Text>
               {!isActive ? (
-                <View style={{ marginTop: spacing.md }}>
-                  <Button
-                    label={strings.routines.activate}
-                    variant="secondary"
-                    loading={activating === template.id}
-                    onPress={() => confirmActivate(template.id)}
-                  />
-                </View>
+                <Pressable
+                  onPress={() => confirmActivate(template.id)}
+                  disabled={activating === template.id}
+                  style={{
+                    height: 48,
+                    borderRadius: 14,
+                    borderWidth: 1.5,
+                    borderColor: palette.primary,
+                    alignItems: 'center',
+                    justifyContent: 'center',
+                    opacity: activating === template.id ? 0.6 : 1,
+                  }}
+                >
+                  <Text style={{ fontSize: 15, fontWeight: '700', color: palette.highlight }}>
+                    {strings.routines.activate}
+                  </Text>
+                </Pressable>
               ) : null}
-            </Card>
+            </View>
           );
         })}
       </View>
 
       <View style={{ marginTop: spacing.xl }}>
-        <Pressable onPress={() => router.push('/(tabs)/home/routines/create')}>
-          <Card>
-            <Text style={[typography.bodyStrong, { color: palette.primary }]}>{strings.routines.createTitle}</Text>
-          </Card>
+        <Pressable
+          onPress={() => router.push('/(tabs)/home/routines/create')}
+          style={{
+            backgroundColor: palette.surfaceCard,
+            borderRadius: radii.xl,
+            padding: spacing.lg,
+            alignItems: 'center',
+          }}
+        >
+          <Text style={[typography.bodyStrong, { color: palette.highlight }]}>{strings.routines.createTitle}</Text>
         </Pressable>
       </View>
     </ScreenContainer>

@@ -3,8 +3,8 @@ import { useLocalSearchParams } from 'expo-router';
 import React from 'react';
 import { ActivityIndicator, Image, Text, View } from 'react-native';
 
-import { Card, Pill, ScreenContainer } from '@/components/ui';
 import { getImageSource } from '@/assets/imageMap';
+import { BackButton, ScreenContainer } from '@/components/ui';
 import { getRepos } from '@/data/repositories';
 import { strings } from '@/i18n/es';
 import { useTheme } from '@/theme';
@@ -33,20 +33,45 @@ export default function MealDetailScreen() {
 
   return (
     <ScreenContainer>
-      {imageSource ? (
-        <Image
-          source={imageSource}
-          style={{ width: '100%', height: 220, borderRadius: radii.lg, marginTop: spacing.lg }}
-          resizeMode="cover"
-        />
-      ) : null}
+      <View style={{ flexDirection: 'row', alignItems: 'center' }}>
+        <BackButton />
+        <Text style={[typography.h3, { color: palette.textPrimary, flex: 1, textAlign: 'center', marginRight: 44 }]}>
+          Receta
+        </Text>
+      </View>
 
-      <Text style={[typography.h1, { color: palette.textPrimary, marginTop: spacing.xl }]}>{meal.title}</Text>
-      <Pill label={`${meal.kcal} ${strings.nutrition.kcal}`} tone="highlight" style={{ marginTop: spacing.sm }} />
+      <View style={{ marginTop: spacing.md }}>
+        {imageSource ? (
+          <Image source={imageSource} style={{ width: '100%', height: 190, borderRadius: radii.xl }} resizeMode="cover" />
+        ) : (
+          <View
+            style={{
+              width: '100%',
+              height: 190,
+              borderRadius: radii.xl,
+              backgroundColor: palette.surfaceCard,
+            }}
+          />
+        )}
+      </View>
 
-      <Card style={{ marginTop: spacing.xl }}>
-        <Text style={[typography.body, { color: palette.textPrimary }]}>{meal.description}</Text>
-      </Card>
+      <Text style={[typography.h2, { color: palette.textPrimary, marginTop: spacing.lg }]}>{meal.title}</Text>
+
+      <View
+        style={{
+          backgroundColor: palette.surfaceCard,
+          borderRadius: radii.xl,
+          padding: spacing.lg,
+          marginTop: spacing.lg,
+          gap: spacing.sm,
+        }}
+      >
+        <Text style={[typography.label, { color: palette.accent, letterSpacing: 1.5 }]}>DETALLE</Text>
+        <Text style={[typography.body, { color: palette.textPrimary, lineHeight: 24 }]}>{meal.description}</Text>
+        <Text style={[typography.bodyStrong, { color: palette.highlight, marginTop: spacing.xs }]}>
+          {meal.kcal} {strings.nutrition.kcal}
+        </Text>
+      </View>
     </ScreenContainer>
   );
 }

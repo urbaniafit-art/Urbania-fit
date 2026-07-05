@@ -4,8 +4,8 @@ import { useLocalSearchParams } from 'expo-router';
 import React from 'react';
 import { ActivityIndicator, Image, Pressable, Text, View } from 'react-native';
 
-import { Pill, ScreenContainer } from '@/components/ui';
 import { getImageSource } from '@/assets/imageMap';
+import { BackButton, ScreenContainer } from '@/components/ui';
 import { getRepos } from '@/data/repositories';
 import { strings } from '@/i18n/es';
 import { useAuthStore } from '@/stores/authStore';
@@ -50,25 +50,40 @@ export default function ArticleDetailScreen() {
 
   return (
     <ScreenContainer>
-      {imageSource ? (
-        <Image
-          source={imageSource}
-          style={{ width: '100%', height: 220, borderRadius: radii.lg, marginTop: spacing.lg }}
-          resizeMode="cover"
-        />
-      ) : null}
-
-      <View style={{ flexDirection: 'row', justifyContent: 'space-between', alignItems: 'flex-start', marginTop: spacing.xl }}>
-        <Text style={[typography.h1, { color: palette.textPrimary, flex: 1 }]}>{article.title}</Text>
-        <Pressable onPress={toggleFavorite}>
-          <Ionicons name={isFavorite ? 'star' : 'star-outline'} color={palette.highlight} size={26} />
+      <View style={{ flexDirection: 'row', alignItems: 'center' }}>
+        <BackButton />
+        <Text style={[typography.h3, { color: palette.textPrimary, flex: 1, textAlign: 'center' }]}>Artículo</Text>
+        <Pressable
+          onPress={toggleFavorite}
+          style={{
+            width: 44,
+            height: 44,
+            borderRadius: 22,
+            backgroundColor: palette.surface,
+            borderWidth: 1,
+            borderColor: palette.border,
+            alignItems: 'center',
+            justifyContent: 'center',
+          }}
+        >
+          <Ionicons name={isFavorite ? 'star' : 'star-outline'} size={20} color={palette.highlight} />
         </Pressable>
       </View>
-      <View style={{ flexDirection: 'row', gap: spacing.sm, marginTop: spacing.sm }}>
-        <Pill label={article.category} />
-        <Pill label={`${article.readMinutes} ${strings.articles.readMinutes}`} />
+
+      <Text style={[typography.caption, { color: palette.textSecondary, marginTop: spacing.md }]}>
+        {article.category} · {article.readMinutes} {strings.articles.readMinutes}
+      </Text>
+      <Text style={[typography.h2, { color: palette.textPrimary, marginTop: spacing.xs }]}>{article.title}</Text>
+
+      <View style={{ marginTop: spacing.lg }}>
+        {imageSource ? (
+          <Image source={imageSource} style={{ width: '100%', height: 170, borderRadius: radii.xl }} resizeMode="cover" />
+        ) : null}
       </View>
-      <Text style={[typography.body, { color: palette.textPrimary, marginTop: spacing.xl }]}>{article.body}</Text>
+
+      <Text style={[typography.body, { color: palette.textPrimary, marginTop: spacing.lg, lineHeight: 27, fontSize: 18 }]}>
+        {article.body}
+      </Text>
     </ScreenContainer>
   );
 }

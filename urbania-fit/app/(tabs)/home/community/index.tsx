@@ -4,10 +4,19 @@ import { useRouter } from 'expo-router';
 import React from 'react';
 import { ActivityIndicator, Pressable, Text, View } from 'react-native';
 
-import { Card, ErrorState, ScreenContainer } from '@/components/ui';
+import { BackButton, ErrorState, ScreenContainer } from '@/components/ui';
 import { getRepos } from '@/data/repositories';
 import { strings } from '@/i18n/es';
 import { useTheme } from '@/theme';
+
+function initials(name: string): string {
+  return name
+    .split(' ')
+    .map((p) => p[0])
+    .join('')
+    .slice(0, 2)
+    .toUpperCase();
+}
 
 export default function CommunityScreen() {
   const { palette, spacing, typography, radii } = useTheme();
@@ -20,27 +29,29 @@ export default function CommunityScreen() {
 
   return (
     <ScreenContainer>
-      <View style={{ flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', marginTop: spacing.xl }}>
-        <Text style={[typography.h1, { color: palette.textPrimary }]}>{strings.community.title}</Text>
-        <Pressable onPress={() => router.push('/(tabs)/home/community/challenges')}>
-          <View
-            style={{
-              flexDirection: 'row',
-              alignItems: 'center',
-              gap: spacing.xs,
-              backgroundColor: palette.surfaceCard,
-              borderRadius: radii.pill,
-              paddingVertical: spacing.xs,
-              paddingHorizontal: spacing.md,
-            }}
-          >
-            <Ionicons name="trophy" color={palette.highlight} size={16} />
-            <Text style={[typography.label, { color: palette.textPrimary }]}>{strings.community.challengesTab}</Text>
-          </View>
+      <View style={{ flexDirection: 'row', alignItems: 'center' }}>
+        <BackButton />
+        <Text style={[typography.h3, { color: palette.textPrimary, flex: 1, textAlign: 'center' }]}>
+          {strings.community.title}
+        </Text>
+        <Pressable
+          onPress={() => router.push('/(tabs)/home/community/challenges')}
+          style={{
+            width: 44,
+            height: 44,
+            borderRadius: 22,
+            backgroundColor: palette.surface,
+            borderWidth: 1,
+            borderColor: palette.border,
+            alignItems: 'center',
+            justifyContent: 'center',
+          }}
+        >
+          <Ionicons name="trophy-outline" size={20} color={palette.highlight} />
         </Pressable>
       </View>
 
-      <View style={{ marginTop: spacing.xl, gap: spacing.md }}>
+      <View style={{ marginTop: spacing.lg, gap: spacing.md }}>
         {isLoading ? (
           <ActivityIndicator color={palette.primary} />
         ) : error ? (
@@ -50,20 +61,37 @@ export default function CommunityScreen() {
             <Pressable
               key={post.id}
               onPress={() => router.push({ pathname: '/(tabs)/home/community/post/[postId]', params: { postId: post.id } })}
+              style={{ backgroundColor: palette.surfaceCard, borderRadius: radii.xl, padding: spacing.lg, gap: spacing.sm }}
             >
-              <Card>
-                <Text style={[typography.bodyStrong, { color: palette.textPrimary }]}>{post.authorName}</Text>
-                <Text
-                  style={[typography.body, { color: palette.textSecondary, marginTop: spacing.xs }]}
-                  numberOfLines={3}
+              <View style={{ flexDirection: 'row', alignItems: 'center', gap: spacing.sm }}>
+                <View
+                  style={{
+                    width: 40,
+                    height: 40,
+                    borderRadius: 20,
+                    backgroundColor: palette.primaryDark,
+                    alignItems: 'center',
+                    justifyContent: 'center',
+                  }}
                 >
-                  {post.body}
-                </Text>
-                <View style={{ flexDirection: 'row', alignItems: 'center', gap: spacing.xs, marginTop: spacing.sm }}>
-                  <Ionicons name="heart" color={palette.accent} size={14} />
-                  <Text style={[typography.caption, { color: palette.textMuted }]}>{post.likes}</Text>
+                  <Text style={{ fontSize: 15, fontWeight: '700', color: palette.highlight }}>
+                    {initials(post.authorName)}
+                  </Text>
                 </View>
-              </Card>
+                <View style={{ flex: 1 }}>
+                  <Text style={[typography.bodyStrong, { color: palette.textPrimary }]}>{post.authorName}</Text>
+                  <Text style={{ fontSize: 13, color: palette.textMuted }}>
+                    {new Date(post.createdAt).toLocaleDateString()}
+                  </Text>
+                </View>
+              </View>
+              <Text style={[typography.body, { color: palette.textPrimary, lineHeight: 24 }]} numberOfLines={3}>
+                {post.body}
+              </Text>
+              <View style={{ flexDirection: 'row', alignItems: 'center', gap: 6 }}>
+                <Ionicons name="heart-outline" size={16} color={palette.accent} />
+                <Text style={{ fontSize: 14, color: palette.accent, fontWeight: '600' }}>{post.likes} me gusta</Text>
+              </View>
             </Pressable>
           ))
         ) : (
